@@ -5,7 +5,7 @@
     stable:
       fr_FR: "https://nebzhb.github.io/jeedom_docs/plugins/AdGuard/fr_FR/"
     beta:
-      fr_FR: "https://nebzhb.github.io/jeedom_docs/plugins/AdGuard/fr_FR/"
+      fr_FR: "https://nebzhb.github.io/jeedom_docs/plugins/AdGuard/fr_FR/index-beta"
   changelog:
     stable:
       fr_FR: "https://nebzhb.github.io/jeedom_docs/plugins/AdGuard/fr_FR/changelog"
