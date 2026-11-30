@@ -1106,10 +1106,10 @@
       fr_FR: "https://zyg0m4t1k.github.io/docs/plugins/switchbot/changelog/"
     beta: false
   description:
-    fr_FR: "Plugin permettant de piloter les équipements switch-bot (Actionneurs , sondes)via l'api officielle"
-    en_US: ""
-    es_ES: ""
-    de_DE: ""
+    fr_FR: "Pilotez vos équipements SwitchBot depuis Jeedom : interrupteurs, prises, capteurs de température et d'humidité, détecteurs de mouvement et de contact, serrures connectées, volets, ampoules et bien plus. Compatible API Cloud, Bluetooth BLE et webhooks en temps réel."
+    en_US: "Control your SwitchBot devices from Jeedom: switches, plugs, temperature and humidity sensors, motion and contact detectors, smart locks, curtains, bulbs and more. Compatible with Cloud API, Bluetooth BLE and real-time webhooks."
+    es_ES: "Controla tus dispositivos SwitchBot desde Jeedom: interruptores, enchufes, sensores de temperatura y humedad, detectores de movimiento y contacto, cerraduras inteligentes, persianas, bombillas y más. Compatible con API Cloud, Bluetooth BLE y webhooks en tiempo real."
+    de_DE: "Steuern Sie Ihre SwitchBot-Geräte von Jeedom aus: Schalter, Steckdosen, Temperatur- und Feuchtigkeitssensoren, Bewegungs- und Kontaktmelder, smarte Schlösser, Rollos, Glühbirnen und mehr. Kompatibel mit Cloud-API, Bluetooth BLE und Echtzeit-Webhooks."
 - id: switchbotcloud
   name: "switchbotcloud"
   market_id: 4369
