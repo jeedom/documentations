@@ -220,12 +220,12 @@
     stable:
       fr_FR: "https://nebzhb.github.io/jeedom_docs/plugins/homepTalk/fr_FR/"
     beta:
-      fr_FR: "https://nebzhb.github.io/jeedom_docs/plugins/homepTalk/fr_FR/"
+      fr_FR: "https://nebzhb.github.io/jeedom_docs/plugins/homepTalk/fr_FR/index-beta"
   changelog:
     stable:
       fr_FR: "https://nebzhb.github.io/jeedom_docs/plugins/homepTalk/fr_FR/changelog"
     beta:
-      fr_FR: "https://nebzhb.github.io/jeedom_docs/plugins/homepTalk/fr_FR/changelog"
+      fr_FR: "https://nebzhb.github.io/jeedom_docs/plugins/homepTalk/fr_FR/changelog-beta"
   description:
     fr_FR: "TTS vers un Apple HomePod<br/><br/>Ajoutez un Apple HomePod ou HomePod Mini et faites-le parler !"
     en_US: "TTS to an Apple HomePod<br/><br/>Add an Apple HomePod or HomePod Mini and make it talk!"
