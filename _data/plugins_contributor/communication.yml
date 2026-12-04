@@ -460,10 +460,10 @@
     beta:
       fr_FR: "https://github.com/foireatout/jeedom-jeeremi/blob/beta/changelog.md"
   description:
-    fr_FR: "Plugin permettant de gérer les réveils REMI de la marque UrbanHello. Il permet de connaitre et de gérer: le visage affiché, la luminosité de la veilleuse et le volume. Il permet également de jouer/stopper une musique déjà stockée sur l'appareil, de connaitre la température de la pièce et si l'appareil est en ligne."
-    en_US: "This plugin allows you to manage REMI alarm clocks from the UrbanHello brand. It lets you view and manage the displayed face, the nightlight brightness, and the volume. It also allows you to play/pause music already stored on the device, check the room temperature, and see if the device is online."
-    es_ES: "Este complemento te permite administrar los despertadores REMI de UrbanHello. Te permite ver y administrar la esfera que se muestra, el brillo de la luz nocturna y el volumen. También te permite reproducir/pausar música almacenada en el dispositivo, comprobar la temperatura ambiente y ver si el dispositivo está conectado."
-    de_DE: "Dieses Plugin ermöglicht die Steuerung von REMI-Weckern der Marke UrbanHello. Sie können das angezeigte Zifferblatt, die Helligkeit des Nachtlichts und die Lautstärke anpassen. Außerdem können Sie bereits auf dem Gerät gespeicherte Musik abspielen/pausieren, die Raumtemperatur überprüfen und den Online-Status des Geräts einsehen."
+    fr_FR: "Plugin 100% PHP permettant de gérer en temps réel les réveils REMI de la marque UrbanHello : visage affiché, luminosité de la veilleuse et de l'écran de nuit, volume, lecture musicale, réveils programmés, seuil d'alerte bruit, température et état en ligne, avec widget Dashboard dédié."
+    en_US: "100% PHP plugin to manage UrbanHello REMI alarm clocks in real time: displayed face, nightlight and night-screen brightness, volume, music playback, alarms, noise threshold, room temperature and online status, with a dedicated Dashboard widget."
+    es_ES: "Complemento 100% PHP para gestionar en tiempo real los despertadores REMI de UrbanHello: rostro mostrado, brillo de la luz nocturna, volumen, música, alarmas, temperatura ambiente y estado en línea, con widget dedicado."
+    de_DE: "100% PHP-Plugin zur Echtzeitsteuerung von UrbanHello REMI-Weckern: angezeigtes Gesicht, Nachtlicht-Helligkeit, Lautstärke, Musikwiedergabe, Wecker, Raumtemperatur und Online-Status mit eigenem Dashboard-Widget."
 - id: jeerhasspy
   name: "jeeRhasspy"
   market_id: 3869
