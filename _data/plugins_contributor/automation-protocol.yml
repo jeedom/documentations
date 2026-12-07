@@ -133,14 +133,14 @@
   market_id: 4226
   doc:
     stable:
-      fr_FR: "https://v5.gce-electronics.com/?CAT=jeedom"
+      fr_FR: "https://github.com/gce-electronics-dev/plugin-jeedom-ipx800v5/blob/jeedomStable/docs/fr_FR/index.md"
     beta:
-      fr_FR: "https://v5.gce-electronics.com/?CAT=jeedom"
+      fr_FR: "https://github.com/gce-electronics-dev/plugin-jeedom-ipx800v5/blob/jeedomBeta/docs/fr_FR/index.md"
   changelog:
     stable:
-      fr_FR: "https://v5.gce-electronics.com/?CAT=jeedom"
+      fr_FR: "https://github.com/gce-electronics-dev/plugin-jeedom-ipx800v5/blob/jeedomStable/docs/fr_FR/changelog.md"
     beta:
-      fr_FR: "https://v5.gce-electronics.com/?CAT=jeedom"
+      fr_FR: "https://github.com/gce-electronics-dev/plugin-jeedom-ipx800v5/blob/jeedomBeta/docs/fr_FR/changelog.md"
   description:
     fr_FR: "Plugin pour piloter l'IPX 800 V5"
     en_US: "Plugin to control the IPX 800 V5"
