@@ -89,6 +89,24 @@
     beta: false
   description:
     fr_FR: "Plugin pour piloter les Android TV et autres équipements Android"
+- id: aTVremote
+  name: "aTVremote"
+  market_id: 3429
+  doc:
+    stable:
+      fr_FR: "https://nebzhb.github.io/jeedom_docs/plugins/aTVremote/fr_FR/"
+    beta:
+      fr_FR: "https://nebzhb.github.io/jeedom_docs/plugins/aTVremote/fr_FR/index-beta"
+  changelog:
+    stable:
+      fr_FR: "https://nebzhb.github.io/jeedom_docs/plugins/aTVremote/fr_FR/changelog"
+    beta:
+      fr_FR: "https://nebzhb.github.io/jeedom_docs/plugins/aTVremote/fr_FR/changelog-beta"
+  description:
+    fr_FR: "aTV Remote - Pilotez vos Apple TV et HomePod depuis Jeedom : lecture en cours avec pochette et progression, lecture / pause / précédent / suivant, volume, aléatoire et répétition ; pour l'Apple TV, télécommande, mise en veille et lancement d'apps ; multiroom AirPlay (choix des HomePod qui diffusent le son, volume de chacun, Home Cinéma)."
+    en_US: "aTV Remote - Control your Apple TVs and HomePods from Jeedom: now playing with artwork and progress, play / pause / previous / next, volume, shuffle and repeat; for the Apple TV, remote control, standby and app launching; AirPlay multiroom (choose which HomePods play the sound, volume of each one, Home Theater)."
+    es_ES: "aTV Remote - Controla tus Apple TV y HomePod desde Jeedom: reproducción en curso con carátula y progreso, reproducir / pausa / anterior / siguiente, volumen, aleatorio y repetición; para el Apple TV, mando, reposo y apertura de apps; multiroom AirPlay (elección de los HomePod que reproducen el sonido, volumen de cada uno, Cine en casa)."
+    de_DE: "aTV Remote - Steuern Sie Ihre Apple TV und HomePods aus Jeedom: aktuelle Wiedergabe mit Cover und Fortschritt, Wiedergabe / Pause / zurück / weiter, Lautstärke, Zufall und Wiederholen; beim Apple TV Fernbedienung, Ruhezustand und Starten von Apps; AirPlay-Multiroom (Auswahl der HomePods, die den Ton wiedergeben, Lautstärke jedes einzelnen, Heimkino)."
 - id: bbox_tv
   name: "BBox TV"
   market_id: 1734
