@@ -106,6 +106,21 @@
     beta: false
   description:
     fr_FR: "Ce plugin permet de disposer des informations suivantes, sans connexion externe nécessaire : week-end en cours, jour férié en cours, nombre de jours avant le prochain jour férié, saison en cours, nombre de jours avant prochaine saison, vacances en cours, label des vacances, nombre de jours avant les prochaines vacances, nombre de jours avant la fin des prochaines vacances, phase de la lune, age de la lune"
+- id: designstudio
+  name: "Jeedom Design Studio"
+  market_id: 4725
+  doc:
+    stable:
+      fr_FR: "https://fcafca60-ha.github.io/DesignStudio-Docs/fr_FR/"
+    beta:
+      fr_FR: "https://fcafca60-ha.github.io/DesignStudio-Docs/fr_FR/"
+  changelog:
+    stable:
+      fr_FR: "https://fcafca60-ha.github.io/DesignStudio-Docs/fr_FR/changelog.html"
+    beta:
+      fr_FR: "https://fcafca60-ha.github.io/DesignStudio-Docs/fr_FR/changelog.html"
+  description:
+    fr_FR: "Editeur visuel de dashboards Jeedom : tuiles, historiques, Smart Layout, seuils dynamiques, animations, tuile WLED (couleurs/effets), kiosque et publication distante en lecture seule. Beta gratuite sous licence non commerciale : revente, redistribution payante et exploitation commerciale du logiciel interdites sans autorisation ecrite prealable. Usage interne non commercial possible selon LICENSE. Documentation, conditions de licence, changelog et tutoriels disponibles sur le site officiel."
 - id: diagrelationnel
   name: "Diagramme relationnel"
   market_id: 4483
