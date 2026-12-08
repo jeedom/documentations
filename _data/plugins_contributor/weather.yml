@@ -164,6 +164,19 @@
       fr_FR: "https://eridani78.github.io/LunarPhase-Doc/CHANGELOG_beta"
   description:
     fr_FR: "Plugin montrant l'apparence visuelle de la lune du jour ainsi que diverses informations complémentaires sur les phases lunaires en cours. Mots clés: cloudless, lune, moon, lunaire, lunar, phase"
+- id: marindata
+  name: "Marin Data"
+  market_id: 4754
+  doc:
+    stable:
+      fr_FR: "https://philippemperso.github.io/marindata-docs"
+    beta: false
+  changelog:
+    stable:
+      fr_FR: "https://philippemperso.github.io/marindata-docs/CHANGELOG"
+    beta: false
+  description:
+    fr_FR: "Horaires et hauteurs des marées (PM/BM), coefficients, tendance (montante, descendante, étales), météo marine (houle, vagues, état de la mer) et température de l'eau en option."
 - id: Metar_infos
   name: "Metar_infos"
   market_id: 2342
