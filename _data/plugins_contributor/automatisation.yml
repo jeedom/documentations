@@ -37,6 +37,28 @@
     beta: false
   description:
     fr_FR: "Ce plugin permet de requeter une instance DeepStack pour faire de la reconnaissance sur image."
+- id: deserve
+  name: "Mérite"
+  market_id: 3457
+  doc:
+    stable:
+      fr_FR: "https://nebzhb.github.io/jeedom_docs/plugins/deserve/fr_FR/"
+      en_US: "https://nebzhb.github.io/jeedom_docs/plugins/deserve/en_US/"
+      es_ES: "https://nebzhb.github.io/jeedom_docs/plugins/deserve/es_ES/"
+      de_DE: "https://nebzhb.github.io/jeedom_docs/plugins/deserve/de_DE/"
+    beta: false
+  changelog:
+    stable:
+      fr_FR: "https://nebzhb.github.io/jeedom_docs/plugins/deserve/fr_FR/changelog"
+      en_US: "https://nebzhb.github.io/jeedom_docs/plugins/deserve/en_US/changelog"
+      es_ES: "https://nebzhb.github.io/jeedom_docs/plugins/deserve/es_ES/changelog"
+      de_DE: "https://nebzhb.github.io/jeedom_docs/plugins/deserve/de_DE/changelog"
+    beta: false
+  description:
+    fr_FR: "Sémaphore pour Jeedom, Permet de lancer une action quand on a totalisé un certain nombre d'appels"
+    en_US: "Semaphore for Jeedom, launches an action when a certain number of calls have been made"
+    es_ES: "Semáforo para Jeedom, Se utiliza para lanzar una acción cuando se ha realizado un determinado número de llamadas"
+    de_DE: "Semaphore für Jeedom, Ermöglicht das Starten einer Aktion, wenn eine bestimmte Anzahl von Aufrufen zusammenkommt"
 - id: dkron
   name: "Time Manager"
   market_id: 3980
