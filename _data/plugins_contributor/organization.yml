@@ -120,7 +120,7 @@
     beta:
       fr_FR: "https://fcafca60-ha.github.io/DesignStudio-Docs/fr_FR/changelog.html"
   description:
-    fr_FR: "Editeur visuel de dashboards Jeedom : tuiles, historiques, Smart Layout, seuils dynamiques, animations, tuile WLED (couleurs/effets), kiosque et publication distante en lecture seule. Beta gratuite sous licence non commerciale : revente, redistribution payante et exploitation commerciale du logiciel interdites sans autorisation ecrite prealable. Usage interne non commercial possible selon LICENSE. Documentation, conditions de licence, changelog et tutoriels disponibles sur le site officiel."
+    fr_FR: "Design Studio V1.0.0 Stable : éditeur visuel gratuit de tableaux de bord Jeedom avec widgets, indicateurs animés, variables et commandes, Tempo EDF et Chaudière. Aide contextuelle intégrée. Tutoriels et informations d’installation/configuration : https://www.youtube.com/@JeedomPluginsStudio. Développé et maintenu bénévolement ; les retours des tests BETA ayant été limités, des anomalies ou incompatibilités restent possibles. Corrections progressives selon le temps disponible. Licence non commerciale : consulter LICENSE."
 - id: diagrelationnel
   name: "Diagramme relationnel"
   market_id: 4483
