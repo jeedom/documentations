@@ -4,6 +4,10 @@
 >
 >Si no hay información sobre la actualización, es porque esta se refiere únicamente a cambios en la documentación, la traducción o el texto.
 
+# 11/12/2026
+
+- Corrección de la configuración del *Shelly Qubino Wave Door/Window (QNDW-002C)*: comando «Puerta» basado en `Door state` (fiable)
+
 # 21/10/2026
 
 **Nuevas configuraciones**
