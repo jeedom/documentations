@@ -159,14 +159,14 @@
   market_id: 4374
   doc:
     stable:
-      fr_FR: "https://github.com/Arnaud69Jeedom/naturalLight/blob/master/docs/fr_FR/index.md"
+      fr_FR: "https://scanab.github.io/jeedom-plugin-naturalLight/fr_FR/"
     beta:
-      fr_FR: "https://github.com/Arnaud69Jeedom/naturalLight/blob/beta/docs/fr_FR/index.md"
+      fr_FR: "https://scanab.github.io/jeedom-plugin-naturalLight/fr_FR/"
   changelog:
     stable:
-      fr_FR: "https://github.com/Arnaud69Jeedom/naturalLight/blob/master/docs/fr_FR/changelog.md"
+      fr_FR: "https://scanab.github.io/jeedom-plugin-naturalLight/fr_FR/changelog"
     beta:
-      fr_FR: "https://github.com/Arnaud69Jeedom/naturalLight/blob/beta/docs/fr_FR/changelog.md"
+      fr_FR: "https://scanab.github.io/jeedom-plugin-naturalLight/fr_FR/changelog_beta"
   description:
     fr_FR: "plugins naturalLight pour Jeedom. Permet de moduler la luminosité et la couleur de la lumière en fonction de l'heure et de a position du soleil (adaptive lighting)"
 - id: portail_gen
