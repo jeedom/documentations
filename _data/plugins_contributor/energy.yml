@@ -647,8 +647,8 @@
       fr_FR: "https://vercorsio.github.io/jeedom-powerwall-plugin/fr_FR/changelog"
       en_US: "https://vercorsio.github.io/jeedom-powerwall-plugin/en_US/changelog"
   description:
-    fr_FR: "Plugin pour monitorer un Powerwall Tesla. Propose un widget image qui donne une vue synthétique des échanges de flux d'électrons entre les différents éléments du système."
-    en_US: "Plugin to monitorer a Powerwall Tesla system. Its widget provides a synthetic view of the exchanges between the different elements."
+    fr_FR: "Plugin pour monitorer un Powerwall Tesla.<br/> Propose un widget image qui donne une vue synthétique des échanges de flux d'électrons entre les différents éléments du système."
+    en_US: "Plugin to monitorer a Powerwall Tesla system.<br/> Its widget provides a synthetic view of the exchanges between the different elements."
 - id: prosommateur
   name: "Production Energie"
   market_id: 3829
