@@ -8,6 +8,8 @@
 
 - Correction des crons de régulation en double qui ne disparaissaient pas : tous les doublons sont maintenant supprimés à la reprogrammation
 - Smartstart : la reprogrammation du smartstart d'un thermostat ne supprime plus celui des thermostats dont l'identifiant commence par le même nombre (ex. 5 et 50)
+- Smartstart : la puissance est recalculée au moment du déclenchement, l'anticipation est annulée si elle est devenue inférieure à la durée minimale de cycle
+- Possibilité de dupliquer un thermostat ; les compteurs d'apprentissage de la copie sont remis à zéro (les coefficients sont conservés)
 
 # 11/12/2026
 

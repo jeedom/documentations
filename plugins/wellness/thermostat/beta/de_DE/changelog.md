@@ -7,6 +7,9 @@
 # 14/12/2026
 
 - Korrektur doppelter Regulierungs-Cron-Jobs, die nicht verschwanden: Alle Duplikate werden nun bei der Neuprogrammierung gelöscht
+- Smartstart: Das Neuprogrammieren des Smartstart eines Thermostats löscht nun nicht mehr den Smartstart von Thermostaten, deren Kennung mit derselben Ziffer beginnt (z. B. 5 und 50).
+- Smartstart: Die Leistung wird beim Auslösen neu berechnet; die Vorregelung wird aufgehoben, wenn sie unter die minimale Zyklusdauer gefallen ist.
+- Möglichkeit, einen Thermostat zu duplizieren; die Lernzähler der Kopie werden zurückgesetzt (die Koeffizienten bleiben erhalten)
 
 # 11/12/2026
 

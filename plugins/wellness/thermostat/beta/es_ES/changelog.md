@@ -7,6 +7,9 @@
 # 14/12/2026
 
 - Se han corregido los crons de regulación duplicados que no desaparecían: ahora se eliminan todos los duplicados al reprogramar.
+- Smartstart: al reprogramar el Smartstart de un termostato, ya no se borra el de los termostatos cuyo identificador empiece por el mismo número (p. ej., 5 y 50).
+- Smartstart: la potencia se recalcula en el momento de la activación; la anticipación se anula si ha pasado a ser inferior a la duración mínima del ciclo.
+- Posibilidad de duplicar un termostato; los contadores de aprendizaje de la copia se ponen a cero (se conservan los coeficientes)
 
 # 11/12/2026
 
