@@ -4,6 +4,14 @@
 >
 >As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
+# 14/12/2026
+
+- Fixed an issue where duplicate scheduling cron jobs would not disappear: all duplicates are now removed when rescheduling
+
+# 11/12/2026
+
+- Smartstart: Fixed the issue with the Agenda plugin's scheduling when multiple events define modes (the start/end position is now evaluated for each event)
+
 # 05/11/2026
 
 - Fixed the display of `undefined` next to the names of the Agenda schedules without an icon, in the **Schedule** tab

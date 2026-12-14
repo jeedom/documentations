@@ -4,6 +4,14 @@
 >
 >Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
+# 14/12/2026
+
+- Se han corregido los crons de regulación duplicados que no desaparecían: ahora se eliminan todos los duplicados al reprogramar.
+
+# 11/12/2026
+
+- Smartstart: corrección de la anticipación con el complemento Agenda cuando varios eventos definen modos (ahora se evalúa la posición de inicio/fin para cada evento)
+
 # 05/11/2026
 
 - Corrección de la visualización de `undefined` delante del nombre de las programaciones de la Agenda que no tienen icono, en la pestaña **Programación**

@@ -4,6 +4,15 @@
 >
 >Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte
 
+# 14/12/2026
+
+- Correction des crons de régulation en double qui ne disparaissaient pas : tous les doublons sont maintenant supprimés à la reprogrammation
+- Smartstart : la reprogrammation du smartstart d'un thermostat ne supprime plus celui des thermostats dont l'identifiant commence par le même nombre (ex. 5 et 50)
+
+# 11/12/2026
+
+- Smartstart : correction de l'anticipation avec le plugin Agenda lorsque plusieurs événements définissent des modes (la position début/fin est désormais évaluée pour chaque événement)
+
 # 05/11/2026
 
 - Correction de l'affichage de `undefined` devant le nom des programmations de l'Agenda sans icône, dans l'onglet **Programmation**
