@@ -4,6 +4,10 @@
 >
 >If there is no information about the update, it means that the update only involves documentation, translations, or text.
 
+# 11/12/2026
+
+- Disabled devices are no longer queried by the daemon
+
 # 17/10/2026
 
 - Bug fixes

@@ -4,6 +4,10 @@
 >
 >Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
+# 11/12/2026
+
+- Deaktivierte Geräte werden vom Daemon nicht mehr abgefragt
+
 # 17/10/2026
 
 - Fehlerbehebungen

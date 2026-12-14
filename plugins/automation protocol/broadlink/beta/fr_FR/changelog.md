@@ -4,6 +4,10 @@
 >
 >S'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte.
 
+# 11/12/2026
+
+- Les équipements désactivés ne sont plus interrogés par le démon
+
 # 17/10/2026
 
 - Corrections de bugs

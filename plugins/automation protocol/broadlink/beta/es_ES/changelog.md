@@ -4,6 +4,10 @@
 >
 >Si no hay información sobre la actualización, es porque esta se refiere únicamente a cambios en la documentación, la traducción o el texto.
 
+# 11/12/2026
+
+- El demonio ya no consulta los dispositivos desactivados
+
 # 17/10/2026
 
 - Corrección de errores
