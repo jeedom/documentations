@@ -1,33 +1,51 @@
-# Changelog Ubiquiti Unifi Protect
+# Änderungsprotokoll Ubiquiti Unifi Protect
 
-# Changelog-Kamera
+# Änderungsprotokoll Kamera
 
 >**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen über die Aktualisierung vorliegen, liegt dies daran, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 28.09.2024
+# 24/08/2026
+
+- Hinzufügen neuer Kameras
+
+# 29/07/2026
+
+- Es wurde die Möglichkeit hinzugefügt, den **Aufnahmemodus** bei den Kameras G4 und G5 zu ändern. Sofern von Ihrer Anlage unterstützt, sind folgende Einstellungen möglich: *Immer*, *Nie*, *Zeitplan*, *Erkennungen*, *Adaptiv*; Details finden Sie in der Ubiquiti-Dokumentation. Falls Sie andere kompatible Kameramodelle besitzen, geben Sie uns bitte Feedback.
+- Behebung eines Fehlers beim Speichern eines Geräts
+- Überblick über die Konfigurationsseite des Plugins
+
+# 29/06/2026
+
+- Unterstützung für UCG Max hinzugefügt
+- Unterstützung für den G5 Turret Ultra hinzugefügt
+- Korrektur: In der Konfiguration wurde der Standardport „443“ angezeigt, tatsächlich wurde jedoch der Port „8443“ verwendet. Bei Protect 7.1 muss der Port „443“ verwendet werden. Überprüfen Sie daher die Konfiguration des Plugins und legen Sie den Port „8443“ fest, falls Ihre Installation dies erfordert.
+- Kleinere Korrekturen und Optimierungen
+- Bewertungen von maschinellen Übersetzungen
+
+# 28/09/2024
 
 - Unterstützung für Unifi Protect 4.1 und 5.0
 
-# 08.05.2024
+# 05/08/2024
 
 - Unterstützung für UVC G4 Doorbell Pro PoE und UP Chime PoE hinzugefügt
 
-# 15.01.2024
+# 15/01/2024
 
 - Vorbereitung auf Jeedom 4.4
 
-# 05.06.2023
+# 05/06/2023
 
-- UDM PRO SE hinzugefügt
-- Fügen Sie UVC G5 Pro hinzu
+- UDM PRO SE hinzufügen
+- Erweiterung um UVC G5 Pro
 
-# 26.04.2023
+# 26/04/2023
 
-- Unifios 2.3.10-Unterstützung
-- Ergänzung der Seite (für UDM PRO SE)
+- Unterstützung für Unifios 2.3.10
+- Website hinzufügen (für UDM PRO SE)
 
-# 12.11.2021
+# 11/12/2021
 
-- Unterstützung für neue Kameras
+- Unterstützung neuer Kameras

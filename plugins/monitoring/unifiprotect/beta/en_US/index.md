@@ -1,53 +1,54 @@
-# Unifi Protect plugin
+# Unifi Protect Plugin
 
 ## Description
 
-Plugin to connect Jeedom to Unifi Protect
+Plugin for connecting Jeedom to Unifi Protect
 
 >**IMPORTANT**
 >
->There is no official API for Unifi protect the plugin can therefore stop working overnight following an update of Unifi protect. Under no circumstances can Jeedom be held responsible and / or have the duty to correct
+>There is no official API for Unifi Protect, so the plugin may stop working overnight following an Unifi Protect update. Under no circumstances will Jeedom be held liable and/or have any obligation to fix this issue.
 
-## Compatibilité
+## Compatibility
 
-You can find [here](https://compatibility.jeedom.com/index.php?v=d&p=home&plugin=unifiprotect) the list of modules compatible with the plugin
+You can find [here](https://compatibility.jeedom.com/index.php?v=d&p=home&plugin=unifiprotect) List of modules compatible with the plugin
 
-## Plugin configuration
+## Plugin Configuration
 
-After installing the plugin, you just need to activate it. Some parameters must be entered in the plugin configuration :
+After installing the plugin, simply activate it. There are a few settings you'll need to enter in the plugin's configuration:
 
--   **Unifi protect controller** : You have to put the path to your Unifi controller (just the IP in most cases)
--   **Unifi protect user** : Indicate here a local user name (the user can be "Limeted Admin" with "View only" on Unifi Protect) 
--   **Unifi protect password** : Enter the user's password here
--   **Refresh rate** : Frequency of information requests to the controller (the lower it is, the more resources it will consume on it, beware of those on UDM-Pro)
--   **Do not collect events** : Do not recover the events from the cameras (allows to consume less resources but you lose the detection of movement / person / car /...)
--   **Find Unifi protect equipment** : Starts synchronization with Unifi Protect
+- **Unifi Protect Controller**: You need to enter the path to your Unifi controller (usually just the IP address)
+- **Unifi Protect User**: Enter a local username here (the user can be "Limited Admin" with "View only" permissions on Unifi Protect)
+- **Unifi Protect password**: Enter the user's password here
+- **Refresh rate**: Frequency of requests for information sent to the controller (the lower the rate, the more resources it will consume; please be careful if you are using UDM-Pro)
+- **Do not retrieve events**: Do not retrieve events from the cameras (this uses fewer resources, but you will not receive notifications for motion, person, or vehicle detection, etc.)
+- **Search for Unifi Protect devices**: Start synchronization with Unifi Protect
 
 >**IMPORTANT**
 >
->If you have the camera plugin installed the Unifi Protect plugin will automatically create the cameras in the camera plugin 
+>If you have the Camera plugin installed, the Unifi Protect plugin will automatically create the cameras in the Camera plugin
 
-## Information feedback
+## Feedback
 
-### Controleur
+### Controller
 
-- Etat
+- Status
 - Uptime
 - Last seen
-- SSH Active (SSH connection possible on the controller)
-- Code error
-- CPU usage
-- CPU temperature (If possible)
+- SSH Active (SSH connection to the controller is possible)
+- Error code
+- CPU Usage
+- CPU Temperature (if available)
 - Memory usage
 - Using tmpfs
-- Disk usage
+- Disk Usage
 
-### Camera 
+### Camera
 
 - Connected
-- Etat
+- Status
 - Last seen
-- Recording (is the camera recording)
-- Last event
-- Last event date
-- Last event score (if the event is a smart event)
+- Recording (Is the camera currently recording?)
+- Latest Event
+- Latest event date
+- Latest event score (if the event is a smart event)
+- Recording mode: *Always*, *Never*, *Scheduled*, *Detections*, *Adaptive*, and the option to change the settings.
