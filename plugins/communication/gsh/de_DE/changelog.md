@@ -1,247 +1,258 @@
-# Changelog Google Smarthome
+# Änderungsprotokoll Google Smart Home
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
+
+# 15/12/2026
+
+- Update der JWT-Bibliothek (Sicherheitspatch)
+- Kompatibilität mit der neuen Market-API für die Konfiguration von Google Home
+- Sichere Authentifizierung bei der Jeedom-Cloud über die Core-Sitzung
+
+# 24/08/2026
+
+- Aktualisierung der Übersetzungen
+- Fehlerbehebung
 
 # 11/06/2025
 
-- Ajout du type décodeur
-- Ajout de la prise en compte des différents modes sur un équipement de type Thermostat
-- Fehlerbehebung für PHP8
-- Correction de la gestion du MFA
+- Hinzufügen des Decoder-Typs
+- Einbeziehung der verschiedenen Betriebsmodi bei einem Gerät vom Typ „Thermostat“
+- Fehlerbehebung für PHP 8
+- Korrektur der MFA-Verwaltung
 
-# 11.06.2024
+# 06/11/2024
 
-- Fehlerbehebung für PHP8
-- Bessere Modusverwaltung
+- Fehlerbehebung für PHP 8
+- Bessere Verwaltung der Modi
 
-# 24.10.2024
+# 24/10/2024
 
-- Ein Fehler bei Modeausrüstung wurde behoben
+- Behebung eines Fehlers bei Geräten vom Typ „Mode“
 - Korrektur bei Geräten vom Typ Thermostat
-- Ein Fehler bei der Luftfeuchtigkeitswertmeldung wurde behoben
+- Behebung eines Fehlers bei der Übertragung der Feuchtigkeitswerte
 
-# 11.08.2024
+# 11/08/2024
 
-- Unterstützung umschalten
+- Unterstützung von Umschaltknöpfen
 
-# 09.05.2024
+# 09/05/2024
 
-- Fehlerbehebungen
+- Fehlerbehebung
 
-# 29.04.2024
+# 29/04/2024
 
-- Ein Fehler mit Jeedom 4.4 wurde behoben
-- Version nur kompatibel mit Jeedom 4.4 oder mehr
+- Behebung eines Fehlers in Jeedom 4.4
+- Diese Version ist nur mit Jeedom 4.4 oder höher kompatibel
 
-# 01.03.2024
+# 03/01/2024
 
 - Vorbereitung auf Jeedom 4.4
-- Verbesserte Lichtunterstützung
-- Fehlerbehebungen
-- Anzeige nur aktiver Geräte
+- Verbesserung der Beleuchtungsunterstützung
+- Fehlerbehebung
+- Nur aktive Geräte anzeigen
 
-# 14.10.2023
+# 14/10/2023
 
-- Soundbar-Typ hinzugefügt
-- Fehler bei der Authentifizierung im Standalone-Modus behoben (danke @bad)
-- Verbessertes Farbtemperaturmanagement (danke @apern)
-- Fehlerbehebungen
+- Typ „Soundbar“ hinzugefügt
+- Behebung eines Fehlers bei der Authentifizierung im Standalone-Modus (danke @bad)
+- Verbesserung der Farbtemperatursteuerung (danke @apern)
+- Fehlerbehebung
 
-# 12.09.2022
+# 12/09/2022
 
-- Fehler beim Feedback der Sensoren behoben (Achtung immer noch keine Anzeige in Google Home oder Sprachfeedback, man muss warten bis Google die Implementierung abgeschlossen hat)
-- Hinzufügen des Eco-Modus-Managements für Thermostate, danke @Corentin3011
+- Behebung eines Fehlers bei der Rückmeldung der Sensoren (Achtung: Es gibt weiterhin keine Anzeige in Google Home und keine Sprachrückmeldung; man muss abwarten, bis Google die Implementierung abgeschlossen hat)
+- Hinzufügung der Eco-Modus-Verwaltung für Thermostate, danke @Corentin3011
 
-# 02.06.2022
+# 02/06/2022
 
-- Optimierung des API-Schlüsselrotationsprozesses
+- Optimierung des Drehvorgangs des API-Schlüssels
 
-# 17.05.2022
+# 17/05/2022
 
-- Aktualisieren des Dokuments
+- Aktualisierung der Dokumentation
 
-# 12.05.2022
+# 12/05/2022
 
-- Bessere Verwaltung von Verknüpfungsdiagrammen, wenn ein Gerät/Befehl/Szenario in Google Smarthome verwendet wird
-- Aktualisieren des Dokuments
+- Bessere Verwaltung der Verknüpfungsdiagramme, wenn ein Gerät/Befehl/Szenario in Google Smart Home verwendet wird
+- Aktualisierung der Dokumentation
 
-# 27.09.2021
+# 27/09/2021
 
-- Möglichkeit, jede Anfrage von Google basierend auf einer Bedingung zu sperren
-- Möglichkeit, bei der Aufforderung zum Entsperren eines Schlosses keinen Code zu haben
+- Möglichkeit, alle Anfragen von Google basierend auf einer Bedingung zu blockieren
+- Möglichkeit, bei einer Anfrage zur Entriegelung eines Schlosses keinen Code anzugeben
 
-# 04/05/2021
+# 05/04/2021
 
-- Wechseln zu NodeJS 14
+- Umstellung auf Node.js 14
 
-# 03/02/2021
+# 02/03/2021
 
-- Hinzufügung neuer Art von Ausrüstung
-- Möglichkeit der Aktivierung der automatischen Drehung des API-Schlüssels
-- Fehlerbehebungen
+- Hinzufügen eines neuen Gerätetyps
+- Möglichkeit, die automatische Drehung des API-Schlüssels zu aktivieren
+- Fehlerbehebung
 
-# 25.09.2020
+# 25/09/2020
 
-- Fehler im Feedback zur Alarmaktivierung behoben
+- Behebung von Fehlern bei der Rückmeldung zur Alarmaktivierung
 
-# 21.09.2020
+# 21/09/2020
 
-- Verbesserte Thermostatunterstützung (kommt nicht vom Thermostat-Plugin)
-- Verbesserung des Konfigurationsfensters für Google Smarthome-Geräte
-- Fehlerbehebungen
+- Verbesserte Unterstützung für Thermostate (die nicht aus dem Thermostat-Plugin stammen)
+- Verbesserung des Konfigurationsfensters für Google Smart Home-Geräte
+- Fehlerbehebung
 
-# 08/02/2020
+# 02/08/2020
 
-- Fehlerbehebungen
+- Fehlerbehebung
 
 # 07/07/2020
 
->**Wichtig**
+>**WICHTIG**
 >
->Sie MÜSSEN ABSOLUT die Synchronisierung der Geräte anfordern und die Konfiguration von Jeedom an den Markt zurücksenden, damit das Plugin funktioniert
+>Man muss UNBEDINGT erneut eine Synchronisierung der Geräte anfordern und die Konfiguration über Jeedom an den Market zurücksenden, damit das Plugin funktioniert
 
->**Wichtig**
+>**WICHTIG**
 >
->Dieses Update ist schwerwiegend und kann trotz der vielen durchgeführten Tests Fehler aufweisen. Wir werden alles tun, um sie so schnell wie möglich zu korrigieren
+>Dieses Update ist umfangreich und kann trotz zahlreicher Tests Fehler enthalten. Wir werden alles tun, um diese so schnell wie möglich zu beheben.
 
-- Neugestaltung des Plugins zur Unterstützung weiterer Typen (Vorsicht, während der Testphase können keine Regressionen auftreten)
-- Hinzufügung vieler Arten
-- Fügen Sie viele Aktionen / Informationen hinzu
+- Überarbeitung des Plugins zur Unterstützung weiterer Typen (Achtung: Es können Regressionen auftreten, die während der Testphase nicht erkannt wurden)
+- Hinzufügen zahlreicher Typen
+- Zahlreiche Aktionen/Informationen hinzugefügt
 
-# 25.05.2020
+# 25/05/2020
 
-- Korrektur eines Rückgabeproblems, wenn es einen Code für die Bestellung gibt und dieser schlecht ist
-- Option hinzugefügt, um Google bei der Bestellung um Bestätigung zu bitten.
-- Unterdrückung einer falschen Fehlermeldung beim Speichern
+- Behebung eines Problems bei der Rückmeldung, wenn ein Code für die Bestellung vorliegt und dieser falsch ist
+- Es wurde eine Option hinzugefügt, mit der bei einer Bestellung eine Bestätigung von Google angefordert werden kann.
+- Beseitigung einer falschen Fehlermeldung beim Speichern
 
-# 15.05.2020
+# 15/05/2020
 
-- Standardaktivierung der lokalen Home-Ausführung
+- Standardmäßige Aktivierung der lokalen Ausführung
 
-# 15.05.2020
+# 15/05/2020
 
-- Wechseln zu neuen Servern (Update erforderlich, um neue Geräte hinzufügen / entfernen zu können)
+- Umstellung auf die neuen Server (obligatorisches Update, um neue Geräte hinzufügen oder entfernen zu können)
 
-# 05/07/2020
+# 07/05/2020
 
-- Verbesserte Installation von Nebengebäuden
+- Verbesserung der Installation der Nebengebäude
 
-# 05/04/2020
+# 04/05/2020
 
-- Optimisations
+- Optimierungen
 
-# 30.04.2020
+# 30/04/2020
 
-- Behebung eines Fehlers bei der Gerätesynchronisation
+- Behebung eines Fehlers bei der Synchronisierung der Geräte
 
-# 29.04.2020
+# 29/04/2020
 
-- Fehlerbehebungen
+- Fehlerbehebung
 
-# 28.04.2020
+# 28/04/2020
 
-- Fehlerbehebungen
-- Sonstige Optimierung
+- Fehlerbehebung
+- Verschiedene Optimierungen
 
-# 23.01.2020
+# 23/01/2020
 
-- Verbesserte Unterstützung für Thermostate (Möglichkeit, einen beliebigen Heiz- / Kalt- / Ausschaltbefehl zu wählen)
+- Verbesserte Unterstützung für Thermostate (Möglichkeit, beliebige Befehle für Heizen/Kühlen/Aus zu wählen)
 - Unterstützung der Farbtemperatur
-- Vorbereiten der Synchronisierungsunterstützung ohne Cache
+- Vorbereitung der Unterstützung für die Synchronisation ohne Cache
 
-# 12/11/2019
+# 11/12/2019
 
-- Verbesserte Lüfterunterstützung (jetzt nur ein / aus)
-- Zusätzliche Haubenstütze
-- Aktualisieren des Dokuments
+- Verbesserung der Lüfterunterstützung (derzeit nur Ein/Aus)
+- Unterstützung für Dunstabzugshauben hinzugefügt
+- Aktualisierung der Dokumentation
 
-# 15.10.2019
+# 15/10/2019
 
-- Automatisches Senden der Konfiguration an den Markt während der Installation
+- Automatische Übermittlung der Konfiguration an den Market während der Installation
 
-# 26.08.2019
+# 26/08/2019
 
-- Fehlerbehebungen
+- Fehlerbehebung
 
-# 23.08.2019
-
-- Aktualisieren des Dokuments
-
-# 06/08/2019
-
-- Aktualisieren des Dokuments
-
-# 06/03/2019
-
-- Fehlerbehebungen
-- Aktualisieren des Dokuments
-- Hinzufügen von Informationen zum Abonnementstatus für Sprachdienste
-
-# 31.05.2019
-
-- Aktualisieren des Dokuments
-- Fehlerbehebungen
-- Typ hinzufügen
-- Möglichkeit, Informationen über den generischen Typ zu erhalten, die beim Klicken auf das NOK-Etikett erforderlich sind
-- Wichtig : Ab dem 01.06.2019 werden Sprachdienste kostenpflichtig. Sie können Ihren Status auf Ihrer Profilseite auf dem Markt sehen
-
-# 13.05.2019
-
-- Aktualisieren des Dokuments
-
-# 05/09/2019
-
-- Inversion der Inversion der Fenster (um mit Google übereinzustimmen)
-- Fehlerbehebungen
-- Unterstützung für neue Arten von Geräten
-- verschiedene Verbesserungen
-
-# 24.04.2019
-
-- Fehlerbehebungen
-
-# 02/08/2019
-
-- Unterstützung von Alarmmodi auf der Jeedom-Seite (funktioniert noch nicht auf der Google-Seite...)
-- Inversion an Rollläden und Jalousien hinzugefügt
-- Hinzufügen von Fernsehgeräten (erfordert Jeedom 3.3.x oder mehr)
-- Hinzufügen eines Lautstärkereglers und eines Medienbefehls (Stopp, Pause, Wiedergabe, Weiter, Zurück) für den Lautsprechertyp (erfordert Jeedom 3.3.x oder mehr)
-- Behebung eines Problems der Nicht-Deaktivierung des Getriebes beim Deaktivieren eines Geräts
-
-# 01/07/2018
+# 23/08/2019
 
 - Aktualisierung der Dokumentation
-- Fügen Sie eine Option hinzu, um das Öffnen / Schließen der Fensterläden umzukehren
-- Hinzufügen von Optionen für den Thermostat
-- Statusunterstützung melden
-- Unterstützung einer Bestätigung während einer Aktion (Aufmerksamkeitsüberprüfungsmodus ist auf Google-Seite fehlerhaft, Codemodus funktioniert)
-- Hinzufügen von Sensoren (funktioniert noch nicht, kein von Google gelistetes Dokument)
+
+# 08/06/2019
+
+- Aktualisierung der Dokumentation
+
+# 03/06/2019
+
+- Fehlerbehebung
+- Aktualisierung der Dokumentation
+- Ergänzung von Informationen zum Status des Abonnements für Sprachdienste
+
+# 31/05/2019
+
+- Aktualisierung der Dokumentation
+- Fehlerbehebung
+- Typ hinzufügen
+- Möglichkeit, beim Klicken auf das NOK-Label Informationen zu den erforderlichen generischen Typen anzuzeigen
+- WICHTIG: Ab dem 01.06.2019 sind Sprachdienste kostenpflichtig. Ihren Status können Sie auf Ihrer Profilseite im Market unter dem Reiter „Meine Dienste“ einsehen.
+
+# 13/05/2019
+
+- Aktualisierung der Dokumentation
+
+# 09/05/2019
+
+- Umkehrung der Rollladenumkehr (zur Anpassung an Google)
+- Fehlerbehebung
+- Unterstützung neuer Gerätetypen
+- verschiedene Verbesserungen
+
+# 24/04/2019
+
+- Fehlerbehebung
+
+# 08/02/2019
+
+- Unterstützung der Alarmmodi auf der Jeedom-Seite (funktioniert auf der Google-Seite noch nicht...)
+- Hinzufügen der Umkehrfunktion für Rollläden und Jalousien
+- Fernseher hinzufügen (erfordert Jeedom 3.3.x oder höher)
+- Hinzufügen der Lautstärkeregelung und der Mediensteuerung (Stopp, Pause, Wiedergabe, Nächster, Vorheriger) für den Lautsprechertyp (erfordert Jeedom 3.3.x oder höher)
+- Behebung eines Problems, bei dem die Übertragung beim Deaktivieren eines Geräts nicht deaktiviert wurde
+
+# 07/01/2018
+
+- Aktualisierung der Dokumentation
+- Hinzufügen einer Option zum Umkehren des Öffnens/Schließens der Rollläden
+- Erweiterung der Thermostat-Optionen
+- Unterstützung des Report-Status
+- Unterstützung einer Bestätigung bei einer Aktion (Achtung: Der Validierungsmodus weist auf Google-Seite einen Fehler auf, der Code-Modus funktioniert)
+- Hinzufügen von Sensoren (funktioniert noch nicht, keine Dokumentation seitens Google)
 - Jalousien hinzufügen
-- Hinzufügen von Fenstern (funktioniert noch nicht, kein von Google gelistetes Dokument)
-- Hinzufügen von Türen (funktioniert noch nicht, kein von Google gelistetes Dokument)
+- Fenster hinzufügen (funktioniert noch nicht, keine Dokumentation seitens Google)
+- Hinzufügen von Türen (funktioniert noch nicht, keine Dokumentation seitens Google)
 
-# 25.11.2008
+# 25/11/2018
 
-- Aktualisieren des Dokuments
+- Aktualisierung der Dokumentation
 
-# 10/04/2018
+# 04/10/2018
 
-- Unterstützung der Fensterläden (Aufmerksamkeit ist auf Google-Seite nicht offiziell)
+- Unterstützung für Rollläden (Achtung: Dies ist seitens Google inoffiziell)
 
-# 31.07.2008
+# 31/07/2018
 
-- Fehlerbehebungen
+- Fehlerbehebung
 
-# 17.07.2008
+# 17/07/2018
 
-- Aktualisieren des Dokuments
+- Aktualisierung der Dokumentation
 
-# 07/10/2018
+# 10/07/2018
 
-- Fehlerbehebungen
+- Fehlerbehebung
 
-# 07/06/2018
+# 06/07/2018
 
-- Fehlerbehebungen
+- Fehlerbehebung

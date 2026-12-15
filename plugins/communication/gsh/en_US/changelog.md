@@ -1,247 +1,258 @@
-# Changelog Google Smarthome
+# Google Smart Home Changelog
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
+
+# 15/12/2026
+
+- JWT library update (security fix)
+- Compatibility with the new Market API for Google Home setup
+- Secure authentication with the Jeedom Cloud via the Core session
+
+# 24/08/2026
+
+- Translation Update
+- Bug fixes
 
 # 11/06/2025
 
-- Ajout du type décodeur
-- Ajout de la prise en compte des différents modes sur un équipement de type Thermostat
-- Bug fix for PHP8
-- Correction de la gestion du MFA
+- Add decoder type
+- Added support for different modes on thermostat-type devices
+- Bug fix for PHP 8
+- Fixes to MFA management
 
 # 06/11/2024
 
-- Bug fix for PHP8
-- Better mode management
+- Bug fix for PHP 8
+- Improved mode management
 
-# 10/24/2024
+# 24/10/2024
 
-- Fixed a bug on fashion type equipment
-- Correction on Thermostat type equipment
-- Fixed a bug on the humidity value feedback
+- Fixed a bug related to "mode" devices
+- Fix for Thermostat-type devices
+- Fixed a bug related to humidity readings
 
 # 11/08/2024
 
 - Toggle support
 
-# 05/09/2024
+# 09/05/2024
 
-- Bugfix
+- Bug fixes
 
-# 04/29/2024
+# 29/04/2024
 
-- Fixed a bug with Jeedom 4.4
-- Version only compatible with Jeedom 4.4 or more
+- Bug fix for Jeedom 4.4
+- This version is only compatible with Jeedom 4.4 or later
 
 # 03/01/2024
 
-- Preparing for jeedom 4.4
-- Improved light support
-- Bugfix
-- Display of active devices only
+- Preparing for Jeedom 4.4
+- Improved lighting support
+- Bug fixes
+- Show only active devices
 
 # 14/10/2023
 
-- Added Soundbar type
-- Fixed a bug on authentication in standalone mode (thanks @bad)
-- Improved color temperature management (thanks @apern)
-- Bugfix
+- Added the "Soundbar" type
+- Fixed a bug with authentication in standalone mode (thanks @bad)
+- Improvements to color temperature management (thanks @apern)
+- Bug fixes
 
-# 09/12/2022
+# 12/09/2022
 
-- Fixed a bug on the feedback from the Sensors (be careful still no display in Google Home or voice feedback, you have to wait for Google to finish the implementation)
-- Addition of Eco mode management for thermostats, thanks @Corentin3011
+- Fixed a bug related to sensor feedback (note: there is still no display in Google Home or voice feedback; we have to wait for Google to finish implementing this feature)
+- Added Eco mode support for thermostats—thanks, @Corentin3011
 
 # 02/06/2022
 
-- Optimization of the api key rotation process
+- Optimization of the API key rotation process
 
-# 05/17/2022
+# 17/05/2022
 
-- Updating the doc
+- Documentation Update
 
-# 05/12/2022
+# 12/05/2022
 
-- Better management of link graphs when an equipment/command/scenario is used in Google Smarthome
-- Updating the doc
+- Improved management of link graphs when a device, command, or scenario is used in Google Smart Home
+- Documentation Update
 
-# 09/27/2021
+# 27/09/2021
 
-- Possibility to ban any request from Google based on a condition
-- Possibility of not having a code when requesting to unlock a lock
+- Option to block all Google requests based on a specific condition
+- Option to skip entering a code when requesting to unlock a lock
 
-# 04/05/2021
+# 05/04/2021
 
-- Switching to nodejs 14
+- Upgrade to Node.js 14
 
-# 03/02/2021
+# 02/03/2021
 
-- Addition of new type of equipment
-- Possibility of activating the automatic rotation of the API key
-- Bugfix
+- Adding a new type of device
+- Option to enable automatic rotation of the API key
+- Bug fixes
 
-# 09/25/2020
+# 25/09/2020
 
-- Fixed bugs on alarm activation feedback
+- Bug fixes related to the alarm reactivation feedback
 
-# 09/21/2020
+# 21/09/2020
 
-- Improved thermostats support (not coming from the thermostat plugin)
-- Improvement of the configuration window for Google Smarthome devices
-- Bugfix
+- Improved support for thermostats (not provided by the thermostat plugin)
+- Improvements to the Google Smart Home device configuration window
+- Bug fixes
 
-# 08/02/2020
+# 02/08/2020
 
-- Bugfix
+- Bug fixes
 
 # 07/07/2020
 
->**Important**
+>**IMPORTANT**
 >
->You MUST ABSOLUTELY request equipment synchronization and send the configuration back to the market from Jeedom for the plugin to work
+>You MUST resynchronize the devices and resubmit the configuration to the market from Jeedom for the plugin to work
 
->**Important**
+>**IMPORTANT**
 >
->This update is major and may have bugs despite the many tests performed. We will do everything to correct them as quickly as possible
+>This is a major update and may contain bugs despite extensive testing. We will do everything we can to fix them as quickly as possible.
 
-- Redesign of the plugin to support more types (be careful there may be regressions not seen during the test phase)
+- Rewrite of the plugin to support more types (note: there may be regressions that were not detected during testing)
 - Addition of many types
-- Add many actions / info
+- Added numerous actions/info
 
-# 05/25/2020
+# 25/05/2020
 
-- Correction of a return problem if there is a code for the order and it is bad
-- Added option to ask google for confirmation when ordering.
-- Suppression of a false error message when saving
+- Fixed an issue with the response if there is a code for the command and it is incorrect
+- Added an option to ask Google for confirmation when placing a command.
+- Fixed a false error message that appeared during saving
 
-# 05/15/2020
+# 15/05/2020
 
-- Default activation of local home execution
+- Default activation of the local home execution environment
 
-# 05/15/2020
+# 15/05/2020
 
-- Switching to new servers (update required to be able to add / remove new equipment)
+- Migration to the new servers (mandatory update required to add or remove new devices)
 
-# 05/07/2020
+# 07/05/2020
 
-- Improved installation of outbuildings
+- Improvements to the installation of outbuildings
 
-# 05/04/2020
+# 04/05/2020
 
-- Optimisations
+- Optimizations
 
-# 04/30/2020
+# 30/04/2020
 
-- Correction of a bug on equipment synchronization
+- Fixed a bug related to device synchronization
 
-# 04/29/2020
+# 29/04/2020
 
-- Bugfix
+- Bug fixes
 
-# 04/28/2020
+# 28/04/2020
 
-- Bugfix
-- Miscellaneous optimization
+- Bug fixes
+- Various optimizations
 
-# 01/23/2020
+# 23/01/2020
 
-- Improved support for thermostats (possibility to choose any heating / cold / off command)
+- Improved thermostat support (ability to select any heating/cooling/off command)
 - Color temperature support
-- Preparing for synchronization support without cache
+- Preparing the cache-free synchronization backend
 
-# 12/11/2019
+# 11/12/2019
 
-- Improved fan support (on / off now only)
-- Addition of hood support
-- Updating the doc
+- Improved fan support (currently on/off only)
+- Added support for range hoods
+- Documentation Update
 
-# 10/15/2019
+# 15/10/2019
 
-- Automatic sending of the configuration to the market during installation
+- Automatically send the configuration to the market during installation
 
-# 08/26/2019
+# 26/08/2019
 
-- Bugfix
+- Bug fixes
 
-# 08/23/2019
+# 23/08/2019
 
-- Updating the doc
+- Documentation Update
 
-# 06/08/2019
+# 08/06/2019
 
-- Updating the doc
+- Documentation Update
 
-# 06/03/2019
+# 03/06/2019
 
-- Bugfix
-- Updating the doc
-- Addition of information on the subscription status to voice services
+- Bug fixes
+- Documentation Update
+- Added information about the status of the voice service subscription
 
-# 05/31/2019
+# 31/05/2019
 
-- Updating the doc
-- Bugfix
-- Add type
-- Possibility of having information on the generic type required when clicking on the NOK label
-- Important : from 01/06/2019 the voice services become chargeable, you can see your status on your profile page on the market, tab my services
+- Documentation Update
+- Bug fixes
+- Add Type
+- Option to view information about the required generic types when clicking on the NOK label
+- IMPORTANT: Starting June 1, 2019, voice services will be subject to a fee. You can check your status on your profile page in the Market, under the "My Services" tab.
 
-# 05/13/2019
+# 13/05/2019
 
-- Updating the doc
+- Documentation Update
 
-# 05/09/2019
+# 09/05/2019
 
-- Inversion of the inversion of the panes (to agree with google)
-- Bugfix
+- Reversing the shutter reversal (to align with Google)
+- bug fixes
 - support for new types of equipment
 - various improvements
 
-# 04/24/2019
+# 24/04/2019
 
-- Bugfix
+- Bug fixes
 
-# 02/08/2019
+# 08/02/2019
 
-- Support of modes on the alarm on the Jeedom side (not yet working on the Google side...)
-- Added inversion on shutters and blinds
-- Adding TVs (requires jeedom 3.3.x or more)
-- Addition of volume control and media command (stop, pause, play, next, previous) for the speaker type (requires jeedom 3.3.x or more)
-- Correction of a problem of non-deactivation of the transmission when deactivating an equipment
+- Support for alarm modes on the Jeedom side (doesn't work on the Google side yet...)
+- Added reverse function for shutters and blinds
+- Adding TVs (requires Jeedom 3.3.x or later)
+- Added volume control and media commands (stop, pause, play, next, previous) for speaker types (requires Jeedom 3.3.x or later)
+- Fixed an issue where transmission was not disabled when a device was turned off
 
-# 01/07/2018
+# 07/01/2018
 
-- Documentation update
-- Add an option to reverse the opening / closing of the shutters
-- Addition of options for the thermostat
-- Report state support
-- Support of a confirmation during an action (attention validation mode is bugged on Google side, code mode works)
-- Adding sensors (not yet working, no Google listed doc)
+- Documentation Update
+- Added an option to reverse the opening/closing of the shutters
+- Adding options for the thermostat
+- Support for report state
+- Support for confirmation during an action (note: the validation mode has a bug on Google's end; the code mode works)
+- Adding sensors (doesn't work yet; no documentation available from Google)
 - Adding blinds
-- Adding windows (not yet working, no Google listed doc)
-- Adding doors (not yet working, no Google listed doc)
+- Adding windows (doesn't work yet; no documentation available from Google)
+- Adding ports (doesn't work yet; no documentation available from Google)
 
-# 11/25/2018
+# 25/11/2018
 
-- Updating the doc
+- Documentation Update
 
-# 10/04/2018
+# 04/10/2018
 
-- Support of the shutters (attention it is not official on the Google side)
+- Support for shutters (please note: this is unofficial on Google's part)
 
-# 07/31/2018
+# 31/07/2018
 
-- Bugfix
+- Bug fixes
 
-# 07/17/2018
+# 17/07/2018
 
-- Updating the doc
+- Documentation Update
 
-# 07/10/2018
+# 10/07/2018
 
-- Bugfix
+- Bug fixes
 
-# 07/06/2018
+# 06/07/2018
 
-- Bugfix
+- Bug fixes

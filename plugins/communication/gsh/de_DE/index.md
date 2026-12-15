@@ -1,361 +1,361 @@
-# Google Smarthome Plugin
+# Google Smart Home-Plugin
 
-Dieses Plugin ermöglicht es Ihnen :
+Dieses Plugin ermöglicht Folgendes:
 
-- Verwenden Sie die native Implementierung von Google für die Verwaltung verbundener Objekte
+- die native Implementierung von Google für die Verwaltung vernetzter Objekte nutzen
 
-Es kann auf zwei Arten funktionieren :
+Es gibt zwei Betriebsarten:
 
-- Standalone : Sie erstellen die Anwendungen im Entwicklungsmodus auf Google-Seite und verbinden dann Ihren Jeedom mit dem Google-Dienst
-- Wolke : über einen Cloud-Service von Jeedom
-
-> **Wichtig**
->
-> Für den Cloud-Modus ist ein Abonnement für Sprachdienste erforderlich (3 Monate kostenlos beim Kauf des Plugins)). Sie können Ihr Abonnement verwalten [hier](https://market.jeedom.com/index.php?v=d&p=profils#services)
+- Standalone: Sie erstellen die Anwendungen im Entwicklermodus auf der Google-Seite und verbinden anschließend Ihr Jeedom mit dem Google-Dienst
+- Cloud: über einen von Jeedom bereitgestellten Cloud-Dienst
 
 > **Wichtig**
 >
-> Für GOOGLE muss Ihr Jeedom in HTTPS (das Plugin funktioniert nicht in HTTP) mit einem gültigen Zertifikat (daher kein selbstsigniertes Zertifikat) zugänglich sein)
->
-> Dank der Power- oder Ultimate Service Packs ist Ihr Jeedom über HTTPS zugänglich.
-> Wenn Sie über ein Community Service Pack verfügen, müssen Sie selbst ein SSL-Zertifikat installieren, das von einer Zertifizierungsstelle ausgestellt wurde (z: Lassen Sie uns verschlüsseln).
+> Für den Cloud-Modus ist ein Abonnement für Sprachdienste erforderlich (3 Monate gratis beim Kauf des Plugins). Sie können Ihr Abonnement verwalten [hier](https://market.jeedom.com/index.php?v=d&p=profils#services)
 
 > **Wichtig**
 >
-> Das Plugin unterstützt keine Geräte mit Doppelfunktionen (2 Ausgänge wie bestimmte zwave Fibaro-Module)). Sie müssen unbedingt 2 virtuelle durchlaufen, um es aufzuschlüsseln.
+> GOOGLE schreibt vor, dass Ihr Jeedom über HTTPS erreichbar sein muss (das Plugin funktioniert nicht über HTTP) und über ein gültiges Zertifikat verfügen muss (also kein selbstsigniertes Zertifikat).
+>
+> Dank der Service Packs „Power“ oder „Ultimate“ ist Ihr Jeedom über HTTPS erreichbar.
+> Wenn Sie über ein Community Service Pack verfügen, müssen Sie selbst ein von einer Zertifizierungsstelle ausgestelltes SSL-Zertifikat installieren (z. B. Let's Encrypt).
+
+> **Wichtig**
+>
+> Das Plugin unterstützt keine Geräte mit Doppelfunktionen (2 Ausgänge, wie bei einigen Fibaro-Z-Wave-Modulen). Man muss unbedingt zwei virtuelle Ausgänge verwenden, um die Funktion aufzuteilen.
 
 # Cloud-Modus
 
-> **Wichtig**
+> **WICHTIG**
 >
-> Es ist wichtig, die folgenden Schritte in der angegebenen Reihenfolge auszuführen !!!
+> Es ist wichtig, die folgenden Schritte in der angegebenen Reihenfolge durchzuführen!!!
 
-> **Wichtig**
+> **WICHTIG**
 >
-> Wenn Sie eine Fehlermeldung erhalten, dass Ihr Benutzerpasswort oder Passwort falsch ist, müssen Sie dies tun :
-> - Überprüfen Sie, ob Google Home auf dem Markt aktiv ist
-> - Wenn dies der Fall ist, sind Sie sich Ihrer Kennungen sicher (seien Sie vorsichtig, Sie müssen die Groß-/Kleinschreibung beachten)) ?
-> - Wenn dies der Fall ist, ändern Sie Ihr Passwort im Markt und speichern Sie es in der Konfiguration des Sprachassistentendienstes (Marktprofilseite, Registerkarte „Meine Dienste“)
+> Wenn Sie eine Fehlermeldung erhalten, die besagt, dass Ihr Passwort oder Ihr Benutzername falsch ist, müssen Sie Folgendes tun:
+> - Überprüfen Sie, ob Google Home im Market aktiv ist
+> - Falls dies der Fall ist, sind Sie sich sicher, dass Ihre Anmeldedaten korrekt sind (bitte beachten Sie die Groß- und Kleinschreibung)?
+> - Falls dies der Fall ist, ändern Sie Ihr Passwort im Market und in den Einstellungen des Sprachassistenten-Dienstes (Market-Profilseite, Registerkarte „Meine Dienste“) und speichern Sie die Änderungen.
 
-Gehen Sie nach der Installation des Plugins einfach zur Konfiguration des Plugins, wählen Sie den Cloud-Modus und klicken Sie auf "Senden" (dadurch werden die Verbindungsinformationen an die Plugin-API auf dem Markt gesendet)
+Nach der Installation des Plugins müssen Sie lediglich die Plugin-Einstellungen aufrufen, den Cloud-Modus auswählen und dann auf „Senden“ klicken (dadurch werden die Anmeldedaten an die API des Plugins im Market gesendet).
 
-Dann müssen Sie in Jeedom in Kommunikation/Google Smarthome auf Speichern klicken, um Ihre Erstkonfiguration zu senden. Sie benötigen mindestens ein Gerät in OK (andernfalls wird beim Verbinden von Google Home <-> Jeedom eine Fehlermeldung angezeigt)
+Anschließend müssen Sie in Jeedom unter „Kommunikation/Google Smart Home“ auf „Speichern“ klicken, um Ihre Erstkonfiguration zu übermitteln. Es muss mindestens ein Gerät den Status „OK“ aufweisen (andernfalls kommt es bei der Verbindung mit Google Home zu Problemen). <-> Jeedom (sonst kommt es zu einem Fehler)
 
-Dann müssen Sie in der Google Home-Anwendung zur ersten Registerkarte gehen und auf Hinzufügen klicken (das +) :
+Anschließend müssen Sie in der Google Home-App auf die erste Registerkarte gehen und auf „Hinzufügen“ (das „+“) klicken:
 
 ![gsh](../images/gsh29.png)
 
-Konfigurieren Sie dann ein Gerät :
+Anschließend ein Gerät konfigurieren:
 
 ![gsh](../images/gsh30.png)
 
-Ein "Funktioniert mit Google" :
+Zu „Funktioniert mit Google“:
 
 ![gsh](../images/gsh31.png)
 
-Suchen Sie dann in der Liste mit der Suchschaltfläche (Lupe oben rechts) nach "Jeedom Smarthome" und klicken Sie darauf :
+Suchen Sie anschließend in der Liste mit der Suchfunktion (Lupe oben rechts) nach „Jeedom Smarthome“ und klicken Sie darauf:
 
 ![gsh](../images/gsh32.png)
 
-Geben Sie Ihre Marktkennungen ein (also die Märkte, nicht die Ihrer Jeedom).
+Geben Sie hier Ihre Market-Zugangsdaten ein (also die von Market, nicht die von Jeedom).
 
 ![gsh](../images/gsh6.png)
 
-Unter Plugins -> Kommunikation -> Google Smarthome können Sie Ihre verschiedenen Geräte konfigurieren (siehe Kapitel Plugin-Konfiguration))
+Unter „Plugins“ -> „Kommunikation“ -> „Google Smart Home“ können Sie Ihre verschiedenen Geräte konfigurieren (siehe Abschnitt „Konfiguration des Plugins“)
 
->**Notiz**
+>**HINWEIS**
 >
->Um vom Standalone-Modus in den Cloud-Modus zu wechseln, müssen Sie :
->- Im Plugin in die Cloud gehen und dann speichern
->- 24h warten
->- In der Google-Startanwendung müssen Sie testsmarthome (Ihre eigenständige Anwendung) trennen)
->- In Kommunikation/Google Smarthome müssen Sie auf Speichern klicken, um Ihre Erstkonfiguration zu senden
->- Verknüpfen Sie Jeedom Smarthome in Google Home
+>Um vom Standalone-Modus in den Cloud-Modus zu wechseln, müssen Sie:
+>- Im Plugin auf „Cloud“ umschalten und dann speichern
+>- 24 Stunden warten
+>- In der Google Home-App müssen Sie „testsmarthome“ (Ihre eigenständige App) entkoppeln
+>- Unter „Kommunikation/Google Smart Home“ müssen Sie auf „Speichern“ klicken, um Ihre Erstkonfiguration zu übermitteln
+>- Jeedom Smarthome mit Google Home verknüpfen
 
 
-> **Wichtig**
+> **WICHTIG**
 >
->Für jede Änderung der Konfiguration der an Google Home gesendeten Geräte (Hinzufügen von Geräten, Löschen von Geräten, Ändern eines generischen Auftragstyps) muss dann unbedingt Plugin -> Kommunikation -> Googme Smarthome aufgerufen werden speichern
+>Jede Änderung an der Konfiguration der an Google Home übermittelten Geräte (Hinzufügen eines Geräts, Entfernen eines Geräts, Ändern eines Befehlstyps) erfordert zwingend, dass Sie zu „Plugin -> Kommunikation -> Google Smart Home“ navigieren und anschließend die Änderungen speichern.
 
 # Standalone-Modus
 
-> **Wichtig**
+> **WICHTIG**
 >
-> Google ändert die Benutzeroberfläche (sehr) oft, wir verfügen nicht über die personellen Ressourcen, um jedes Mal alle Screenshots erneut zu erstellen. Daher kann es zu großen Unterschieden zwischen den Aufnahmen und der Realität kommen
+> Da Google die Benutzeroberfläche (sehr) häufig ändert, verfügen wir nicht über die personellen Ressourcen, um jedes Mal alle Screenshots neu zu erstellen. Daher kann es zu erheblichen Abweichungen zwischen den Screenshots und der Realität kommen.
 
-> **Wichtig**
+> **WICHTIG**
 >
-> Wenn Sie den Cloud-Modus verwendet haben, sollten Sie diesen Teil nicht ausführen !!! Gehen Sie direkt zum Kapitel „Plugin-Konfiguration“"
+> Wenn Sie den Cloud-Modus verwendet haben, dürfen Sie diesen Abschnitt auf keinen Fall ausführen!!! Fahren Sie direkt mit dem Kapitel „Konfiguration des Plugins“ fort.
 
-> **Wichtig**
+> **WICHTIG**
 >
-> Der Standalone-Modus ist ein "Betrug", da Sie bei Google im Entwicklungsmodus eine Anwendung erstellen, die die Synchronisierung nur für 3 Tage nach Aktivierung des Testmodus ermöglicht. Wenn Sie also Geräte hinzufügen oder ändern, aktivieren Sie den Testmodus alle 3 Tage erneut, um eine Synchronisierung durchführen zu können. Achtung, wir sprechen von einer Änderung der Konfiguration, wenn Sie keine Geräte hinzufügen oder ändern. Es gibt nichts zu tun. Die Anwendung funktioniert ohne zeitliche Begrenzung
+> Der Standalone-Modus ist ein „Reinfall“, da man dadurch eine App bei Google im Entwicklungsmodus erstellen muss, die eine Synchronisierung erst für drei Tage nach Aktivierung des Testmodus zulässt. Beim Hinzufügen oder Bearbeiten von Geräten muss man daher den Testmodus alle drei Tage erneut aktivieren, um eine Synchronisierung durchführen zu können. Achtung: Es handelt sich hier ausdrücklich um eine Änderung der Konfiguration. Wenn Sie keine Geräte hinzufügen oder ändern, müssen Sie nichts tun – die App funktioniert ohne zeitliche Begrenzung.
 
-> **Wichtig**
+> **WICHTIG**
 >
-> Da es sich bei der Anwendung um eine Entwickleranwendung auf der Google-Seite handelt, können sie diese jederzeit ausschneiden, löschen oder die Regeln ändern. In diesem Fall kann Jeedom im Falle einer Fehlfunktion nicht zur Verantwortung gezogen werden.
+> Da es sich bei der App um eine von Google entwickelte Anwendung handelt, kann Google diese jederzeit deaktivieren, entfernen oder die Regeln ändern. In diesem Fall kann Jeedom in keinem Fall für etwaige Funktionsstörungen haftbar gemacht werden.
 
-> **Wichtig**
+> **WICHTIG**
 >
-> Damit die Anwendung (en) funktionieren, ist es wichtig, dass sich Ihr Jeedom in https mit einem gültigen Zertifikat befindet (wenn Sie über ein Service Pack verfügen, ist dafür ein DNS-Zugriff vorhanden)
+> Damit die Anwendung(en) funktionieren, muss Ihr Jeedom unbedingt über eine HTTPS-Verbindung mit einem gültigen Zertifikat verfügen (wenn Sie ein Service Pack haben, dient der DNS-Zugang genau diesem Zweck).
 
-Zur Erinnerung, das Plugin ermöglicht es Ihnen :
+Zur Erinnerung: Das Plugin ermöglicht Folgendes:
 
-- Verwenden Sie die native Implementierung von Google für die Verwaltung verbundener Objekte
-- Verwenden Sie Jeedom-Interaktionen mit "Sprechen Sie mit ..."
+- die native Implementierung von Google für die Verwaltung vernetzter Objekte nutzen
+- Jeedom-Interaktionen mithilfe von „Mit … sprechen“ nutzen
 
-Es sind daher 2 Anwendungen bei Google gelistet : eine für den Google Smarthome-Teil und eine für den Interaktionsteil (Sie können natürlich nur einen der beiden machen))
+Es gibt also zwei Apps auf der Google-Seite: eine für den Google-SmartHome-Bereich und eine für die Interaktion (Sie können natürlich auch nur eine der beiden verwenden).
 
-## Google Smarthome App
+## Google Smart Home-App
 
-Komm schon [hier](https://console.actions.google.com) Klicken Sie dann auf "Projekt hinzufügen / importieren""
+Los geht’s [hier](https://console.actions.google.com) und klicken Sie dann auf „Add/import project“
 
 ![gsh](../images/gsh7.png)
 
-Geben Sie dem Projekt einen Namen, ändern Sie die Standardsprache und -region und bestätigen Sie :
+Geben Sie dem Projekt einen Namen, ändern Sie die Standardsprache und -region und bestätigen Sie:
 
 ![gsh](../images/gsh8.png)
 
-Wählen Sie "Home Control"" :
+Wählen Sie „Home Control“ aus:
 
 ![gsh](../images/gsh9.png)
 
-Klicken Sie auf "Smarthome" :
+Klicken Sie auf „Smarthome“:
 
 ![gsh](../images/gsh10.png)
 
-Klicken Sie auf "Benennen Sie Ihre Smart Home-Aktion"" :
+Klicken Sie auf „Name your Smart Home action“:
 
 ![gsh](../images/gsh11.png)
 
-Setzen Sie "smarthome test" und validieren Sie (Schaltfläche Speichern oben rechts) :
+Geben Sie „test smarthome“ ein und bestätigen Sie (Schaltfläche „Save“ oben rechts):
 
 ![gsh](../images/gsh12.png)
 
-Klicken Sie dann links auf "Aktionen" :
+Klicken Sie anschließend links auf „Aktionen“:
 
 ![gsh](../images/gsh13.png)
 
-Dann "Fügen Sie Ihre erste Aktion hinzu" :
+Dann „Add your first action“:
 
 ![gsh](../images/gsh14.png)
 
-Sie müssen hier die Ankunfts-URL von Jeedom angeben. Um es zu haben, ist es sehr einfach: In Jeedom müssen Sie zur Plugin-Verwaltungsseite gehen, den "Standalone" -Modus auswählen (und nebenbei speichern). Die URL heißt "Fulfillment URL""
+Hier muss die Ziel-URL von Jeedom angegeben werden. Diese zu erhalten ist ganz einfach: Gehen Sie in Jeedom auf die Verwaltungsseite des Plugins, wählen Sie dort den Modus „Standalone“ aus (und speichern Sie die Einstellung dabei), die URL ist diejenige, die als „Fulfillment URL“ bezeichnet wird.
 
 ![gsh](../images/gsh15.png)
 
-Gehen Sie dann zu "Kontoverknüpfung" (linkes Menü) :
+Gehen Sie anschließend zu „Account linking“ (Menü auf der linken Seite):
 
 ![gsh](../images/gsh13.png)
 
-Wählen Sie "Nein, ich möchte nur die Kontoerstellung auf meiner Website zulassen" und klicken Sie auf "Weiter"" :
+Wählen Sie „Nein, ich möchte die Erstellung von Konten nur auf meiner Website zulassen“ und klicken Sie auf „Weiter“:
 
 ![gsh](../images/gsh16.png)
 
 
-Wählen Sie "OAuth" und dann "Autorisierungscode" und klicken Sie auf "Weiter"" :
+Wählen Sie „OAuth“, dann „Autorisierungscode“ und klicken Sie auf „Weiter“:
 
 ![gsh](../images/gsh17.png)
 
-Füllen Sie dann die 4 Felder gemäß der Plugin-Konfigurationsseite aus und klicken Sie auf "Weiter"" :
+Füllen Sie anschließend die 4 Felder entsprechend der Konfigurationsseite des Plugins aus und klicken Sie dann auf „Weiter“:
 
 ![gsh](../images/gsh18.png)
 
-> **Notiz**
+> **HINWEIS**
 >
-> Die Felder sind :
-> - Client-ID zuerst
-> - dann der geheime Klient
-> - dann "Autorisierungs-URL" (achten Sie darauf, die aus dem Abschnitt "Smarthome" zu entnehmen")
-> - dann "Token URL" (achten Sie darauf, die aus dem Abschnitt "Smarthome" zu nehmen")
+> Die Felder sind:
+> - zuerst die Kunden-ID
+> - und dann der geheime Client
+> - dann „Authorization URL“ (Achtung: Achten Sie darauf, dass Sie die URL aus dem Bereich „Smarthome“ verwenden)
+> - dann „Token-URL“ (Achtung: Achten Sie darauf, dass Sie die aus dem Bereich „Smarthome“ verwenden)
 
-Es gibt nichts zu tun, einfach "Weiter" :
+Hier gibt es nichts zu tun, einfach auf „Weiter“ klicken:
 
 ![gsh](../images/gsh19.png)
 
-Schreiben Sie „Toto“ und führen Sie dann „Speichern“ aus" :
+Geben Sie „Toto“ ein und klicken Sie dann auf „Speichern“:
 
 ![gsh](../images/gsh20.png)
 
-Sie müssen nun den Homegraph-API-Schlüssel konfigurieren, um dies zu tun [hier](https://console.developers.google.com/apis/dashboard), Klicken Sie dann mit der rechten Maustaste auf "Bibliothek" :
+Nun muss der Homegraph-API-Schlüssel konfiguriert werden. Gehen Sie dazu auf [hier](https://console.developers.google.com/apis/dashboard), klicken Sie dann rechts auf „Bibliothek“:
 
 ![gsh](../images/gsh21.png)
 
-> **Notiz**
+> **HINWEIS**
 >
-> Wenn Sie kein Projekt haben, müssen Sie eines erstellen
+> Wenn Sie noch kein Projekt haben, müssen Sie eines erstellen
 
-Und suchen Sie nach "Homegraph" :
+Und suchen Sie nach „Homegraph“:
 
 ![gsh](../images/gsh22.png)
 
-Klicken Sie auf homegraphapi, aktivieren Sie die API und klicken Sie auf verwalten :
+Klicken Sie auf „homegraphapi“, aktivieren Sie die API und klicken Sie auf „Verwalten“:
 
 ![gsh](../images/gsh23.png)
 
-Klicken Sie links auf die Kennung :
+Klicken Sie links auf „Benutzername“:
 
 ![gsh](../images/gsh24.png)
 
-Dann auf "Kennungen von APIs und Diensten" :
+Dann unter „API- und Dienst-IDs“:
 
 ![gsh](../images/gsh25.png)
 
-Klicken Sie auf "Kennungen erstellen" und dann auf "API-Schlüssel"" :
+Klicken Sie auf „Anmeldedaten erstellen“ und anschließend auf „API-Schlüssel“:
 
 ![gsh](../images/gsh26.png)
 
-Kopieren Sie den generierten API-Schlüssel und fügen Sie ihn auf der Verwaltungsseite des Google Smarthome-Plugins in „Homegraph API Google“ ein"
+Kopieren Sie den generierten API-Schlüssel und fügen Sie ihn auf der Verwaltungsseite des Google Smarthome-Plugins unter „Homegraph API Google“ ein.
 
-Der letzte Schritt, um Jeedom die Projekt-ID zum Verwalten der Verbindung zu geben, ist [hier](https://console.actions.google.com) Klicken Sie dann auf Ihr Projekt. Récuperez l'url de la forme "https://console.actions.google.com / u / 0 / project / myproject-31023 / summary ", die Projekt-ID befindet sich zwischen project / und / summary. Im Beispiel hier ist es" myproject-31023 ". Kopieren Sie diese ID auf die Verwaltungsseite das Google Smarthome-Plugin in "Smarthome Project ID".
+Letzter Schritt: Geben Sie die Projekt-ID an Jeedom weiter, damit die Verbindung verwaltet werden kann. Los geht’s! [hier](https://console.actions.google.com) und klicken Sie dann auf Ihr Projekt. Kopieren Sie die URL im Format „https://console.actions.google.com/u/0/project/monprojet-31023/overview", Die Projekt-ID befindet sich zwischen „project/“ und „/overview“. Im vorliegenden Beispiel lautet sie „monprojet-31023“. Kopieren Sie diese ID auf der Verwaltungsseite des Google Smarthome-Plugins in das Feld „Smarthome-Projekt-ID“.
 
-Das war’s, Sie können nun links auf „Aktion“ klicken" :
+So, jetzt können Sie links auf „Aktion“ klicken:
 
 ![gsh](../images/gsh27.png)
 
-Dann auf Test :
+Dann im Test:
 
 ![gsh](../images/gsh28.png)
 
-Dann brauchen Sie auf einem Smartphone **Androide** (darf nicht auf einem iphone funktionieren) verbinde dich mit deinem Jeedom durch **die externe URL** davon. Gehen Sie dann zur Heimanwendung, dann "Konfigurieren oder Hinzufügen", dann "Gerät konfigurieren" und klicken Sie schließlich auf "Funktioniert mit Google" und fügen Sie Ihren oben erstellten Dienst hinzu (er beginnt mit [Test])
+Anschließend müssen Sie sich auf einem **Android**-Smartphone (funktioniert nicht auf einem iPhone) über die **externe URL** Ihres Jeedom-Kontos anmelden. Gehen Sie anschließend in der Home-App auf „Konfigurieren oder Hinzufügen“, dann auf „Gerät konfigurieren“ und klicken Sie schließlich auf „Mit Google kompatibel“. Fügen Sie dort den oben erstellten Dienst hinzu (er beginnt mit [test]).
 
 ## JWT-Konfiguration
 
-Mit JWT können Sie jede Änderung des Status eines an Google gesendeten Geräts automatisch melden. Auf diese Weise können Sie den Status schneller abrufen, wenn Sie ihn von Google Home oder der Google Home-App anfordern. Die Konfiguration ist nicht zwingend erforderlich. Wenn Sie jedoch das Kontrollkästchen „Status melden“ aktivieren, müssen Sie dies unbedingt getan haben, damit es funktioniert.
+JWT ermöglicht es, jede Statusänderung eines Geräts automatisch an Google zu übermitteln. Dadurch wird der Status bei einer Anfrage an Google Home oder über die Google Home-App schneller angezeigt. Die Konfiguration ist nicht zwingend erforderlich. Wenn Sie jedoch das Kontrollkästchen „Status übermitteln“ aktivieren, muss dies unbedingt erfolgen, damit die Funktion ordnungsgemäß arbeitet.
 
-Um die Konfiguration vorzunehmen, die Sie benötigen
+Für die Konfiguration ist Folgendes erforderlich:
 
-* geh [hier](https://console.developers.google.com/iam-admin/serviceaccounts), Wenn Google Sie dazu auffordert, müssen Sie das Projekt auswählen (das oben erstellte)).
-* Klicken Sie auf Dienstkonto erstellen
-  * Geben Sie ihm einen Namen (Sie können setzen, was Sie wollen, vermeiden )
-  * Rufen Sie die unten generierte E-Mail ab, um sie in die Plugin-Konfiguration auf Jeedom zu kopieren (Felder : Mail-Client (JWT))
-  * Klicken Sie auf Erstellen
-  * Klicken Sie auf Weiter, ohne etwas zu ändern
-  * Klicken Sie auf "Schlüssel erstellen""
-    * Verlassen Sie JSON und klicken Sie auf OK
-  * Klicken Sie auf OK
-  * Öffnen Sie die heruntergeladene Datei und kopieren Sie den Teil „private_key“ (beginnt mit „-----BEGIN PRIVATE KEY-----“, einschließlich und endet mit „-----END PRIVATE KEY-----\n). ", ohne das ") in der Plugin-Konfiguration auf Jeedom enthalten (Felder : Privater Schlüssel (JWT))
+* los [hier](https://console.developers.google.com/iam-admin/serviceaccounts): Wenn Google Sie dazu auffordert, müssen Sie das Projekt auswählen (das, das Sie gerade oben erstellt haben).
+* Klicken Sie auf „Dienstkonto erstellen“
+  * Geben Sie ihm einen Namen (Sie können einen beliebigen Namen wählen, vermeiden Sie jedoch )
+  * Kopieren Sie die direkt darunter generierte E-Mail-Adresse und fügen Sie sie in die Plugin-Konfiguration auf Jeedom ein (Felder: Client-E-Mail (JWT))
+  * Klicken Sie auf „Erstellen“
+  * Klicken Sie auf „Weiter“, ohne Änderungen vorzunehmen
+  * Klicken Sie auf „Schlüssel erstellen“
+    * Lassen Sie „JSON“ stehen und klicken Sie auf „OK“
+  * Klicken Sie auf „OK“
+  * Öffnen Sie die heruntergeladene Datei und kopieren Sie den Abschnitt „private_key“ (beginnt mit „-----BEGIN PRIVATE KEY-----“, einschließlich, und endet mit „-----END PRIVATE KEY-----\n“, einschließlich, ohne die Anführungszeichen) in die Plugin-Konfiguration auf Jeedom (Felder: Privater Schlüssel (JWT))
 
-# Plugin Konfiguration
+# Einrichtung des Plugins
 
-Gehen Sie auf Ihrem Jeedom zu Plugins -> Kommunikation -> Google Smarthome und wählen Sie im Abschnitt „Geräte“ das Gerät aus, das an Google übertragen werden soll, sowie den Gerätetyp.
+Gehen Sie in Ihrem Jeedom auf „Plugins“ -> „Kommunikation“ -> „Google Smarthome“ und wählen Sie im Bereich „Geräte“ die Geräte aus, deren Daten an Google übertragen werden sollen, sowie den Gerätetyp.
 
 ![gsh](../images/gsh2.png)
 
-> **Wichtig**
+> **WICHTIG**
 >
-> Das Plugin basiert auf den generischen Jeedom-Befehlen zur Steuerung Ihrer Hausautomation. Es ist daher sehr wichtig, diese korrekt zu konfigurieren.Sie können sehen [hier](https://doc.jeedom.com/de_DE/core/4.4/types) Dokumentation zu typischen Generika
+> Das Plugin basiert auf den generischen Befehlstypen von Jeedom zur Steuerung Ihrer Hausautomation. Es ist daher sehr wichtig, diese korrekt zu konfigurieren. Sie können sehen, [hier](https://doc.jeedom.com/de_DE/core/4.4/types) Dokumentation zu generischen Typen
 
-> **Notiz**
+> **HINWEIS**
 >
-> Für den Typ "Kamera" müssen Sie die URL des Streams unbedingt konfigurieren (wir haben nur das RTSP getestet), damit es funktioniert.
-> Beachten Sie, dass sich die Kameraunterstützung derzeit in der Beta-Phase befindet und viele Ressourcen verbraucht
+> Für den Typ „Kamera“ müssen Sie unbedingt die URL des Streams konfigurieren (wir haben nur RTSP getestet), damit es funktioniert.
+> Bitte beachten Sie, dass die Kameraunterstützung derzeit noch in der Beta-Phase ist und sehr viele Ressourcen beansprucht.
 
-## Equipement
+## Ausstattung
 
-Auf Geräten können Sie konfigurieren :
+An den Geräten können Sie Folgendes konfigurieren:
 
-* Optionen :
-  * Senden : sendet das Gerät an Google Home, damit es gesteuert werden kann (Vorsicht, die Konfiguration der generischen Typen muss in Ordnung sein))
-  * Erhöhen Sie den Staat : Senden von Statusänderungsinformationen direkt an Google (dies verhindert, dass Google Home bei der Anforderung von Informationen Jeedom befragt)). Siehe Abschnitt "JWT-Konfiguration"
-  * Herausforderung [Keine, Code] : Wenn Sie sich im Codemodus befinden, werden Sie von Google für jede Aktion auf dem Gerät nach einem Code (der unten angegebene) gefragt
-* STATUS : Gibt an, ob die Übertragung in Ordnung ist. Wenn es sich um NOK handelt, stammt es vom generischen Typ. Wenn Sie auf NOK klicken, erhalten Sie Informationen zu den erforderlichen generischen Typen
-* Typ : gibt die Art der Ausrüstung an
-* Spitzname : Gerätename, wenn leer, wird der Gerätename verwendet
-* Aktion :
-  * Ermöglicht die erweiterte Konfiguration von Geräten für Google Home (abhängig vom verwendeten Typ))
-  * Die erweiterte Gerätekonfiguration ermöglicht den Zugriff auf die erweiterte Befehlskonfiguration und damit die Änderung generischer Typen
-  * Ermöglicht den direkten Zugriff auf die Gerätekonfigurationsseite
+* Optionen:
+  * Weiterleiten: Das Gerät an Google Home senden, damit es gesteuert werden kann (Achtung: Die Konfiguration der Standard-Gerätetypen muss korrekt sein)
+  * Status melden: Alle Informationen zu Statusänderungen werden direkt an Google gesendet (dadurch wird vermieden, dass Google Home bei einer Informationsanfrage Jeedom abfragt). Siehe Abschnitt „JWT-Konfiguration“
+  * Herausforderung [Keine, Code]: Wenn Sie sich im Code-Modus befinden, fordert Google Sie bei jeder Aktion am Gerät zur Eingabe eines Codes auf (den direkt darunter angegebenen).
+* Status: Zeigt an, ob die Übertragung in Ordnung ist. Wenn der Status „NOK“ lautet, liegt das an den generischen Typen. Wenn Sie auf „NOK“ klicken, erhalten Sie Informationen zu den erforderlichen generischen Typen.
+* Typ: Gibt den Gerätetyp an
+* Bezeichner: Bezeichner des Geräts; falls leer, wird der Name des Geräts verwendet
+* Aktion:
+  * Ermöglicht die erweiterte Konfiguration des Geräts für Google Home (abhängig vom verwendeten Gerätetyp)
+  * Erweiterte Gerätekonfiguration: Ermöglicht den Zugriff auf die erweiterten Einstellungsoptionen und somit die Änderung der generischen Typen
+  * Ermöglicht den direkten Zugriff auf die Konfigurationsseite des Geräts
 
-### Type
+### Typ
 
-Die Art der Ausrüstung ist wichtig, damit Google auf die von Ihnen gesagten Sätze reagieren kann.
+Die Art der Geräte ist wichtig, da Google dadurch entsprechend den von Ihnen gesprochenen Sätzen reagieren kann.
 
-> **Wichtig**
+> **WICHTIG**
 >
-> Jeedom unterstützt „Beta“-Typen, die bei Google noch nicht dokumentiert sind, sodass diese je nach Aktualisierungen bei Google möglicherweise funktionieren oder auch nicht
+> Jeedom unterstützt „Beta“-Typen, die bei Google noch nicht dokumentiert sind und daher je nach den Updates bei Google möglicherweise funktionieren oder auch nicht.
 
-> **Wichtig**
+> **WICHTIG**
 >
-> Der Thermostat-Typ wird nur durch Geräte unterstützt, die vom Thermostat-Plugin stammen. Andernfalls funktioniert die Verwaltung der Modi möglicherweise nicht
-> 
-> Um den Modus eines Thermostattyps zu verwalten, müssen Sie Folgendes tun :
-> - Informationen vom Typ „andere“, die als Wert „Heizen“, „Kühlen“, „Aus“, „Öko“ annehmen und ihm den Typ „Generisch“ zuweisen : Thermostatmodus
-> - Aktionen, die Modusänderungen durchführen und ihnen den generischen Typ zuweisen : Thermostatmodus
-> - Es ist außerdem erforderlich, die Aktion in den Geräteparametern im gsh-Plugin (Abschnitt „Konfiguration Temperatureinstellung“) mit dem entsprechenden Modus zu verbinden")
+> Der Thermostat-Typ wird nur durch eine Komponente aus dem Thermostat-Plugin vollständig unterstützt; andernfalls funktioniert die Modusverwaltung möglicherweise nicht.
+>
+> Um den Modus an einem bestimmten Thermostattyp zu steuern, ist Folgendes erforderlich:
+> - Eine Information vom Typ „Sonstiges“, die die Werte „heat“, „cool“, „off“ und „eco“ annimmt und dem Typ „generic“ zugeordnet wird: Thermostat-Modus
+> - Aktionen, die Moduswechsel ausführen und ihnen den Typ „generic“ zuweisen: Thermostat-Modus
+> - Außerdem muss in den Geräteeinstellungen im gsh-Plugin die Aktion dem entsprechenden Modus zugeordnet werden (Abschnitt „Configuration TemperatureSetting“)
 
 ## Szenario
 
-Sie können im Szenario-Tab auch Szenen mit Ein- und Ausstiegsaktionen erstellen.
+Sie können außerdem im Reiter „Szenarien“ Szenarien mit Ein- und Ausschaltaktionen erstellen.
 
 ![gsh](../images/gsh3.png)
 
-> **Notiz**
+> **HINWEIS**
 >
-> Um ein Szenario zu starten, sagen Sie einfach "Aktiv #nom du scénario#" oder "Deaktivieren #nom du scénario#
+> Um ein Szenario zu starten, sagen Sie einfach „Aktiviere #Name des Szenarios#“ oder „Deaktiviere #Name des Szenarios#“.
 
-> **Notiz**
+> **HINWEIS**
 >
-> Beim Speichern fordert Jeedom automatisch eine Synchronisierung mit Google an. Achtung im Standalone-Modus Wenn Sie einen Fehler haben (Typ "Angeforderte Entität wurde nicht gefunden"), versuchen Sie, den Test der Anwendung erneut zu aktivieren ([hier](https://console.actions.google.com)) Klicken Sie dann erneut auf die Verbindungsschaltfläche auf der Plugin-Konfigurationsseite. Überprüfen Sie auch die Konfiguration (insbesondere den OAuth-Teil) Ihrer Google-Anwendung (manchmal werden die Felder von Google gelöscht))
+> Beim Speichern fordert Jeedom automatisch eine Synchronisierung mit Google an. Achtung: Im Standalone-Modus sollten Sie bei einem Fehler (z. B. „Requested entity was not found“) versuchen, den Anwendungstest erneut zu starten ([hier](https://console.actions.google.com)) und klicken Sie anschließend erneut auf die Schaltfläche „Verbinden“ auf der Konfigurationsseite des Plugins. Überprüfen Sie außerdem die Konfiguration (insbesondere den OAuth-Teil) Ihrer Google-Anwendung (manchmal werden die Felder von Google gelöscht).
 
-Sie müssen die Geräte lediglich den Räumen in der Google Home-App zuweisen
+Jetzt müssen Sie nur noch die Geräte in der Google Home-App den Räumen zuweisen
 
-# FAQ
+# Häufig gestellte Fragen
 
->**Ich kann die Zuordnung im Cloud-Modus nicht herstellen ?**
+>**Ich schaffe es nicht, die Verbindung im Cloud-Modus herzustellen?**
 >
-> Wir müssen das überprüfen :
-> - Sie befinden sich in https (wenn Sie ein Service Pack haben, verwenden Sie jeedom DNS, diese sind standardmäßig sicher)
-> - Sie haben Google Assistant auf dem Markt aktiviert (Profilseite, Registerkarte „Meine Dienste“ und dann Konfiguration im Bereich „Sprachassistenten“))
-> - Sie haben das Abonnement für Sprachdienste abonniert und es ist weiterhin gültig (erforderlich ab dem 01.06.2019)). Dies ist auf Ihrer Marktprofilseite auf der Registerkarte „Meine Dienstleistungen“ zu sehen
-> - Sie müssen unter Plugins -> Kommunikation -> Google Smarthome „Geräte übertragen“ auswählen und den Typ festlegen und abschließend speichern
-> - Verwenden Sie Ihre Marktanmeldeinformationen gut
-> - Wenn Sie über ein Let's-Encrypt-Zertifikat verfügen, vergessen Sie nicht, den Root und den Intermediär in die Zertifizierungskette einzufügen
-> - Kein OK-Modul (Sie müssen eines haben, sonst weigert sich Google, einen Link zu erstellen)
-> - Wenn Sie sich in Ihrer eigenen Domain befinden, treten Probleme bei der Auflösung des Domainnamens in IP auf, keine Ahnung, warum. Auf der Jeedom-Seite sind die DNS diejenigen, die standardmäßig von OVH bereitgestellt werden (wir haben sowieso keine Kontrolle darüber). Ich hatte sogar den Fall, dass ein Benutzer das DNS bei OVH hat und es dennoch nicht auf unseren Computern auflösen kann
-> - Problem mit dem Telefon, bei einigen Marken ist der Browser entweder veraltet oder standardmäßig nicht verchromt, und es treten Probleme beim Herstellen des Links auf
-> - Wenn das Problem weiterhin besteht, versuchen Sie, nur ein Lichtmodul einzusenden
+> Es muss überprüft werden, ob:
+> - Sie befinden sich tatsächlich auf https (wenn Sie ein Service Pack haben, verwenden Sie die Jeedom-DNS-Einträge – diese sind standardmäßig gesichert)
+> - Haben Sie den Google Assistant im Store aktiviert (Seite „Profile“, Registerkarte „Meine Dienste“ und dann „Einstellungen“ im Bereich „Sprachassistenten“)?
+> - Sie haben das Abonnement für Sprachdienste tatsächlich abgeschlossen und dieses ist noch gültig (erforderlich ab dem 01.06.2019). Dies können Sie auf Ihrer Profilseite im Market unter dem Reiter „Meine Dienste“ einsehen.
+> - Unter „Plugins“ -> „Kommunikation“ -> „Google Smart Home“ müssen Sie für die Geräte die Option „Übertragen“ auswählen, den Typ korrekt einstellen und schließlich speichern.
+> - So nutzen Sie Ihre Market-Zugangsdaten richtig
+> - Wenn Sie ein Let’s Encrypt-Zertifikat verwenden, vergessen Sie nicht, das Root-Zertifikat und das Zwischenzertifikat in die Zertifikatskette aufzunehmen.
+> - kein „OK“-Modul (es muss unbedingt eines vorhanden sein, sonst weigert sich Google, den Link herzustellen)
+> - Wenn Sie eine eigene Domain nutzen, treten möglicherweise Probleme bei der Auflösung des Domainnamens in eine IP-Adresse auf – ich habe keine Ahnung, woran das liegt. Auf der Jeedom-Seite werden die von OVH standardmäßig bereitgestellten DNS-Einträge verwendet (wir haben ohnehin keinen Einfluss darauf). Ich hatte sogar schon den Fall, dass ein Nutzer seine DNS bei OVH hatte und es dennoch unmöglich war, die Adresse auf unseren Rechnern aufzulösen…
+> - Problem mit dem Smartphone: Bei bestimmten Marken ist der Browser entweder nicht auf dem neuesten Stand oder nicht standardmäßig Chrome, was zu Problemen bei der Verbindung führt.
+> - Wenn das Problem trotzdem weiterhin besteht, versuchen Sie, nur ein Modul vom Typ „Beleuchtung“ zu senden.
 
 
->**Was sind die möglichen Bestellungen ?**
+>**Welche Befehle sind möglich?**
 >
->Sprachbefehle (sowie Rückgaben) werden nur von Google verwaltet [Dokumentation](https://support.google.com/googlehome/answer/7073578?hl=fr)
+>Sprachbefehle (sowie Rückmeldungen) werden ausschließlich von Google verwaltet, das ist der [Dokumentation](https://support.google.com/googlehome/answer/7073578?hl=fr)
 
->**Der Assistent bittet mich, die Teile zuzuweisen, aber ich weiß nicht, was die Ausrüstung entspricht.**
+>**Der Assistent fordert mich auf, die Räume zuzuordnen, aber ich weiß nicht, zu welchen Geräten sie gehören.**
 >
->Ja, der Assistent zeigt nicht den tatsächlichen Namen des Geräts an, sondern nur den Spitznamen. Sie müssen daher den Assistenten beenden und zur Homepage der Home Control zurückkehren. Durch Klicken auf das Gerät erhalten Sie dessen Namen und können es dann einem Raum zuordnen
+>Ja, der Assistent zeigt nicht den tatsächlichen Namen des Geräts an, sondern nur den Spitznamen. Sie müssen daher den Assistenten verlassen und zur Startseite der Haussteuerung zurückkehren. Wenn Sie dort auf das Gerät klicken, wird dessen Name angezeigt, und Sie können es anschließend einem Raum zuweisen.
 
->**Warum müssen Sie jedem Gerät Teile zuweisen? ?**
+>**Warum müssen jedem Gerät Räume zugewiesen werden?**
 >
->Da Google dies nicht über die API zulässt, müssen Sie dies unbedingt manuell tun.
+>Da Google dies über die API nicht zulässt, müssen Sie dies unbedingt manuell vornehmen.
 
->**Ich erhalte die Fehlermeldung "OpenSSL kann keine Daten signieren"**
+>**Ich erhalte die Fehlermeldung „OpenSSL unable to sign data“**
 >
->Sie müssen das Kontrollkästchen "Push the state" (in der erweiterten Konfiguration grüne Taste mit dem gekerbten Rad) aktivieren, ohne die JWT-Konfiguration vorzunehmen
+>Sie müssen das Kontrollkästchen „Status übermitteln“ (in den erweiterten Einstellungen, grüne Schaltfläche mit dem Zahnrad) aktiviert haben, ohne die JWT-Konfiguration vorzunehmen
 
->**Beim Speichern wird die Fehlermeldung "Ressource 404 kann nicht gefunden werden" angezeigt**
+>**Beim Speichern erhalte ich die Fehlermeldung „Cant find ressource 404“**
 >
->Also keine Sorge, alles wird gespeichert, nur die automatische Synchronisierung wird nicht durchgeführt. Damit Ihr Assistent "Meine Geräte synchronisieren" anzeigt. Um zu versuchen, dieses Problem zu beheben :
-> gehe zur nächsten Seite [hier](https://console.cloud.google.com/cloud-resource-manager). Auf dieser Seite sehen Sie die Liste aller Projekte, auch der unsichtbaren auf der Google-Aktionsseite. Löschen Sie alle nicht verwendeten Projekte.
-> Wiederholen Sie dann das Tutorial ab dem Schritt „Konfigurieren des Homegraph-API-Schlüssels“ (Aktivierung, Schlüsselgenerierung), trennen Sie dann jeedom von Ihrem Google-Konto und wiederholen Sie den Link)
+>Keine Sorge, alles ist sicher gespeichert, es wurde lediglich die automatische Synchronisierung nicht durchgeführt. Um dies zu beheben, sagen Sie Ihrem Assistenten: „Meine Geräte synchronisieren“. Um dieses Problem zu beheben:
+> Gehen Sie auf die nächste Seite [hier](https://console.cloud.google.com/cloud-resource-manager). Auf dieser Seite sehen Sie eine Liste aller Projekte, auch derjenigen, die auf der Google Actions-Seite nicht angezeigt werden. Löschen Sie alle nicht mehr benötigten Projekte.
+> Führen Sie dann die Anleitung ab dem Schritt „Homegraph-API-Schlüssel konfigurieren“ erneut durch (Aktivierung, Schlüsselgenerierung, anschließend Jeedom von Ihrem Google-Konto trennen und die Verknüpfung erneut herstellen).
 
 
->**Sie haben einen Verbindungsfehler oder können den Parameter nicht aktualisieren. Überprüfen Sie Ihre Verbindung im Cloud-Modus**
+>**Sie erhalten die Fehlermeldung „Linkfehler“ oder „Parameter kann nicht aktualisiert werden“? Überprüfen Sie Ihre Verbindung im Cloud-Modus.**
 >
->In jeedom ist es im Plugin erforderlich, Geräte hinzuzufügen, die Zuordnung von Jeedom Smarthome in der Google Home-Anwendung zu speichern und zu wiederholen. Attention il y a aussi des soucis avec l'application Google Home ou il faut vider le cache de celle-ci pour la connexion marche
+>In Jeedom müssen Sie im Plugin Geräte hinzufügen, speichern und die Verknüpfung von Jeedom Smarthome in der Google Home-App erneut herstellen. Achtung: Es gibt auch Probleme mit der Google Home-App, bei denen Sie den Cache der App leeren müssen, damit die Verbindung funktioniert.
 
->**Ich erhalte die Fehlermeldung "Anscheinend ist Jeedom Smart Home derzeit nicht verfügbar." oder "Entschuldigung, ich kann keine Verbindung zu Jeedom Smart Home herstellen."**
+>**Ich erhalte die Fehlermeldung „Jeedom Smart Home ist derzeit offenbar nicht verfügbar.“ oder „Entschuldigung, ich kann keine Verbindung zu Jeedom Smart Home herstellen.“**
 >
->Versuchen Sie, die Zuordnung der Google Smarthome-App aufzuheben oder erneut aufzuheben. Achten Sie darauf, die offizielle Anwendung und keine [TEST]-Anwendung zu verwenden, wenn Sie zuvor den Standalone-Modus verwendet haben. Wenn das Problem weiterhin besteht, überprüfen Sie (insbesondere in einer Szene), ob die Ausführungszeit weniger als 2 Sekunden beträgt (der von Google zugelassene Höchstwert))
+>Versuchen Sie, die Google Smart Home-App zu entkoppeln und erneut zu koppeln. Achten Sie darauf, die offizielle App zu verwenden und nicht eine [TEST]-App, falls Sie zuvor den Standalone-Modus genutzt haben. Sollte das Problem weiterhin bestehen, überprüfen Sie (insbesondere in einer Szene), ob die Ausführungszeit unter 2 Sekunden bleibt (das von Google zugelassene Maximum).
 
->**Beim Hinzufügen von Ausrüstung habe ich NIO**
+>**Beim Hinzufügen der Geräte erhalte ich Fehlermeldungen**
 >
->Klicken Sie einfach auf das NOK. Ein Fenster zeigt Ihnen an, welche generischen Typen Sie auf den Gerätesteuerungen haben müssen, damit dies funktioniert. Sie können sehen [hier](https://doc.jeedom.com/de_DE/concept/generic_type) die Dokumentation zum generischen Typ
+>Klicken Sie einfach auf die NOK – in einem Fenster wird Ihnen angezeigt, welche generischen Typen die Befehle der Geräte haben müssen, damit es funktioniert. Sie können sehen, [hier](https://doc.jeedom.com/de_DE/concept/generic_type) Dokumentation zu den Standardkomponenten
 
->**Das Ändern der Drehzahl eines Lüfters funktioniert nicht**
+>**Die Geschwindigkeitsregelung eines Ventilators funktioniert nicht**
 >
->Nach der Analyse sendet Google während einer Geschwindigkeitsaktion keinen Auftrag. Wir müssen daher warten, bis Google korrigiert
+>Nach einer Analyse stellt sich heraus, dass Google bei einer Änderung der Geschwindigkeit keinen Befehl sendet. Man muss also abwarten, bis Google das Problem behebt.
 
->****
+>**Ich erhalte einen 404-Fehler bei der Verknüpfung mit Google Home**
 >
->.
+>Es handelt sich um einen Fehler in der Google Home-App. Um das Problem zu beheben, können Sie versuchen, den Cache der Google Home-App zu leeren, oder beim Anmelden die Anmeldeseite im Browser statt in der Google Home-App öffnen lassen.

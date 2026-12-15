@@ -1,361 +1,361 @@
-# Complemento smarthome de Google
+# Complemento de Google Smart Home
 
-Este complemento te permite :
+Este complemento permite:
 
-- usar la implementación nativa de Google para la gestión de objetos conectados
+- utilizar la implementación nativa de Google para la gestión de dispositivos conectados
 
-Puede funcionar de 2 maneras :
+Puede funcionar de dos maneras:
 
-- Independiente : creas las aplicaciones en modo de desarrollo en el lado de Google y luego conectas tu Jeedom al servicio de Google
-- Nube : a través de un servicio en la nube proporcionado por Jeedom
-
-> **Importante**
->
-> El modo nube requiere una suscripción a servicios de voz (3 meses gratis al comprar el complemento)). Puedes gestionar tu suscripción [aquí](https://market.jeedom.com/index.php?v=d&p=profils#services)
+- Modalidad autónoma: creas las aplicaciones en modo de desarrollo en Google y, a continuación, conectas tu Jeedom al servicio de Google
+- Nube: a través de un servicio en la nube proporcionado por Jeedom
 
 > **Importante**
 >
-> GOOGLE requiere que su Jeedom sea accesible en HTTPS (el complemento no funciona en HTTP) con un certificado válido (por lo tanto, sin certificado autofirmado)
->
-> Gracias a los paquetes de servicio Power o Ultimate, se puede acceder a su Jeedom a través de HTTPS.
-> Si tiene un Community Service Pack, debe instalar usted mismo un certificado SSL emitido por una autoridad de certificación (p. Ej: Vamos a cifrar).
+> El modo en la nube requiere una suscripción a los servicios de voz (3 meses gratis al comprar el complemento). Puedes gestionar tu suscripción [aquí](https://market.jeedom.com/index.php?v=d&p=profils#services)
 
 > **Importante**
 >
-> El complemento no admite equipos con funciones duales (2 salidas como ciertos módulos zwave Fibaro). Absolutamente tienes que pasar por 2 virtuales para descomponerlo.
-
-# Modo nube
+> GOOGLE exige que tu Jeedom sea accesible mediante HTTPS (el complemento no funciona con HTTP) y cuente con un certificado válido (por lo tanto, no se admiten certificados autofirmados).
+>
+> Gracias a los Service Pack Power o Ultimate, se puede acceder a tu Jeedom a través de HTTPS.
+> Si dispones de un Service Pack Community, debes instalar tú mismo un certificado SSL emitido por una autoridad de certificación (por ejemplo, Let's Encrypt).
 
 > **Importante**
 >
-> Es importante realizar los siguientes pasos en el orden indicado !!!
+> El complemento no es compatible con dispositivos que tengan funciones duales (2 salidas, como algunos módulos Z-Wave de Fibaro). Es imprescindible utilizar dos dispositivos virtuales para separarlas.
 
-> **Importante**
+# Modo en la nube
+
+> **IMPORTANTE**
 >
-> Si recibe un mensaje de error que le indica que su contraseña de usuario o contraseña es incorrecta, debe :
-> - comprobar que Google Home está activo en el mercado
-> - Si este es el caso, ¿estás seguro de tus identificadores (ojo, debes respetar mayúsculas/minúsculas)?) ?
-> - si este es el caso, cambia tu contraseña en el mercado y en la configuración del servicio de asistente de voz (página perfil mercado pestaña mis servicios) guardar
+> ¡¡¡Es importante seguir los siguientes pasos en el orden indicado!!!
 
-Después de instalar el complemento, simplemente vaya a la configuración del complemento, seleccione el modo Cloud y luego haga clic en "Enviar" (esto enviará la información de conexión a la API del complemento en el mercado)
+> **IMPORTANTE**
+>
+> Si aparece un mensaje de error indicando que tu contraseña o tu nombre de usuario no son correctos, debes:
+> - Comprueba que Google Home esté activo en el Market.
+> - Si es así, ¿estás seguro de que tus datos de acceso son correctos (atención: hay que respetar las mayúsculas y minúsculas)?
+> - Si es así, cambia tu contraseña en el Market y en la configuración del servicio de asistente de voz (página de perfil del Market, pestaña «Mis servicios») y guarda los cambios.
 
-Luego en Jeedom en Comunicación/Google Smarthome debes hacer clic en guardar para enviar tu configuración inicial, necesitas al menos un dispositivo en OK (de lo contrario al conectar Google Home <-> Jeedom tendrás un error)
+Una vez instalado el complemento, solo tienes que ir a la configuración del complemento, seleccionar el modo «Cloud» y hacer clic en «Enviar» (esto enviará los datos de conexión a la API del complemento en el Market).
 
-Luego en la aplicación Google Home tienes que ir a la primera pestaña hacer clic en Agregar (el +) :
+A continuación, en Jeedom, en Comunicación/Google Smarthome, hay que hacer clic en «Guardar» para enviar la configuración inicial; es necesario que al menos un dispositivo esté en «OK» (de lo contrario, al conectarse a Google Home <-> Jeedom (te dará un error)
+
+A continuación, en la aplicación Google Home, hay que ir a la primera pestaña y hacer clic en «Añadir» (el signo +):
 
 ![gsh](../images/gsh29.png)
 
-Luego configura un dispositivo :
+A continuación, configura un dispositivo:
 
 ![gsh](../images/gsh30.png)
 
-En "Funciona con Google" :
+En «Funciona con Google»:
 
 ![gsh](../images/gsh31.png)
 
-Luego, en la lista con el botón de búsqueda (lupa en la parte superior derecha), busque "Jeedom Smarthome" y haga clic en él :
+A continuación, en la lista, con el botón de búsqueda (lupa en la esquina superior derecha), busca «Jeedom Smarthome» y haz clic en él:
 
 ![gsh](../images/gsh32.png)
 
-Ingrese sus identificadores de mercado (bueno, esos mercados no son los de su Jeedom).
+Introduce tus datos de acceso a Market (es decir, los de Market, no los de Jeedom).
 
 ![gsh](../images/gsh6.png)
 
-En complementos -> comunicación -> Google Smarthome podrás configurar tus diferentes equipos (ver capítulo Configuración de complementos)
+En «Plugins» -> «Comunicación» -> «Google Smarthome» puedes configurar tus distintos dispositivos (véase el apartado «Configuración del plugin»).
 
->**Nota**
+>**NOTA**
 >
->Para cambiar del modo independiente al modo nube, debe :
->- en el complemento ir a la nube y luego guardar
->- espera 24h
->- en la aplicación de inicio de Google debe disociar testsmarthome (su aplicación independiente)
->- en Comunicación/Google Smarthome debes hacer clic en guardar para enviar tu configuración inicial
->- Enlace Jeedom Smarthome en Google Home
+>Para pasar del modo autónomo al modo en la nube hay que:
+>- En el complemento, cambia a la nube y, a continuación, guarda
+>- esperar 24 horas
+>- En la aplicación Google Home hay que desvincular «testsmarthome» (tu aplicación independiente)
+>- En «Comunicación/Google Smarthome», hay que hacer clic en «Guardar» para enviar tu configuración inicial
+>- Vincular Jeedom Smarthome con Google Home
 
 
-> **Importante**
+> **IMPORTANTE**
 >
->Cualquier modificación a la configuración del equipo enviado a Google Home (adición de equipo, eliminación de equipo, cambio de un tipo de orden genérico) necesariamente requiere ir a Complemento -> Comunicación -> Googme Smarthome y luego guardar
+>Cualquier cambio en la configuración de los dispositivos conectados a Google Home (añadir un dispositivo, eliminar uno o modificar el tipo genérico de un comando) requiere necesariamente acceder a «Plugin» -> «Comunicación» -> «Google Smart Home» y, a continuación, guardar los cambios.
 
-# Modo independiente
+# Modo autónomo
 
-> **Importante**
+> **IMPORTANTE**
 >
-> Google modifica la interfaz (muy) a menudo, no tenemos los recursos humanos para rehacer todas las capturas de pantalla cada vez. Por tanto, puede haber grandes diferencias entre las capturas y la realidad
+> Dado que Google modifica (muy) a menudo la interfaz, no disponemos de los recursos humanos necesarios para volver a hacer todas las capturas de pantalla cada vez. Por lo tanto, puede haber grandes diferencias entre las capturas y la realidad.
 
-> **Importante**
+> **IMPORTANTE**
 >
-> Si ha utilizado el modo nube, no debe hacer esta parte !!! Vaya directamente al capítulo “Configuración del complemento”"
+> Si has utilizado el modo en la nube, ¡no debes seguir con esta parte bajo ningún concepto! Pasa directamente al capítulo «Configuración del complemento».
 
-> **Importante**
+> **IMPORTANTE**
 >
-> El modo independiente es una "estafa" porque te hace crear una aplicación en Google en modo de desarrollo que permite la sincronización solo durante 3 días después de la activación del modo de prueba. Entonces, al agregar o modificar equipos, reactive el modo de prueba cada 3 días para poder sincronizar. Atención, estamos hablando de una modificación de la configuración si no agrega o modifica equipos, no hay nada que hacer, la aplicación funcionará sin límite de tiempo
+> El modo autónomo es una «estafa», ya que te obliga a crear una aplicación en Google en modo de desarrollo que solo permite la sincronización durante tres días tras activar el modo de prueba. Por lo tanto, al añadir o modificar dispositivos, hay que reactivar el modo de prueba cada tres días para poder realizar la sincronización. Ojo, estamos hablando específicamente de un cambio en la configuración; si no añades ni modificas ningún dispositivo, no hay que hacer nada, la aplicación funcionará sin límite de tiempo.
 
-> **Importante**
+> **IMPORTANTE**
 >
-> Dado que la aplicación es una aplicación de desarrollo en el lado de Google, pueden cortarla, eliminarla o cambiar las reglas en cualquier momento. En este caso, Jeedom no se hace responsable en caso de mal funcionamiento.
+> Dado que se trata de una aplicación desarrollada por Google, esta puede desactivarla, eliminarla o modificar sus normas en cualquier momento. En tal caso, Jeedom no se hará responsable en absoluto de ningún fallo de funcionamiento.
 
-> **Importante**
+> **IMPORTANTE**
 >
-> Para que las aplicaciones funcionen, es esencial que su libertad esté en https con un certificado válido (si tiene un paquete de servicio, el acceso DNS está ahí para eso)
+> Para que la aplicación o aplicaciones funcionen, es imprescindible que tu Jeedom utilice el protocolo HTTPS con un certificado válido (si tienes un paquete de servicio, el acceso DNS sirve precisamente para eso).
 
-Como recordatorio, el complemento te permite :
+A modo de recordatorio, el complemento permite:
 
-- usar la implementación nativa de Google para la gestión de objetos conectados
-- usar interacciones de jeedom usando "Talk to ..."
+- utilizar la implementación nativa de Google para la gestión de dispositivos conectados
+- Utilizar las interacciones de Jeedom mediante la función «Hablar con...»
 
-Por lo tanto, hay 2 aplicaciones que figuran en Google : uno para la parte de Google Smarthome y otro para la parte de interacción (por supuesto, solo puedes hacer una de las 2)
+Así pues, hay dos aplicaciones de Google: una para la parte de Google Smart Home y otra para la parte de interacción (por supuesto, puedes utilizar solo una de las dos).
 
 ## Aplicación Google Smarthome
 
-Vamos [aquí](https://console.actions.google.com) luego haga clic en "Agregar / importar proyecto"
+Vamos [aquí](https://console.actions.google.com) y, a continuación, haz clic en «Añadir/importar proyecto»
 
 ![gsh](../images/gsh7.png)
 
-Dale un nombre al proyecto, cambia el idioma y la región predeterminados y valida :
+Asigna un nombre al proyecto, cambia el idioma y la región predeterminados y confirma:
 
 ![gsh](../images/gsh8.png)
 
-Seleccione "Control de inicio" :
+Selecciona «Control doméstico»:
 
 ![gsh](../images/gsh9.png)
 
-Haga clic en "Smarthome" :
+Haz clic en «Smarthome»:
 
 ![gsh](../images/gsh10.png)
 
-Haga clic en "Nombra tu acción de Smart Home" :
+Haz clic en «Nombra tu acción de Smart Home»:
 
 ![gsh](../images/gsh11.png)
 
-Ponga "smarthome test" y valide (botón Guardar en la parte superior derecha) :
+Escribe «test smarthome» y confirma (botón «Save» en la esquina superior derecha):
 
 ![gsh](../images/gsh12.png)
 
-Luego, a la izquierda, haga clic en "Acciones" :
+A continuación, a la izquierda, haz clic en «Acciones»:
 
 ![gsh](../images/gsh13.png)
 
-Luego "Agregue su primera acción" :
+A continuación, «Añade tu primera acción»:
 
 ![gsh](../images/gsh14.png)
 
-Tendrás que dar aquí la URL de llegada de Jeedom. Para tenerlo es muy simple, en Jeedom tienes que ir a la página de administración de complementos, elegir el modo "Independiente" (y guardar de pasada), la URL es la llamada "URL de cumplimiento"
+Aquí habrá que introducir la URL de destino de Jeedom. Para obtenerla es muy sencillo: en Jeedom, hay que ir a la página de gestión del complemento, seleccionar el modo «Standalone» (y guardar los cambios), y la URL es la que se denomina «Fulfillment URL».
 
 ![gsh](../images/gsh15.png)
 
-Luego vaya a "Enlace de cuenta" (menú izquierdo) :
+A continuación, ve a «Vinculación de cuentas» (menú de la izquierda):
 
 ![gsh](../images/gsh13.png)
 
-Seleccione "No, solo quiero permitir la creación de cuentas en mi sitio web" y haga "Siguiente" :
+Selecciona «No, solo quiero permitir la creación de cuentas en mi sitio web» y haz clic en «Siguiente»:
 
 ![gsh](../images/gsh16.png)
 
 
-Seleccione "OAuth", luego "Código de autorización" y haga "Siguiente" :
+Selecciona «OAuth», luego «Código de autorización» y pulsa «Siguiente»:
 
 ![gsh](../images/gsh17.png)
 
-Luego complete los 4 campos de acuerdo con la página de configuración del complemento, luego haga clic en "Siguiente" :
+A continuación, rellena los cuatro campos según la página de configuración del complemento y, después, haz clic en «Siguiente»:
 
 ![gsh](../images/gsh18.png)
 
-> **Nota**
+> **NOTA**
 >
-> Los campos son :
-> - ID del cliente primero
-> - entonces el cliente secreto
-> - luego "URL de autorización" (tenga cuidado de tomar el de la sección "Smarthome"")
-> - luego "Token URL" (tenga cuidado de tomar el de la sección "Smarthome"")
+> Los campos son:
+> - el ID del cliente primero
+> - y luego el cliente secreto
+> - y, a continuación, «URL de autorización» (ten en cuenta que debes seleccionar la de la sección «Smarthome»)
+> - y, a continuación, «Token URL» (asegúrate de seleccionar el de la sección «Smarthome»)
 
-No hay nada que hacer simplemente "Siguiente" :
+Aquí no hay que hacer nada, solo pulsar «Siguiente»:
 
 ![gsh](../images/gsh19.png)
 
-Escribe "Toto" y luego haz "Guardar"" :
+Escribe «Toto» y, a continuación, pulsa «Guardar»:
 
 ![gsh](../images/gsh20.png)
 
-Ahora debes configurar la clave API de homegraph, para hacer esto ve [aquí](https://console.developers.google.com/apis/dashboard), luego haga clic derecho en "Biblioteca" :
+Ahora hay que configurar la clave API de Homegraph; para ello, ve a [aquí](https://console.developers.google.com/apis/dashboard), y luego, a la derecha, haz clic en «Biblioteca»:
 
 ![gsh](../images/gsh21.png)
 
-> **Nota**
+> **NOTA**
 >
-> Si no tiene un proyecto, necesita crear uno
+> Si no tienes ningún proyecto, tienes que crear uno
 
-Y busque "Homegraph" :
+Y busca «Homegraph»:
 
 ![gsh](../images/gsh22.png)
 
-Haga clic en homegraphapi, luego active la API y haga clic en administrar :
+Haz clic en «homegraphapi», activa la API y haz clic en «Gestionar»:
 
 ![gsh](../images/gsh23.png)
 
-Haga clic en el identificador a la izquierda :
+Haz clic en el nombre de usuario a la izquierda:
 
 ![gsh](../images/gsh24.png)
 
-Luego en "Identificadores de API y servicios" :
+A continuación, en «Credenciales de API y servicios»:
 
 ![gsh](../images/gsh25.png)
 
-Haga clic en "Crear identificadores" y luego en "Clave API"" :
+Haz clic en «Crear credenciales» y, a continuación, en «Clave API»:
 
 ![gsh](../images/gsh26.png)
 
-Copie la clave API generada y péguela en la página de administración del complemento Google Smarthome en "Homegraph API Google"
+Copia la clave API generada y pégala en la página de gestión del plugin Google Smarthome, en «Homegraph API Google».
 
-Último paso para darle a Jeedom la identificación del proyecto para administrar la conexión, vaya [aquí](https://console.actions.google.com) luego haga clic en su proyecto. Récuperez l'url de la forme "https://console.actions.google.com / u / 0 / project / myproject-31023 / overview ", la identificación del proyecto está entre project / y / overview, en el ejemplo aquí es" myproject-31023 ", copie esta identificación en la página de administración el complemento de Google Smarthome en "ID del proyecto Smarthome".
+Último paso: hay que introducir el ID del proyecto en Jeedom para gestionar la conexión. Vamos allá [aquí](https://console.actions.google.com) y, a continuación, haz clic en tu proyecto. Copia la URL con el formato «https://console.actions.google.com/u/0/project/monprojet-31023/overview", El ID del proyecto se encuentra entre «project/» y «/overview»; en este ejemplo es «monprojet-31023». Copia este ID en la página de gestión del complemento Google Smarthome, en el campo «ID del proyecto Smarthome».
 
-Eso es todo, ahora puedes hacer clic a la izquierda en "Acción" :
+Ya está, ahora puedes hacer clic con el botón izquierdo en «Acción»:
 
 ![gsh](../images/gsh27.png)
 
-Luego en la prueba :
+A continuación, en la prueba:
 
 ![gsh](../images/gsh28.png)
 
-Entonces lo necesitas en un teléfono inteligente **Androide** (no debe funcionar en un iphone) conéctese a su Jeedom por **la url externa** de este. Luego vaya a la aplicación de inicio, luego "configure o agregue", luego "Configure un dispositivo" y finalmente haga clic en "Funciona con Google" y agregue su servicio creado anteriormente (comienza con [prueba])
+A continuación, en un smartphone **Android** (no funciona en un iPhone), debes conectarte a tu Jeedom a través de **la URL externa** del mismo. A continuación, debes ir a la aplicación «Inicio», luego a «Configurar o añadir», después a «Configurar un dispositivo» y, por último, hacer clic en «Funciona con Google» y, allí, añadir el servicio que has creado anteriormente (empieza por [test]).
 
-## Configuración Jwt
+## Configuración de JWT
 
-JWT le permite informar automáticamente cualquier cambio en el estado de un elemento del equipo enviado a Google, lo que le permite tener el estado más rápidamente cuando lo solicita desde Google Home o la aplicación Google Home. No es obligatorio configurarlo, sin embargo si marcas la casilla "Estado del informe" es absolutamente necesario haberlo hecho para que funcione.
+JWT permite notificar automáticamente cualquier cambio en el estado de un dispositivo que se transmita a Google, lo que permite conocer más rápidamente el estado al realizar una consulta a Google Home o en la aplicación de Google Home. Aunque no es obligatorio configurarlo, si marcas la casilla «Notificar el estado», es imprescindible haberlo hecho para que funcione.
 
-Para hacer la configuración necesitas
+Para realizar la configuración hay que
 
-* ir [aquí](https://console.developers.google.com/iam-admin/serviceaccounts), si Google te pregunta, debes elegir el proyecto (el creado justo arriba).
-* Haga clic en crear una cuenta de servicio
-  * Dale un nombre (puedes poner lo que quieras, evitar )
-  * Recupere el correo electrónico generado justo debajo para copiarlo en la configuración del complemento en Jeedom (campos : Cliente de correo (JWT))
-  * Haga clic en crear
-  * Haga clic en continuar sin modificar nada
-  * Haga clic en "Crear una clave"
-    * Deje JSON y haga clic en Aceptar
-  * Haga clic en Aceptar
-  * Abra el archivo descargado y copie la parte 'private_key' (comienza con "-----BEGIN PRIVATE KEY-----", incluida y termina con "-----END PRIVATE KEY-----\n ", incluido sin ") en la configuración del complemento en Jeedom (campos : Clave privada (JWT))
+* ir [aquí](https://console.developers.google.com/iam-admin/serviceaccounts); si Google te lo pide, debes seleccionar el proyecto (el que acabas de crear).
+* Haz clic en «Crear una cuenta de servicio»
+  * Ponle un nombre (puedes poner lo que quieras, pero evita )
+  * Copia el correo electrónico que aparece justo debajo y pégalo en la configuración del plugin en Jeedom (campos: Correo electrónico del cliente (JWT))
+  * Haz clic en «Crear»
+  * Haz clic en «Continuar sin realizar cambios»
+  * Haz clic en «Crear una clave»
+    * Deja JSON y haz clic en Aceptar
+  * Haz clic en «Aceptar»
+  * Abre el archivo descargado y copia la parte «private_key» (que empieza por «-----BEGIN PRIVATE KEY-----», incluido, y termina por «-----END PRIVATE KEY-----\n», incluido, sin las comillas) en la configuración del complemento en Jeedom (campos: Clave privada (JWT))
 
-# Configuración del plugin
+# Configuración del complemento
 
-En tu Jeedom, ve a Complementos -> Comunicación -> Google Smarthome y en la sección de equipos selecciona el equipo a transmitir a Google así como el tipo de equipo.
+En tu Jeedom, ve a Plugins -> Comunicación -> Google Smarthome y, en la sección «Equipos», selecciona los equipos que deseas transmitir a Google, así como el tipo de equipo.
 
 ![gsh](../images/gsh2.png)
 
-> **Importante**
+> **IMPORTANTE**
 >
-> El complemento se basa en los tipos genéricos de comandos Jeedom para controlar la automatización de su hogar. Por lo tanto, es muy importante configurarlos correctamente.Podéis ver [aquí](https://doc.jeedom.com/es_ES/core/4.4/types) documentación sobre genéricos típicos
+> El complemento se basa en los tipos genéricos de Jeedom para los comandos que controlan tu sistema de domótica. Por lo tanto, es muy importante configurarlos correctamente. Puedes ver [aquí](https://doc.jeedom.com/es_ES/core/4.4/types) documentación sobre los genéricos tipo
 
-> **Nota**
+> **NOTA**
 >
-> Para el tipo de "cámara" debe configurar absolutamente la URL de la transmisión (probamos solo el RTSP) para que funcione.
-> Tenga en cuenta que el soporte de la cámara está actualmente en versión beta y consume muchos recursos
+> Para el tipo «cámara», es imprescindible que configures la URL de la transmisión (solo hemos probado el protocolo RTSP) para que funcione.
+> Cabe señalar que la compatibilidad con las cámaras se encuentra actualmente en fase beta y consume muchísimos recursos
 
-## Equipement
+## Equipamiento
 
-En el equipo puede configurar :
+En los dispositivos puedes configurar:
 
-* Opciones :
-  * Transmitir : envía el equipo a Google Home para que pueda controlarlo (ojo, la configuración de los tipos genéricos debe ser OK))
-  * Elevar el estado : enviar cualquier información de cambio de estado a Google directamente (esto evita que Google Home consulte a Jeedom cuando solicita información)). Consulte la sección "Configuración de JWT"
-  * Desafío [Ninguno, Código] : si está en modo de código, Google le pedirá un código (el que se indica a continuación) para cada acción en el equipo
-* Estado : indica si la transmisión está bien, si es NOK, entonces proviene del tipo genérico. Si haces clic en NOK podrás tener la información de los tipos genéricos necesarios
-* Tipo : indica el tipo de equipo
-* Apodo : apodo del dispositivo, si está vacío, se usa el nombre del dispositivo
-* Acción :
-  * Permite la configuración avanzada de equipos para Google Home (depende del tipo utilizado)
-  * Configuración avanzada del equipo, permite acceder a configuración avanzada de comandos y por tanto modificación de tipos genéricos
-  * Le permite ir directamente a la página de configuración del equipo
+* Opciones:
+  * Transmitir: envía el dispositivo a Google Home para que pueda controlarlo (atención: la configuración de los genéricos tipo debe estar correcta)
+  * Notificar el estado: enviar directamente a Google cualquier información sobre cambios de estado (esto evita que, al solicitar información, Google Home consulte a Jeedom). Véase la sección «Configuración de JWT».
+  * Desafío [Ninguno, Código]: si estás en modo código, Google te pedirá un código (el que aparece justo debajo) para cada acción que realices en el dispositivo
+* Estado: indica si la transmisión es correcta; si es «NOK», el problema proviene de los tipos genéricos. Si haces clic en «NOK», podrás obtener información sobre los tipos genéricos necesarios.
+* Tipo: indica el tipo de equipos
+* Nombre de usuario: nombre de usuario del dispositivo; si está vacío, se utiliza el nombre del dispositivo
+* Acción:
+  * Permite la configuración avanzada del dispositivo para Google Home (depende del tipo que se utilice)
+  * Configuración avanzada de los dispositivos: permite acceder a la configuración avanzada de los comandos y, por lo tanto, modificar los tipos genéricos
+  * Permite acceder directamente a la página de configuración del equipo
 
-### Type
+### Tipo
 
-Los tipos de equipos son importantes, esto permite a Google reaccionar en función de las frases que dices.
+Los tipos de dispositivos son importantes, ya que permiten a Google responder en función de las frases que digas.
 
-> **Importante**
+> **IMPORTANTE**
 >
-> Jeedom admite tipos "beta" que aún no están documentados en Google, por lo que pueden funcionar o no dependiendo de las actualizaciones de Google
+> Jeedom es compatible con tipos «beta» que aún no están documentados en Google, por lo que pueden funcionar o no en función de las actualizaciones de Google.
 
-> **Importante**
+> **IMPORTANTE**
 >
-> El tipo de termostato solo es totalmente compatible a través de equipos que provienen del complemento de termostato; de lo contrario, es posible que la administración de los modos no funcione
-> 
-> Para gestionar el modo en un tipo de termostato, debe :
-> - Información de tipo "otro" que toma el valor "calor", "frío", "apagado", "eco" y le asigna el tipo genérico : Modo termostato
-> - Acciones que realizan cambios de modo y les asignan el tipo genérico : Modo termostato
-> - También es necesario conectar la acción al modo correspondiente en los parámetros del equipo en el complemento gsh (sección "Configuración de temperatura")")
+> El tipo «termostato» solo es totalmente compatible con los dispositivos del complemento «termostato»; de lo contrario, es posible que la gestión de los modos no funcione.
+>
+> Para gestionar el modo en un termostato de este tipo, hay que:
+> - Una información de tipo «otro» que toma como valores «heat», «cool», «off» y «eco», y a la que se le asigna el tipo genérico: Modo del termostato
+> - Acciones que realizan los cambios de modo y les asignan el tipo «generic»: Modo del termostato
+> - También hay que vincular, en los parámetros del equipo del plugin gsh, la acción al modo correspondiente (sección «Configuración de TemperatureSetting»).
 
-## Escenario
+## Guión
 
-También puedes crear escenas en la pestaña de escenario, con acciones de entrada y salida.
+También puedes crear escenas en la pestaña «Escenarios», con acciones de entrada y salida.
 
 ![gsh](../images/gsh3.png)
 
-> **Nota**
+> **NOTA**
 >
-> Para comenzar un escenario simplemente diga "Activo #nom du scénario#" o "Desactivar #nom du scénario#
+> Para activar un escenario, basta con decir «Activa #nombre del escenario#» o «Desactiva #nombre del escenario#».
 
-> **Nota**
+> **NOTA**
 >
-> Al guardar Jeedom solicitará automáticamente la sincronización con Google. Atención en modo independiente si tiene un error (escriba "No se encontró la entidad solicitada") intente reactivar la prueba de la aplicación ([aquí](https://console.actions.google.com)) luego haga clic nuevamente en el botón de conexión en la página de configuración del complemento. También verifique la configuración (especialmente la parte oauth) de su aplicación de Google (a veces Google elimina los campos))
+> Al realizar una copia de seguridad, Jeedom solicitará automáticamente una sincronización con Google. Atención: en modo autónomo, si aparece un error (del tipo «Requested entity was not found»), intenta volver a activar la prueba de la aplicación ([aquí](https://console.actions.google.com)) y, a continuación, vuelve a hacer clic en el botón de conexión de la página de configuración del complemento. Comprueba también la configuración (sobre todo la parte de OAuth) de tu aplicación de Google (a veces Google borra los campos).
 
-Todo lo que tiene que hacer es asignar el equipo a las habitaciones en la aplicación Google Home
+Ahora solo tienes que asignar los dispositivos a las habitaciones en la aplicación Google Home
 
-# FAQ
+# Preguntas frecuentes
 
->**No puedo hacer la asociación en modo nube ?**
+>**¿No consigo establecer la conexión en modo nube?**
 >
-> Debemos verificar que :
-> - estás en https (si tienes un paquete de servicio, usa jeedom DNS, estos son seguros de forma predeterminada))
-> - Ha activado el Asistente de Google en el mercado (página de perfiles, pestaña Mis servicios y luego configuración en la sección Asistentes de voz))
-> - se ha suscrito a la suscripción de servicios de voz y aún es válida (necesaria desde el 01/06/2019). Esto se puede ver en su página de perfiles de mercado, pestaña Mis servicios
-> - debes en complementos -> comunicación -> Google Smarthome seleccionar "transmitir" equipo y configurar el tipo y finalmente guardar
-> - usa bien tus credenciales de mercado
-> - Si tiene un certificado let's encrypt, no olvide poner la raíz y el intermediario en la cadena de certificación
-> - ningún módulo OK (debe tener uno, de lo contrario, Google se niega a vincular)
-> - si está en su propio dominio, problemas para resolver el nombre de dominio en IP, no tengo idea de por qué. Por el lado de la libertad, los DNS son los proporcionados por defecto por OVH (de todos modos no tenemos control sobre ellos). Incluso tuve el caso de un usuario que tenía el DNS en OVH y aún no podía resolverlo en nuestras máquinas
-> - Problema con el teléfono, en algunas marcas el navegador está desactualizado o no es Chrome de forma predeterminada y causa problemas para hacer el enlace
-> - Si aún tienes el problema intenta enviar solo un módulo tipo luz
+> Hay que comprobar que:
+> - Estás conectado a https (si tienes un service pack, utiliza los DNS de Jeedom, que están protegidos de forma predeterminada)
+> - ¿Has activado correctamente el Asistente de Google en el Market (página de perfiles, pestaña «Mis servicios» y, a continuación, «Configuración» en la sección «Asistentes de voz»)?
+> - Te has suscrito correctamente a la suscripción de servicios de voz y esta sigue siendo válida (requisito obligatorio a partir del 1 de junio de 2019). Puedes comprobarlo en tu página de perfil del Market, en la pestaña «Mis servicios».
+> - En «Plugins» -> «Comunicación» -> «Google Smarthome», hay que seleccionar «transmitir» para los dispositivos, indicar correctamente el tipo y, por último, guardar.
+> - cómo utilizar correctamente tus datos de acceso a Market
+> - Si utilizas un certificado de Let’s Encrypt, no olvides incluir el certificado raíz y el certificado intermedio en la cadena de certificación.
+> - sin el módulo «OK» (es obligatorio incluirlo; de lo contrario, Google no permite establecer el enlace)
+> - Si estás en tu propio dominio y tienes problemas para resolver el nombre de dominio en IP, no tengo ni idea de por qué. Por parte de Jeedom, los DNS son los que proporciona por defecto OVH (de todos modos, no tenemos control sobre ellos). Incluso he tenido el caso de un usuario que tenía el DNS en OVH y, sin embargo, era imposible resolverlo en nuestros equipos…
+> - Hay un problema con el teléfono: en algunas marcas, el navegador o bien no está actualizado o bien no es Chrome por defecto, y eso dificulta la conexión.
+> - Si sigues teniendo problemas a pesar de todo, intenta enviar solo un módulo, por ejemplo, uno de iluminación.
 
 
->**¿Cuáles son los posibles pedidos? ?**
+>**¿Qué comandos se pueden utilizar?**
 >
->Los comandos de voz (así como las devoluciones) son administrados solo por Google, aquí está el [Documentación](https://support.google.com/googlehome/answer/7073578?hl=fr)
+>Los comandos de voz (así como las respuestas) los gestiona exclusivamente Google, así que aquí está la [documentación](https://support.google.com/googlehome/answer/7073578?hl=fr)
 
->**El asistente me pide que asigne las partes pero no sé a qué corresponde el equipo.**
+>**El asistente me pide que asigne las habitaciones, pero no sé a qué corresponde cada dispositivo.**
 >
->Sí, el asistente no muestra el nombre real del equipo, solo el apodo. Por lo tanto, debe salir del asistente y volver a la página de inicio de control de inicio. Al hacer clic en el equipo tendrá su nombre y luego puede asignarlo a una habitación
+>Sí, el asistente no muestra el nombre real del dispositivo, solo el apodo. Por lo tanto, hay que salir del asistente y volver a la página de inicio del control doméstico. Allí, al hacer clic en el dispositivo, aparecerá su nombre y podrás asignarlo a una habitación.
 
->**¿Por qué necesita asignar partes a cada equipo? ?**
+>**¿Por qué hay que asignar habitaciones a cada dispositivo?**
 >
->Debido a que Google no le permite hacerlo a través de la API, entonces absolutamente debe hacerlo manualmente.
+>Como Google no permite hacerlo a través de la API, es imprescindible que lo hagas manualmente.
 
->**Aparece el mensaje de error "OpenSSL no puede firmar datos"**
+>**Me aparece el mensaje de error «OpenSSL unable to sign data»**
 >
->Debe marcar la casilla "Empujar el estado" (en la configuración avanzada, botón verde con la rueda dentada) sin hacer la configuración JWT
+>Debes haber marcado la casilla «Enviar el estado» (en la configuración avanzada, el botón verde con la rueda dentada) sin haber realizado la configuración de JWT
 
->**Aparece el mensaje de error "No puedo encontrar el recurso 404" al guardar**
+>**Me aparece el mensaje de error «No se encuentra el recurso 404» al guardar**
 >
->Así que no te preocupes, todo se guarda, solo es la sincronización automática la que no se realiza. Para hacerlo, diga "Sincronizar mis dispositivos" a su asistente. Para intentar corregir este problema :
-> ir a la página siguiente [aquí](https://console.cloud.google.com/cloud-resource-manager). En esta página verá la lista de todos los proyectos, incluso los invisibles en la página de acciones de Google. Eliminar todos los proyectos no utilizados.
-> Luego, rehaga el tutorial desde el paso configurar la clave API de Homegraph (activación, generación de clave, luego desasociar jeedom de su cuenta de Google y rehacer el enlace))
+>No te preocupes, todo está bien guardado; simplemente no se ha realizado la sincronización automática. Para llevarla a cabo, dile a tu asistente: «Sincronizar mis dispositivos». Para intentar solucionar este problema:
+> Ve a la página siguiente [aquí](https://console.cloud.google.com/cloud-resource-manager). En esta página verás la lista de todos los proyectos, incluso aquellos que no aparecen en la página de Google Actions. Elimina todos los proyectos que no utilices.
+> A continuación, vuelve a seguir el tutorial desde el paso «Configurar la clave API de Homegraph» (activación, generación de la clave, desvincular Jeedom de tu cuenta de Google y volver a vincularlo).
 
 
->**Tiene un error de enlace o no puede actualizar el parámetro, verifique su conexión en modo nube**
+>**Si aparece un error de enlace o no se puede actualizar el parámetro, comprueba tu conexión en modo nube**
 >
->Es necesario en jeedom, en el complemento agregar equipo, guardar y rehacer la asociación de Jeedom Smarthome en la aplicación Google Home. Attention il y a aussi des soucis avec l'application Google Home ou il faut vider le cache de celle-ci pour la connexion marche
+>En Jeedom, en el complemento, hay que añadir dispositivos, guardar los cambios y volver a vincular Jeedom Smarthome en la aplicación Google Home. Atención: también hay problemas con la aplicación Google Home, por lo que hay que vaciar su caché para que la conexión funcione.
 
->**Aparece el error "Aparentemente, Jeedom Smart Home no está disponible en este momento". o "Lo siento, no puedo conectarme a Jeedom Smart Home."**
+>**Me aparece el error «Al parecer, Jeedom Smart Home no está disponible en este momento» o «Lo siento, no puedo establecer la conexión con Jeedom Smart Home».**
 >
->Intente desasociar / volver a asociar la aplicación Google smarthome. Tenga cuidado de utilizar la aplicación oficial y no una aplicación [PRUEBA] si ha utilizado el modo independiente antes. Si el problema persiste, compruebe (especialmente en una escena) que el tiempo de ejecución sea inferior a 2 segundos (máximo permitido por Google)
+>Intenta desvincular y volver a vincular la aplicación Google Smart Home. Asegúrate de utilizar la aplicación oficial y no una aplicación [TEST] si antes has utilizado el modo autónomo. Si el problema persiste, comprueba (especialmente en una escena) que el tiempo de ejecución sea inferior a 2 s (el máximo permitido por Google).
 
->**Al agregar equipo tengo NOK**
+>**Al añadir los dispositivos, me aparecen mensajes de error**
 >
->Simplemente haga clic en NOK, una ventana le indicará el tipo de genéricos que debe tener en los controles del equipo para que esto funcione. Podéis ver [aquí](https://doc.jeedom.com/es_ES/concept/generic_type) la documentación sobre tipo genérico
+>Solo tienes que hacer clic en el NOK y aparecerá una ventana que te indicará los tipos de mandos genéricos que debes utilizar en los controles del equipo para que funcione. Puedes ver [aquí](https://doc.jeedom.com/es_ES/concept/generic_type) documentación sobre los tipos genéricos
 
->**Cambiar la velocidad de un ventilador no funciona**
+>**No funciona el cambio de velocidad de un ventilador**
 >
->Tras el análisis, Google no envía una orden durante una acción de velocidad. Por lo tanto, debemos esperar a que Google corrija
+>Tras analizarlo, se ha comprobado que Google no envía ninguna orden cuando se realiza una acción relacionada con la velocidad. Por lo tanto, hay que esperar a que Google lo corrija.
 
->****
+>**Me aparece un error 404 al vincularlo con Google Home**
 >
->.
+>Se trata de un error en la aplicación Google Home. Para solucionarlo, puedes intentar borrar la caché de la aplicación Google Home o, al iniciar sesión, puedes pedirle que abra la página de inicio de sesión en el navegador en lugar de en la aplicación Google Home.
