@@ -1,13 +1,13 @@
 # Complemento de Netatmo
 
-## Compatibilité
+## Compatibilidad
 
 Puedes encontrar [aquí](https://compatibility.jeedom.com/index.php?v=d&p=home&plugin=netatmo) la lista de módulos compatibles con el complemento
 
-## Configuration
+## Configuración
 
-La configuración es muy sencilla una vez que se activa el complemento, solo debes enviar tu configuración al mercado (útil para recibir eventos de netatmo) luego hacer clic en "Enlazado" y completar tu información de netatmo.
+La configuración es muy sencilla: una vez activado el complemento, solo tienes que enviar tu configuración al Market (necesario para recibir los eventos procedentes de Netatmo), hacer clic en «Vincular» e introducir tus datos de Netatmo.
 
-# Fonctionnement
+# Funcionamiento
 
-El complemento le permite recuperar toda la información de los módulos netatmo (solo netatmo no recupera nada de los módulos Legrand, netatmo by Legrand o Legrand by netatmo). Tenga en cuenta, sin embargo, que no puede recuperar las transmisiones de sus cámaras.
+El complemento permite recuperar toda la información de los módulos Netatmo (solo Netatmo; no recupera nada de los módulos Legrand, Netatmo by Legrand o Legrand by Netatmo). Sin embargo, ten en cuenta que no es capaz de recuperar las transmisiones de tus cámaras.

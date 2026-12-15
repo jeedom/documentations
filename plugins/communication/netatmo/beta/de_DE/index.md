@@ -1,13 +1,13 @@
 # Netatmo-Plugin
 
-## Compatibilité
+## Kompatibilität
 
-Sie finden [hier](https://compatibility.jeedom.com/index.php?v=d&p=home&plugin=netatmo) die Liste der Module, die mit dem Plugin kompatibel sind
+Hier finden Sie [hier](https://compatibility.jeedom.com/index.php?v=d&p=home&plugin=netatmo) Liste der mit dem Plugin kompatiblen Module
 
-## Configuration
+## Konfiguration
 
-Die Konfiguration ist sehr einfach, sobald das Plugin aktiviert ist. Sie müssen lediglich Ihre Konfiguration an den Markt senden (nützlich für den Empfang von Ereignissen von Netatmo), dann auf „Verknüpft“ klicken und Ihre Netatmo-Informationen eingeben.
+Die Einrichtung ist ganz einfach: Sobald das Plugin aktiviert ist, müssen Sie lediglich Ihre Konfiguration an den Market senden (nützlich, um Ereignisse von Netatmo zu empfangen), dann auf „Verbinden“ klicken und Ihre Netatmo-Daten eingeben.
 
-# Fonctionnement
+# Funktionsweise
 
-Mit dem Plugin können Sie alle Informationen aus den Netatmo-Modulen abrufen (nur Netatmo, es ruft nichts aus den Modulen Legrand, Netatmo by Legrand oder Legrand by Netatmo ab)). Bitte beachten Sie jedoch, dass die Streams von Ihren Kameras nicht abgerufen werden können.
+Das Plugin ermöglicht es, alle Informationen der Netatmo-Module abzurufen (es handelt sich ausschließlich um Netatmo-Module; es werden keine Daten von Legrand-, Netatmo by Legrand- oder Legrand by Netatmo-Modulen abgerufen). Bitte beachten Sie jedoch, dass es nicht in der Lage ist, die Daten Ihrer Kameras abzurufen.

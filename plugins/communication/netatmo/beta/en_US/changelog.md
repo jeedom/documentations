@@ -1,68 +1,73 @@
-# Changelog Netatmo
+# Netatmo Changelog
 
-# Changelog plugin Netatmo
+# Netatmo plugin Changelog
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text.
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text.
 
-- 
-- 
+# 20/10/2026
 
+- Improvements to the information update system
+- Netamo Aircare Support
+- Reducing API calls to families and households with active devices.
+- Fixed the handling of Netatmo notifications to prevent unnecessary refreshes.
+- Reusing heating synchronization data without a second call to `/homesdata`.
+- Translation Update
 
 # 06/08/2025
 
 - Bug fixes
-- Migration des appels API de api.netatmo.net vers api.netatmo.com
+- Migration of API calls from api.netatmo.net to api.netatmo.com
 
 # 18/10/2024
 
-- Fixed warnings
-- Better management of disabled equipment
+- Fixing warnings
+- Improved management of deactivated devices
 
 # 06/10/2024
 
-- Fixed warnings
+- Fixing warnings
 
-# 05/19/2024
+# 19/05/2024
 
-- Bugfix
+- Bug fixes
 
-# 05/13/2024
+# 13/05/2024
 
-- Better error management on equipment
-- Improved updating of values
+- Improved error handling for equipment
+- Improvements to value updates
 - Better support for different thermostats
 
 Thanks @ThePiloo for all the improvements
 
-# 02/05/2024
+# 05/02/2024
 
-- Bugfix
+- Bug fixes
 - Improved tag support
-- Identification of the relay (bridge) and its typology for the Energy module equipment
-- Added information to logs (cloud queries when debug mode is activated))
+- Identification of the relay (bridge) and its type for devices in the Energy module
+- Adding information to the logs (cloud requests when debug mode is enabled)
 
-# 01/24/2024
+# 24/01/2024
 
-- Opentherm thermostat support
+- Opentherm Thermostat Support
 
-# 01/08/2024
+# 08/01/2024
 
-- Preparing for jeedom 4.4
+- Preparing for Jeedom 4.4
 
-# 11/27/2023
+# 27/11/2023
 
-- Better management of thermostat modes
+- Improved management of thermostat modes
 
 # 02/10/2023
 
 - Bug fixes
-- Improved status feedback
-- Interface improvement
+- Improvements to status reporting
+- Interface Improvements
 
-# 09/20/2023
+# 20/09/2023
 
-- Fixed bugs on tag information feedback
-- Fixed bugs on welcome movement feedback (you must delete existing equipment and restart synchronization)
-- Bugfix
+- Bug fixes related to tag data reporting
+- Bug fixes related to motion detection for Welcome devices (you must remove the existing device and restart synchronization)
+- Bug fixes

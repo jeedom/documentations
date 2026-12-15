@@ -1,13 +1,13 @@
-# Netatmo plugin
+# Netatmo Plugin
 
-## Compatibilité
+## Compatibility
 
-You can find [here](https://compatibility.jeedom.com/index.php?v=d&p=home&plugin=netatmo) the list of modules compatible with the plugin
+You can find [here](https://compatibility.jeedom.com/index.php?v=d&p=home&plugin=netatmo) List of modules compatible with the plugin
 
-## Configuration
+## Setup
 
-The configuration is very simple once the plugin is activated, you just have to send your configuration to the market (useful for receiving events from netatmo) then click on "Linked" and fill in your netatmo information.
+Setup is very simple: once the plugin is activated, just send your configuration to the market (which is necessary to receive events from Netatmo), then click "Link" and enter your Netatmo credentials.
 
-# Fonctionnement
+# How It Works
 
-The plugin allows you to retrieve all the information from the netatmo modules (only netatmo it does not retrieve anything from the Legrand, netatmo by Legrand or Legrand by netatmo modules). Please note, however, that it is not able to retrieve the streams from your cameras.
+The plugin retrieves all data from Netatmo modules (it only retrieves data from Netatmo modules; it does not retrieve data from Legrand, Netatmo by Legrand, or Legrand by Netatmo modules). Please note, however, that it cannot retrieve live video feeds from your cameras.
