@@ -1,49 +1,49 @@
-# Redes de complementos
+# Plugin Networks
 
-Este complemento le permite hacer ping o reactivar en equipos de red.
+Este complemento permite realizar un ping o un «wake-on-lan» en un dispositivo de red.
 
-# Configuración del plugin
+# Configuración del complemento
 
-Después de descargar el complemento, solo necesitas activarlo e instalar las dependencias, no hay configuración en este nivel.
+Una vez descargado el complemento, solo hay que activarlo e instalar las dependencias; no es necesario realizar ninguna configuración.
 
-# Configuración del equipo
+# Configuración de los dispositivos
 
-Se puede acceder a la configuración del equipo de Redes desde el menú de complementos :
+Se puede acceder a la configuración de los equipos de Networks desde el menú del complemento:
 
-![networks2](../images/networks2.PNG)
+![redes2](../images/networks2.PNG)
 
-Aquí encontrarás toda la configuración de tu equipo :
+Aquí encontrarás toda la configuración de tu equipo:
 
-- **Nombre del equipo** : nombre de su equipo de redes,
-- **Objeto padre** : indica el objeto padre al que pertenece el equipo,
-- **Categoría** : categorías de equipos (puede pertenecer a varias categorías),
-- **Activar** : activa su equipo,
-- **Visible** : hace que su equipo sea visible en el tablero,
-- **Dirección IP** : Dirección IP para hacer ping,
-- **Dirección MAC (wol)** : Dirección MAC para wake-on-lan,
-- **Broadcast IP (wol)** : Dirección IP de transmisión de red para enviar wake-on-lan,
-- **Método de ping** : Elección del método de ping : *IP* (normal), *ARP* (preferido para teléfonos inteligentes y periféricos que se quedan dormidos), *Puerto* (para probar si un puerto está abierto)
-- **Se acabó el tiempo**: Tiempo de espera de una solicitud, en segundos. Tenga en cuenta que esto no significa que la solicitud necesariamente esperará hasta el final del tiempo de espera; si llega una respuesta negativa antes del tiempo de espera, sigue siendo una respuesta válida.
-- **Intentos máximos en caso de fallo**: Número máximo entre 1 y 10 de intentos en caso de fallo. Si tiene éxito, el complemento se detiene inmediatamente.
-- **TTL** : Sólo si el método *IP*. Time-to-live, les valeurs peuvent etre :
-  - 0 : même hote
-  - 1 : mismas subredes
-  - 32 : mismo sitio
-  - 64 : misma región
-  - 128 : mismo continente
-  - 256 : sin limite
-    Si tiene el error 'Tiempo de vida excedido', aumente este valor. Si está vacío, entonces el parámetro es 255. Tenga en cuenta que en algunas configuraciones (Docker, por ejemplo) el 255 no está autorizado, por lo que es necesario disminuir este valor.
-- **Puerto** : Puerto para hacer ping si está en modo ping en un puerto (ejemplo : 8080 para 192.168.0.12:8080),
-- **Actualización automática (cron)** : cron que define la frecuencia de ping,
+- **Nombre del equipo**: nombre de tu equipo Networks,
+- **Objeto principal**: indica el objeto principal al que pertenece el equipo,
+- **Categoría**: las categorías del equipo (puede pertenecer a varias categorías),
+- **Activar**: permite poner en marcha tu equipo,
+- **Visible**: hace que tu equipo sea visible en el panel de control,
+- **Dirección IP**: dirección IP a la que se debe enviar el ping,
+- **Dirección MAC (WOL)**: dirección MAC para la función Wake-on-LAN,
+- **Difusión IP (WOL)**: dirección IP de difusión de la red para     enviar la señal Wake-on-LAN,
+- **Método de ping**: Elección del método de ping: *IP* (normal), *ARP* (recomendado para smartphones y dispositivos que entran en modo de suspensión), *PORT* (para comprobar si un puerto está abierto)
+- **Tiempo de espera**: Tiempo de espera de una solicitud, en segundos. Atención: esto no significa que la solicitud vaya a esperar necesariamente hasta que finalice el tiempo de espera; si se recibe una respuesta negativa antes de que finalice el tiempo de espera, dicha respuesta seguirá siendo válida.
+- **Número máximo de intentos en caso de fallo**: Número máximo de intentos, entre 1 y 10, en caso de fallo. Si se realiza correctamente, el complemento se detiene inmediatamente.
+- **TTL**: Solo si se utiliza el método *IP*. Time-to-live; los valores pueden ser:
+  - 0: mismo host
+  - 1: mismas subredes
+  - 32: misma página web
+  - 64: misma región
+  - 128: mismo continente
+  - 256: sin límites
+Si aparece un error del tipo «Time to live exceeded», hay que aumentar este valor. Si está en blanco, el parámetro toma el valor 255. Ten en cuenta que en algunas configuraciones (por ejemplo, Docker) no se permite el valor 255, por lo que hay que reducirlo.
+- **Puerto**: Puerto al que hay que hacer ping si estás en modo ping en un puerto (ejemplo: 8080 para 192.168.0.12:8080),
+- **Actualización automática (cron)**: cron que define la frecuencia del ping,
 
 > **Nota**
 >
-> Jeedom va vérifier toutes les minutes (par defaut) le ping sur l'IP.
+> Jeedom comprobará cada minuto (por defecto) el ping de la dirección IP.
 
 > **Importante**
 >
-> Si no ingresa el MAC y la dirección de transmisión, entonces no tendrá un comando de activación en LAN.
+> Si no introduces la dirección MAC y la dirección de difusión, no podrás utilizar el comando «wake-on-lan».
 
 > **Nota**
 >
-> La dirección MAC debe ser de la forma : 5E:FF:56:A2:AF:15
+> La dirección MAC debe tener el siguiente formato: 5E:FF:56:A2:AF:15

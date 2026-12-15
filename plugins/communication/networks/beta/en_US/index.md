@@ -1,49 +1,49 @@
 # Plugin Networks
 
-This plugin allows you to ping or wake-on-lan on network equipment.
+This plugin allows you to ping or perform a wake-on-LAN on a network device.
 
-# Plugin configuration
+# Plugin Configuration
 
-After downloading the plugin, you just need to activate it and install the dependencies, there is no configuration at this level.
+After downloading the plugin, simply activate it and install the dependencies; no configuration is required at this stage.
 
-# Equipment configuration
+# Device Setup
 
-The configuration of the Networks equipment is accessible from the plugin menu :
+You can access the Networks device settings from the plugin menu:
 
 ![networks2](../images/networks2.PNG)
 
-Here you find all the configuration of your equipment :
+Here you'll find all the settings for your equipment:
 
-- **Equipment Name** : name of your Networks equipment,
-- **Parent object** : indicates the parent object to which the equipment belongs,
-- **Category** : equipment categories (it can belong to several categories),
-- **Activate** : makes your equipment active,
-- **Visible** : makes your equipment visible on the dashboard,
-- **IP adress** : IP address to ping,
-- **MAC address (wol)** : MAC address for wake-on-lan,
-- **Broadcast IP (wol)** : network broadcast IP address to send wake-on-lan,
-- **Ping method** : Choice of ping method : *IP* (normal), *ARP* (Best for smartphones and devices that fall asleep), *Port* (to test if a port is open)
-- **Timeout**: Timeout of a request, in seconds. Please note, this does not mean that the request will necessarily wait until the end of the timeout, if a negative response arrives before the timeout, it remains a valid response.
-- **Maximum attempts on failure**: Maximum number of attempts between 1 and 10 in case of failure. If successful, the plugin stops immediately.
-- **TTL** : Only if method *IP*. Time-to-live, values ​​can be :
-  - 0 : same host
-  - 1 : same subnets
-  - 32 : same site
-  - 64 : same region
-  - 128 : same continent
-  - 256 : no limit
-    If you have a 'Time to live exceeded' error, increase this value. If empty, then the parameter is 255. Note that on some configuration (Docker for example) the 255 is not authorized so it is necessary to decrease this value.
-- **Port** : Port to ping if you are in ping mode on a port (example : 8080 for 192.168.0.12:8080),
-- **Auto-refresh (cron)** : cron defining the ping frequency,
+- **Device Name**: Name of your Networks device,
+- **Parent object**: specifies the parent object to which the device belongs,
+- **Category**: the device's categories (it may belong to multiple categories),
+- **Activate**: turns your device active,
+- **Visible**: makes your devices visible on the Dashboard,
+- **IP Address**: the IP address to ping,
+- **MAC Address (WOL)**: MAC address for Wake-on-LAN,
+- **IP Broadcast (WOL)**: The network's broadcast IP address for     sending the Wake-on-LAN signal,
+- **Ping Method**: Select a ping method: *IP* (standard), *ARP* (recommended for smartphones and devices that go to sleep), *PORT* (to test if a port is open)
+- **Timeout**: The timeout for a request, in seconds. Note that this does not mean the request will necessarily wait until the timeout expires; if a negative response is received before the timeout expires, it is still considered a valid response.
+- **Maximum number of retries in case of failure**: The maximum number of retries in case of failure, between 1 and 10. If the operation is successful, the plugin stops immediately.
+- **TTL**: Only if the *IP* method is used. Time-to-live; possible values are:
+  - 0: same host
+  - 1: Same subnets
+  - 32: same site
+  - 64: same region
+  - 128: same continent
+  - 256: no limit
+If you encounter an "Time to live exceeded" type error, you need to increase this value. If left blank, the parameter defaults to 255. Note that in certain configurations (such as Docker), 255 is not allowed, so you must decrease this value.
+- **Port**: The port to ping if you are in "ping a specific port" mode (example: 8080 for 192.168.0.12:8080),
+- **Automatic refresh (cron)**: cron job defining the ping frequency,
 
-> **NOTE**
+> **Note**
 >
-> Jeedom will check the ping on the IP every minute (by default).
+> Jeedom will check the IP ping every minute (by default).
 
 > **Important**
 >
-> If you do not enter the MAC and broadcast address then you will not have a wake-on-lan command.
+> If you do not enter the MAC address and broadcast address, you will not be able to use the wake-on-LAN command.
 
-> **NOTE**
+> **Note**
 >
-> MAC address must be of the form : 5E:FF:56:A2:AF:15
+> The MAC address must be in the following format: 5E:FF:56:A2:AF:15

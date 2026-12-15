@@ -1,49 +1,49 @@
-# Plugin-Netzwerke
+# Plugin Networks
 
-Mit diesem Plugin können Sie Netzwerkgeräte anpingen oder aktivieren.
+Mit diesem Plugin können Sie einen Ping oder einen Wake-on-LAN-Befehl an ein Netzwerkgerät senden.
 
-# Plugin Konfiguration
+# Einrichtung des Plugins
 
-Nachdem Sie das Plugin heruntergeladen haben, müssen Sie es nur noch aktivieren und die Abhängigkeiten installieren. Auf dieser Ebene gibt es keine Konfiguration.
+Nach dem Herunterladen des Plugins müssen Sie dieses lediglich aktivieren und die Abhängigkeiten installieren; es sind keine weiteren Konfigurationen erforderlich.
 
-# Gerätekonfiguration
+# Konfiguration der Geräte
 
-Auf die Konfiguration der Netzwerkgeräte kann über das Plugin-Menü zugegriffen werden :
+Die Konfiguration der Networks-Geräte ist über das Plugin-Menü zugänglich:
 
-![networks2](../images/networks2.PNG)
+![Netzwerke2](../images/networks2.PNG)
 
-Hier finden Sie die gesamte Konfiguration Ihrer Geräte :
+Hier finden Sie alle Einstellungen für Ihre Geräte:
 
-- **Gerätename** : Name Ihres Netzwerkgeräts,
-- **Übergeordnetes Objekt** : Gibt das übergeordnete Objekt an, zu dem das Gerät gehört,
-- **Kategorie** : Gerätekategorien (es kann zu mehreren Kategorien gehören),
-- **Aktivieren** : macht Ihre Ausrüstung aktiv,
-- **Sichtbar** : macht Ihre Ausrüstung auf dem Armaturenbrett sichtbar,
-- **IP-Adresse** : IP-Adresse zum Ping,
-- **MAC-Adresse (wol)** : MAC-Adresse für Wake-on-LAN,
-- **Broadcast IP (wol)** : Netzwerk-Broadcast-IP-Adresse zum Senden von Wake-on-LAN,
-- **Ping-Methode** : Wahl der Ping-Methode : *IP* (normal), *ARP* (bevorzugt für Smartphones und Peripheriegeräte, die einschlafen), *Hafen* (um zu testen, ob ein Port geöffnet ist)
-- **Time-out**: Timeout einer Anfrage, in Sekunden. Bitte beachten Sie, dass dies nicht bedeutet, dass die Anfrage unbedingt auf das Ende des Timeouts wartet. Wenn vor dem Timeout eine negative Antwort eintrifft, bleibt sie eine gültige Antwort.
-- **Maximale Versuche im Fehlerfall**: Maximale Anzahl zwischen 1 und 10 Versuchen im Fehlerfall. Bei Erfolg stoppt das Plugin sofort.
-- **TTL** : Nur wenn Methode *IP*. Time-to-live, les valeurs peuvent etre :
-  - 0 : même hote
-  - 1 : gleiche Subnetze
-  - 32 : gleiche Seite
-  - 64 : gleiche Region
-  - 128 : gleicher Kontinent
-  - 256 : keine Begrenzung
-    Wenn Sie den Fehler "Lebenszeit überschritten" haben, erhöhen Sie diesen Wert. Wenn leer, ist der Parameter 255. Beachten Sie, dass bei einigen Konfigurationen (z. B. Docker) der 255 nicht autorisiert ist, sodass dieser Wert verringert werden muss.
-- **Hafen** : Port zu Ping, wenn Sie sich an einem Port im Ping-Modus befinden (Beispiel) : 8080 für 192.168.0.12:8080),
-- **Automatische Aktualisierung (cron)** : cron definiert die Ping-Frequenz,
+- **Gerätename**: Name Ihres Networks-Geräts,
+- **Übergeordnetes Objekt**: Gibt das übergeordnete Objekt an, zu dem das Gerät gehört,
+- **Kategorie**: Die Kategorien des Geräts (es kann mehreren Kategorien angehören),
+- **Aktivieren**: Damit können Sie Ihre Geräte aktivieren,
+- **Sichtbar**: Macht Ihre Geräte auf dem Dashboard sichtbar,
+- **IP-Adresse**: IP-Adresse, die angepingt werden soll,
+- **MAC-Adresse (WOL)**: MAC-Adresse für Wake-on-LAN,
+- **IP-Broadcast (WOL)**: IP-Broadcast-Adresse des Netzwerks zum     Senden des Wake-on-LAN-Befehls,
+- **Ping-Methode**: Auswahl der Ping-Methode: *IP* (normal), *ARP* (vorzuziehen für Smartphones und Geräte, die in den Ruhezustand wechseln), *PORT* (um zu testen, ob ein Port offen ist)
+- **Timeout**: Timeout einer Anfrage in Sekunden. Achtung: Das bedeutet nicht, dass die Anfrage zwangsläufig bis zum Ablauf des Timeouts wartet. Wenn vor Ablauf des Timeouts eine negative Antwort eintrifft, gilt diese weiterhin als gültige Antwort.
+- **Maximale Anzahl von Versuchen bei Fehlschlag**: Maximale Anzahl von Versuchen bei Fehlschlag zwischen 1 und 10. Bei Erfolg wird das Plugin sofort beendet.
+- **TTL**: Nur bei der *IP*-Methode. Time-to-live, mögliche Werte sind:
+  - 0: gleicher Host
+  - 1: gleiche Subnetze
+  - 32: dieselbe Website
+  - 64: gleiche Region
+  - 128: gleicher Kontinent
+  - 256: keine Begrenzung
+Wenn Sie eine Fehlermeldung vom Typ „Time to live exceeded“ erhalten, müssen Sie diesen Wert erhöhen. Ist das Feld leer, beträgt der Wert 255. Beachten Sie, dass bei bestimmten Konfigurationen (z. B. Docker) der Wert 255 nicht zulässig ist; in diesem Fall müssen Sie den Wert verringern.
+- **Port**: Port, den Sie anpingen müssen, wenn Sie sich im Modus „Ping auf einen Port“ befinden (Beispiel: 8080 für 192.168.0.12:8080),
+- **Automatische Aktualisierung (cron)**: cron, der die Häufigkeit des Pings festlegt,
 
-> **Notiz**
+> **Hinweis**
 >
-> Jeedom va vérifier toutes les minutes (par defaut) le ping sur l'IP.
+> Jeedom überprüft (standardmäßig) jede Minute den Ping der IP-Adresse.
 
 > **Wichtig**
 >
-> Wenn Sie den MAC und die Broadcast-Adresse nicht eingeben, haben Sie keinen Wake-on-Lan-Befehl.
+> Wenn Sie die MAC-Adresse und die Broadcast-Adresse nicht angeben, steht Ihnen die Wake-on-LAN-Funktion nicht zur Verfügung.
 
-> **Notiz**
+> **Hinweis**
 >
-> Die MAC-Adresse muss die Form haben : 5E:FF:56:A2:AF:15
+> Die MAC-Adresse muss folgendes Format haben: 5E:FF:56:A2:AF:15

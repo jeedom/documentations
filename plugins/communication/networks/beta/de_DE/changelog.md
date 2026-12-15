@@ -1,84 +1,88 @@
-# Changelog-Netzwerk
+# Changelog Network
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 
+# 14/12/2026
 
-- 
+- Die Befehle *IP-Adresse* und *MAC-Adresse* für neue Geräte tragen nun einen lesbaren Namen (anstelle von *addresseIP* / *addresseMAC*); bestehende Geräte bleiben unverändert
 
-# 12.08.2024
+# 05/01/2026
 
-- Es wurde die Möglichkeit hinzugefügt, Abfrage-Timeouts zu konfigurieren
+- Verbesserung der Protokolle
 
-# 29.11.2024
+# 08/12/2024
 
-- Protokollierung im DEBUG-Modus bei Ping-Versuchen hinzugefügt
-- Es wurde eine Konfiguration hinzugefügt, um die maximale Anzahl von Versuchen im Fehlerfall auszuwählen
+- Möglichkeit hinzugefügt, das Timeout für Anfragen zu konfigurieren
+
+# 29/11/2024
+
+- Hinzufügen von Protokollen im DEBUG-Modus bei Ping-Versuchen
+- Hinzufügen einer Einstellung zur Festlegung der maximalen Anzahl von Versuchen im Falle eines Fehlers
 - Jeedom 4.4 erforderlich
 
-# 01.08.2024
+# 08/01/2024
 
 - Vorbereitung auf Jeedom 4.4
-- Bug-Fix
-- Optimierung des Einheitenmanagements
+- Fehlerbehebung
+- Optimierung der Geräteverwaltung
 
-# 17.10.2022
+# 17/10/2022
 
-- Hinzufügen der Präsentation im Gerätetabellenmodus
-- Befehlsliste für Jeedom v4.3 aktualisieren
+- Ergänzung der Darstellung der Geräte in Tabellenform
+- Aktualisierung der Befehlsliste für Jeedom v4.3
 
-# 09.06.2021
+# 09/06/2021
 
-- Ein Problem mit wiederholten Befehlen wurde behoben
+- Behebung eines Problems bei der Wiederholung von Befehlen
 
 # 16/11/2020
 
-- Neue Darstellung der Objektliste
-- Hinzufügung des Tags "V4-Kompatibilität"
-- Plugin-Symbol aktualisieren
+- Neue Darstellung der Liste der Objekte
+- Hinzufügen des Tags „V4-Kompatibilität“
+- Aktualisierung des Plugin-Symbols
 
-# 04/08/2020
+# 08/04/2020
 
-- Bugfix Arp Ping betrachtet das Gerät als nicht vorhanden, wenn mehr als ein Versuch erforderlich war
+- Fehlerbehebung: ARP-Ping betrachtet das Gerät als nicht vorhanden, wenn mehr als ein Versuch erforderlich war
 
 # 04/04/2020
 
 - Panel entfernen
 
-# 09/11/2019
+# 11/09/2019
 
-- Anpassung für jeedom v4
+- Anpassung für Jeedom v4
 
-# 2019.08.13
+# 13/08/2019
 
 - Unterstützung für PHP 7.3
 
-# 02/06/2018
+# 06/02/2018
 
 - Optimierung der Abhängigkeitsberechnung
 
-# 07/05/2018
+# 05/07/2018
 
-- Trennung des Aktualisierungs-Cron in eine dedizierte Aufgabe, um den gesamten Cron der Plugins nicht zu beeinträchtigen
+- Auslagerung des Refresh-Cron-Jobs in einen eigenen Task, um den globalen Cron-Job der Plugins nicht zu beeinträchtigen
 
-# 07/02/2018
+# 02/07/2018
 
-- Fehler beim ARP-Ping behoben
+- Behebung von Fehlern beim ARP-Ping
 
-# 06/09/2018
+# 09/06/2018
 
-- Fehlerbehebungen auf dem Panel
-- Doppelte Schaltfläche hinzufügen
+- Behebung von Fehlern im Bedienfeld
+- Hinzufügen der Schaltfläche „Duplizieren“
 
-# 05/08/2018
+# 08/05/2018
 
-- ARP-Ping-Unterstützung (erfordert das Erzwingen der Installation von Abhängigkeiten)
-- Unterstützung für Ping an einem Port (Socket)
-- Panel Verbesserung
+- Unterstützung für ARP-Ping (erfordert die erzwungene Installation von Abhängigkeiten)
+- Unterstützung von Ping auf einem Port (Socket)
+- Verbesserung des Panels
 
-# 16.04.2008
+# 16/04/2018
 
-- Möglichkeit zur Konfiguration von TTL
+- Möglichkeit zur Konfiguration des TTL
 

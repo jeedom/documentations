@@ -1,84 +1,88 @@
 # Changelog Network
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
-# 
+# 14/12/2026
 
-- 
+- The *IP Address* and *MAC Address* commands for new devices now have human-readable names (instead of *addresseIP* / *addresseMAC*); existing devices remain unchanged
+
+# 05/01/2026
+
+- Log Improvements
 
 # 08/12/2024
 
-- Added ability to configure query timeout
+- Added the ability to configure the request timeout
 
-# 11/29/2024
+# 29/11/2024
 
-- Added DEBUG mode log when trying to ping
-- Added a configuration to choose the maximum number of attempts in case of failure
+- Add DEBUG mode logging during ping attempts
+- Added a setting to choose the maximum number of retry attempts in case of failure
 - Jeedom 4.4 required
 
-# 01/08/2024
+# 08/01/2024
 
-- Preparing for jeedom 4.4
-- Bugfix
+- Preparing for Jeedom 4.4
+- Bug fixes
 - Optimization of unit management
 
-# 10/17/2022
+# 17/10/2022
 
-- Addition of equipment table mode presentation
-- Update command list for Jeedom v4.3
+- Added mode equipment table view
+- Updated list of commands for Jeedom v4.3
 
-# 06/09/2021
+# 09/06/2021
 
-- Fixed an issue with repeating commands
+- Fixed an issue with command repetition
 
 # 16/11/2020
 
-- New presentation of the list of objects
-- Addition of the tag "V4 compatibility"
-- Update plugin icon
+- New layout for the list of objects
+- Added the "V4 Compatibility" tag
+- Plugin icon update
 
-# 04/08/2020
+# 08/04/2020
 
-- bugfix arp ping considers the device absent if more than one attempt was necessary
+- Bug fix: ARP ping considers the device absent if more than one attempt was required
 
 # 04/04/2020
 
-- Panel removal
+- Removing the panel
 
-# 09/11/2019
+# 11/09/2019
 
-- Adaptation for jeedom v4
+- Adaptation for Jeedom v4
 
-# 08/13/2019
+# 13/08/2019
 
-- Support for php 7.3
+- PHP 7.3 Support
 
-# 02/06/2018
+# 06/02/2018
 
-- Optimization of dependency calculation
+- Optimization of Dependency Calculation
 
-# 07/05/2018
+# 05/07/2018
 
-- Separation of the refresh cron in a dedicated task so as not to impact the overall cron of the plugins
+- Separate the refresh cron job into a dedicated task so as not to affect the plugins' global cron job
 
-# 07/02/2018
+# 02/07/2018
 
-- Fixed bugs on ARP ping
+- Bug fixes for ARP ping
 
-# 06/09/2018
+# 09/06/2018
 
-- Bug fixes on the panel
-- Add duplicate button
+- Bug fixes on the dashboard
+- Added the "Duplicate" button
 
-# 05/08/2018
+# 08/05/2018
 
 - ARP ping support (requires forcing the installation of dependencies)
 - Support for ping on a port (socket)
-- Panel improvement
+- Panel Enhancement
 
-# 04/16/2018
+# 16/04/2018
 
-- Ability to configure TTL
+- Option to configure the TTL
 

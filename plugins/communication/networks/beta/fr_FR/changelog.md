@@ -4,6 +4,10 @@
 >
 >Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte
 
+# 14/12/2026
+
+- Les commandes *Adresse IP* et *Adresse MAC* des nouveaux équipements portent un nom lisible (au lieu de *addresseIP* / *addresseMAC*) ; les équipements existants ne sont pas modifiés
+
 # 05/01/2026
 
 - Amélioration des logs
