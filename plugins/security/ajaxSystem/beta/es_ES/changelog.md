@@ -1,102 +1,120 @@
-# Registro de cambios de sistemas Ajax
+# Registro de cambios de Ajax Systems
 
 >**IMPORTANTE**
 >
->Como recordatorio, si no hay información sobre la actualización es porque se trata solo de la actualización de la documentación, la traducción o el texto
+>Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
+
+# 10/12/2026
+
+- Compatibilidad con la autenticación de dos factores (2FA) de las cuentas de Ajax al iniciar sesión
+- La contraseña de Ajax ya no se transmite sin cifrar (hachado SHA-256, tal y como exige la API de Ajax)
+- Mensaje en el centro de mensajes cuando caduca la sesión de Ajax (7 días sin doble autenticación, 1 año con ella)
+- Corrección del nivel de batería del hub, que se mostraba al 1 % tras una actualización
+- Mejor gestión de grupos en sistemas con varios hubs
+- Corrección de las actualizaciones en tiempo real de los grupos y su migración en instalaciones con varios hubs
+- La sincronización continúa a pesar de que un dispositivo o un concentrador no se pueda leer, y la respuesta no válida se registra en el registro.
+- La sincronización se ejecuta en segundo plano y espera 60 segundos cuando la nube de Jeedom limita el número de solicitudes, en lugar de fallar
+- Corrección de la renovación de sesiones Ajax durante solicitudes simultáneas y tras el rechazo del token de sesión
+- Mejor diagnóstico de los errores de conexión, sin mostrar los tokens en los registros
+
+# 15/04/2026
+
+- Gestión de equipos dobles (tipo interruptor doble)
 
 # 12/01/2026
 
-- Arreglo del fallo
-- Sincronización mejorada de equipos
+- Corrección de errores
+- Mejora de la sincronización de los equipos
 
 # 25/11/2025
 
-- Ajout du Fire Protect 2
-- Ajout du Fire Protect 2 plus
+- Incorporación del Fire Protect 2
+- Incorporación del Fire Protect 2 plus
 
 # 02/07/2025
 
-- Ajout du hub Superior Hub Hybrid (4G)
+- Incorporación del concentrador Superior Hub Hybrid (4G)
 
 # 17/06/2025
 
-- Ajout du waterstop
+- Incorporación del sistema «waterstop»
 - Mejor gestión de las solicitudes en la nube
-- Se agregaron códigos de eventos al control remoto (control de espacio)
-- Ajout de FireProtect2PlusSb
-- Ajout de KeypadTouchscreen
+- Incorporación de códigos de eventos en el mando a distancia (Space Control)
+- Incorporación de FireProtect2PlusSb
+- Incorporación de KeypadTouchscreen
 
-# 09/07/2024
+# 07/09/2024
 
 - Versión mínima del núcleo 4.4
-- Corrección de errores en determinadas configuraciones de equipos
+- Corrección de un error en determinadas configuraciones de equipos
 
-# 09/01/2024
+# 01/09/2024
 
-- Mejor limpieza de los pedidos SIA
-- Mejor gestión de eventos (los eventos de tipo alarma ahora se informan en el centro))
+- Mejor limpieza de los pedidos de SIA
+- Mejor gestión de eventos (los eventos de tipo alarma ahora se transmiten al hub)
 
 # 10/08/2024
 
-- Se solucionó un problema con la ventana de conexión Ajax que a veces podía aparecer debajo de la ventana de configuración del complemento
+- Se ha corregido un problema con la ventana de inicio de sesión de Ajax, que en ocasiones podía aparecer debajo de la ventana de configuración del complemento.
 
-# 08/07/2024
+# 07/08/2024
 
-- Mejor gestión de eventos (si la fuente es el usuario y no el centro))
-- Eliminación de la parte SIA (demasiado complicada de mantener y sólo funciona muy raramente))
-- Se agregó soporte para el módulo MotionCamPhod
+- Mejor gestión de eventos (si la fuente es el usuario y no el hub)
+- Eliminación de la parte SIA (demasiado complicada de mantener y que funciona muy pocas veces)
+- Se ha añadido compatibilidad con el módulo MotionCamPhod
 
-# 01/06/2024
+# 06/01/2024
 
-- Se solucionó un problema con la instalación de dependencias
+- Se ha corregido un problema con la instalación de las dependencias
 
-# 01/03/2024
+# 03/01/2024
 
-- Preparándose para el apuro 4.4
-- Gestión mejorada de SIA
-- Arreglo del fallo
+- Preparación para Jeedom 4.4
+- Mejora de la gestión del SIA
+- Corrección de errores
 
 # 06/06/2023
 
-- Agregar concentrador de fibra
+- Incorporación del concentrador de fibra
 
 # 23/08/2022
 
-- Gestión de grupos añadida
-- Compatibilidad mejorada con múltiples transmisores
+- Se ha añadido la gestión de grupos
+- Mejora de la compatibilidad con el multitransmisor
 
-# 06/09/2022
+# 09/06/2022
 
-- Eliminación de la actualización automática de información cada hora para limitar la cantidad de llamadas a Ajax y evitar el exceso de cuota
+- Se ha desactivado la actualización automática de la información cada hora para limitar el número de solicitudes a Ajax y evitar que se supere el límite de cuota.
 
 # 21/02/2021
 
-- Error solucionado con el protocolo SIA
+- Se ha corregido un error relacionado con el protocolo SIA
 
-# 01/05/2021
+# 05/01/2021
 
-- Se solucionó un problema para Socket
+- Se ha corregido un problema con Socket
 
-# 01/04/2022
+# 04/01/2022
 
-- Optimización de la instalación de dependencias
-- Corrección de la gestión del color del equipo
-- Adición de la cortina doble para exteriores
-- Agregar interruptor de pared
+- Optimización de la instalación de los edificios anexos
+- Corrección de la gestión del color de los dispositivos
+- Incorporación del Dual Curtain Outdoor
+- Añadir interruptor de pared
 
 # 11/12/2021
 
-- Gestión del color de los módulos para mostrar la imagen correcta (es necesario rehacer una sincronización)
-- Corrección de un problema en las entradas externas de DoorProtect (es necesario retirar el equipo y resincronizar)
-- Se solucionó un problema con el demonio SIA
-- Actualización de documentación
+- Gestión del color de los módulos para mostrar la imagen correcta (es necesario volver a sincronizarlos)
+- Se ha corregido un problema con las entradas externas de DoorProtect (es necesario eliminar los dispositivos y volver a sincronizarlos)
+- Corrección de un problema en el demonio SIA
+- Actualización de la documentación
 
 # 02/12/2021
 
-- Se agregaron comandos de encendido / apagado para relés
-- Adición de un demonio SIA para la recuperación local de cierta información (lea la documentación para la configuración)
-- Adición de equipo compatible
+- Incorporación de comandos de encendido/apagado para los relés
+- Incorporación de un demonio SIA para la recuperación local de determinada información (lee atentamente la documentación para la configuración)
+- Añadir dispositivos compatibles
 
 # 19/08/2021
 
-- Cambio aleatorio del cron de actualización para intentar corregir el problema "Ha superado el límite en 100 solicitudes por minuto"
+- Desfase aleatorio del cron de actualización para intentar solucionar el problema «Has superado el límite de 100 solicitudes por minuto»
+

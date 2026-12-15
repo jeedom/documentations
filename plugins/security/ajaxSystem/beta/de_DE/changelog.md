@@ -1,102 +1,120 @@
-# Änderungsprotokoll Ajax-Systeme
+# Änderungsprotokoll von Ajax Systems
 
 >**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zur Aktualisierung vorliegen, liegt dies daran, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 12.01.2026
+# 10/12/2026
 
-- Bug-Fix
-- Verbesserte Gerätesynchronisation
+- Unterstützung der Zwei-Faktor-Authentifizierung (2FA) für Ajax-Konten bei der Anmeldung
+- Das Ajax-Passwort wird nicht mehr im Klartext übertragen (SHA-256-Hash, wie von der Ajax-API vorgeschrieben)
+- Meldung im Nachrichtencenter, wenn die Ajax-Sitzung abläuft (7 Tage ohne Zwei-Faktor-Authentifizierung, 1 Jahr mit)
+- Korrektur des angezeigten Zustands der Batterie des Hubs, der nach einer Aktualisierung bei 1 % lag
+- Verbesserte Verwaltung von Gruppen in Multi-Hub-Systemen
+- Korrektur der Echtzeit-Aktualisierungen von Gruppen und deren Migration bei Installationen mit mehreren Hubs
+- Die Synchronisierung läuft trotz eines nicht lesbaren Geräts oder Hubs weiter, und die ungültige Antwort wird im Protokoll vermerkt
+- Die Synchronisierung läuft im Hintergrund und wartet 60 Sekunden, wenn die Jeedom-Cloud die Anzahl der Anfragen begrenzt, anstatt fehlzuschlagen
+- Korrektur der Erneuerung von Ajax-Sitzungen bei gleichzeitigen Anfragen und nach einer Ablehnung des Sitzungstokens
+- Bessere Diagnose von Verbindungsfehlern, ohne dass die Tokens in den Protokollen angezeigt werden
+
+# 15/04/2026
+
+- Steuerung von Doppelgeräten (z. B. Doppelschalter)
+
+# 12/01/2026
+
+- Fehlerbehebung
+- Verbesserung der Synchronisation der Geräte
 
 # 25/11/2025
 
-- Ajout du Fire Protect 2
-- Ajout du Fire Protect 2 plus
+- Fire Protect 2 hinzugefügt
+- Fire Protect 2 plus hinzugefügt
 
 # 02/07/2025
 
-- Ajout du hub Superior Hub Hybrid (4G)
+- Hinzufügen des Superior Hub Hybrid (4G)
 
 # 17/06/2025
 
-- Ajout du waterstop
+- Einbau des Waterstops
 - Bessere Verwaltung von Cloud-Anfragen
-- Ereigniscodes zur Fernbedienung hinzugefügt (Raumsteuerung))
-- Ajout de FireProtect2PlusSb
-- Ajout de KeypadTouchscreen
+- Hinzufügen von Ereigniscodes zur Fernbedienung (Space Control)
+- FireProtect2PlusSb hinzugefügt
+- Hinzufügen von KeypadTouchscreen
 
-# 07.09.2024
+# 07/09/2024
 
-- Mindestversion von Core 4.4
-- Fehlerbehebung bei bestimmten Gerätekonfigurationen
+- Minimalversion des Core 4.4
+- Behebung eines Fehlers bei bestimmten Gerätekonfigurationen
 
-# 01.09.2024
+# 01/09/2024
 
-- Bessere Reinigung von SIA-Bestellungen
-- Bessere Ereignisverwaltung (Ereignisse vom Typ Alarm werden jetzt auf dem Hub gemeldet)
+- Bessere Reinigung der SIA-Steuerungen
+- Verbesserte Ereignisverwaltung (Alarmereignisse werden nun an den Hub weitergeleitet)
 
-# 10.08.2024
+# 10/08/2024
 
-- Es wurde ein Problem mit dem Ajax-Verbindungsfenster behoben, das manchmal unterhalb des Plugin-Konfigurationsfensters erscheinen konnte
+- Behebung eines Problems mit dem Ajax-Anmeldefenster, das manchmal unterhalb des Konfigurationsfensters des Plugins angezeigt wurde
 
-# 08.07.2024
+# 07/08/2024
 
-- Bessere Ereignisverwaltung (wenn die Quelle der Benutzer und nicht der Hub ist))
-- Löschung des SIA-Teils (zu kompliziert in der Pflege und funktioniert nur zu selten))
+- Bessere Ereignisverwaltung (wenn die Quelle der Benutzer und nicht der Hub ist)
+- Entfernung des SIA-Teils (zu kompliziert in der Wartung und funktioniert nur sehr selten)
 - Unterstützung für das MotionCamPhod-Modul hinzugefügt
 
-# 01.06.2024
+# 06/01/2024
 
-- Ein Problem bei der Installation von Abhängigkeiten wurde behoben
+- Behebung eines Problems bei der Installation der Abhängigkeiten
 
-# 01.03.2024
+# 03/01/2024
 
 - Vorbereitung auf Jeedom 4.4
-- Verbessertes SIA-Management
-- Bug-Fix
+- Verbesserung der Verwaltung des SIA
+- Fehlerbehebung
 
-# 06.06.2023
+# 06/06/2023
 
-- Fasernabe hinzufügen
+- Fibra-Hub hinzufügen
 
-# 23.08.2022
+# 23/08/2022
 
 - Gruppenverwaltung hinzugefügt
-- Verbesserte Unterstützung für mehrere Sender
+- Verbesserung der Unterstützung für Multi-Transmitter
 
-# 09.06.2022
+# 09/06/2022
 
-- Entfernen der automatischen stündlichen Aktualisierung von Informationen, um die Anzahl der Aufrufe an Ajax zu begrenzen und eine Quotenüberschreitung zu verhindern
+- Deaktivierung der stündlichen automatischen Aktualisierung der Informationen, um die Anzahl der Ajax-Aufrufe zu begrenzen und eine Überschreitung des Kontingents zu verhindern
 
-# 21.02.2021
+# 21/02/2021
 
-- Fehler mit SIA-Protokoll behoben
+- Behebung eines Fehlers im SIA-Protokoll
 
-# 01.05.2021
+# 05/01/2021
 
-- Behebung eines Problems für Socket
+- Behebung eines Problems mit Socket
 
-# 01.04.2022
+# 04/01/2022
 
 - Optimierung der Installation von Abhängigkeiten
-- Korrektur des Farbmanagements der Geräte
-- Ergänzung des Dual Curtain Outdoor
-- Wandschalter hinzufügen
+- Korrektur der Farbverwaltung der Geräte
+- Hinzufügen des Dual Curtain Outdoor
+- Wall Switch hinzufügen
 
-# 12.11.2021
+# 11/12/2021
 
-- Farbmanagement der Module, um das richtige Bild anzuzeigen (eine Synchronisierung muss erneut durchgeführt werden)
-- Behebung eines Problems an den externen Eingängen von DoorProtect (ein Ausbau des Gerätes und Neusynchronisation ist notwendig)
-- Problem mit dem SIA-Daemon behoben
-- Dokumentations-Update
+- Farbmanagement der Module zur korrekten Bildanzeige (erfordert eine erneute Synchronisierung)
+- Behebung eines Problems mit den externen Eingängen des DoorProtect (das Löschen der Geräte und eine Neusynchronisierung sind erforderlich)
+- Behebung eines Problems mit dem SIA-Daemon
+- Aktualisierung der Dokumentation
 
-# 12.02.2021
+# 02/12/2021
 
-- Ein/Aus-Befehle für Relais hinzugefügt
-- Hinzufügen eines SIA-Daemons zur lokalen Wiederherstellung bestimmter Informationen (lesen Sie die Dokumentation zur Konfiguration)
+- Hinzufügen von Ein-/Aus-Befehlen für die Relais
+- Hinzufügen eines SIA-Daemons zum lokalen Abruf bestimmter Informationen (bitte lesen Sie die Dokumentation zur Konfiguration sorgfältig durch)
 - Hinzufügen kompatibler Geräte
 
-# 19.08.2021
+# 19/08/2021
 
-- Zufällige Verschiebung des Aktualisierungscrons, um zu versuchen, das Problem zu beheben "Sie haben das Limit von 100 Anfragen pro Minute überschritten"
+- Zufällige Verschiebung des Cron-Jobs für die Aktualisierung, um das Problem „You have exceeded the limit in 100 requests per minute“ zu beheben
+

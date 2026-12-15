@@ -4,6 +4,23 @@
 >
 >Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte
 
+# 10/12/2026
+
+- Prise en charge de la double authentification (2FA) des comptes Ajax lors de la connexion
+- Le mot de passe Ajax n'est plus transmis en clair (empreinte SHA-256, comme l'exige l'API Ajax)
+- Message dans le centre de messages quand la session Ajax expire (7 jours sans double authentification, 1 an avec)
+- Correction du niveau de batterie du hub affiché à 1 % après un rafraîchissement
+- Meilleure gestion des groupes en multi-hub
+- Correction des mises à jour en temps réel des groupes et de leur migration sur les installations multi-hubs
+- La synchronisation continue malgré un équipement ou un hub illisible, et la réponse invalide est tracée dans le log
+- La synchronisation s'exécute en tâche de fond et attend 60 secondes quand le cloud Jeedom limite le nombre de requêtes, au lieu d'échouer
+- Correction du renouvellement des sessions Ajax lors de requêtes simultanées et après un refus du jeton de session
+- Meilleur diagnostic des erreurs de connexion, sans afficher les jetons dans les logs
+
+# 15/04/2026
+
+- Gestion des équipements double (type interrupteur double)
+
 # 12/01/2026
 
 - Correction de bug
@@ -100,3 +117,4 @@
 # 19/08/2021
 
 - Decalage aléatoire du cron de refresh pour essayer de corriger le soucis "You have exceeded the limit in 100 requests per minute"
+
