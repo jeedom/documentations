@@ -4,7 +4,6 @@
 >
 >As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
-# 14/12/2026
 
 - Fixed an issue where duplicate scheduling cron jobs would not disappear: all duplicates are now removed when rescheduling
 - Smartstart: Reprogramming a thermostat's Smartstart no longer deletes the Smartstart settings for thermostats whose IDs begin with the same number (e.g., 5 and 50)

@@ -4,7 +4,6 @@
 >
 >Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
-# 14/12/2026
 
 - Se han corregido los crons de regulación duplicados que no desaparecían: ahora se eliminan todos los duplicados al reprogramar.
 - Smartstart: al reprogramar el Smartstart de un termostato, ya no se borra el de los termostatos cuyo identificador empiece por el mismo número (p. ej., 5 y 50).

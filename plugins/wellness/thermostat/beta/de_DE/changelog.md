@@ -4,7 +4,6 @@
 >
 >Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 14/12/2026
 
 - Korrektur doppelter Regulierungs-Cron-Jobs, die nicht verschwanden: Alle Duplikate werden nun bei der Neuprogrammierung gelöscht
 - Smartstart: Das Neuprogrammieren des Smartstart eines Thermostats löscht nun nicht mehr den Smartstart von Thermostaten, deren Kennung mit derselben Ziffer beginnt (z. B. 5 und 50).
