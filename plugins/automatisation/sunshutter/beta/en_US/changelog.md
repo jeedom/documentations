@@ -1,59 +1,61 @@
-# Changelog Shutter Management
+# Changelog: Shutter Management
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder, if there is no information on the update, it is because it concerns only the updating of documentation, translation or text.
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text.
 
-- Support for custom equipment images (Jeedom 4.5)
+- Support for custom device images (Jeedom 4.5)
+- Fixed a race condition that could reactivate automatic management immediately after a suspension (concurrent cron jobs/commands)
+- Jeedom v4.5 required
 
-# 02/22/2024
+# 22/02/2024
 
-- Core 4.4 preparation
+- Core 4.4 Preparation
 - Bug fixes
-- Optimisations
+- Optimizations
 
 # 02/05/2022
 
 - Bug fix (thanks @florentde)
 
-# 01/07/2022
+# 07/01/2022
 
 - Rewriting logs and optimizing code
-- Modernization of the interface
-- Documentation update
+- Interface Upgrade
+- Documentation Update
 
-# 01/14/2021
+# 14/01/2021
 
 - Code optimization
 
 # 24/11/2020
 
-- New presentation of the list of objects
-- Addition of the tag "V4 compatibility"
+- New layout for the list of objects
+- Added the "V4 Compatibility" tag
 
-# 07/28/2020
+# 28/07/2020
 
-- Possibility to put labels for the different conditions *(optional but allows to execute a scenario following positioning of the shutter for example)*
+- Option to assign labels to different conditions *(optional, but allows you to run a scenario based on a shutter position, for example)*
 
-# 05/11/2020
+# 11/05/2020
 
-- Bug fixes on panels
+- Bug fixes for the panels
 
-# 10/09/2019
+# 09/10/2019
 
-- Bugfix
+- Bug fixes
 
-# 08/30/2019
+# 30/08/2019
 
-- Bugfix
+- Bug fixes
 
-# 08/26/2019
+# 26/08/2019
 
-- Bugfix
-- Documentation update
-- Fixed display of checkboxes
+- Bug fixes
+- Documentation Update
+- Fixed the display of checkboxes
 
-# 08/12/2019
+# 12/08/2019
 
-- Bugfix
-- Documentation update
+- Bug fixes
+- Documentation Update

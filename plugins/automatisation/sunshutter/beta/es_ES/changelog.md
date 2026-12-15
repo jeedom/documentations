@@ -1,59 +1,61 @@
-# Changelog Shutter Management
+# Registro de cambios: Gestión de persianas
 
->**Importante**
+>**IMPORTANTE**
 >
->Como recordatorio, si no hay información sobre la actualización es porque se trata solo de la actualización de documentación, traducción o texto.
+>A modo de recordatorio, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
-- Soporte para imágenes de equipos personalizados (Jeedom 4.5)
+- Compatibilidad con imágenes personalizadas de los dispositivos (Jeedom 4.5)
+- Se ha corregido una condición de carrera que podía reactivar la gestión automática justo después de una suspensión (cron/comandos concurrentes).
+- Se requiere Jeedom v4.5
 
 # 22/02/2024
 
-- Preparación básica 4.4
+- Preparación para Core 4.4
 - Corrección de errores
-- Optimisations
+- Optimizaciones
 
-# 05/02/2022
+# 02/05/2022
 
-- Corrección de errores (gracias @florentde)
+- Corrección de un error (gracias, @florentde)
 
-# 01/07/2022
+# 07/01/2022
 
-- Reescritura de registros y optimización de código
+- Reescritura de los registros y optimización del código
 - Modernización de la interfaz
-- Actualización de documentación
+- Actualización de la documentación
 
 # 14/01/2021
 
-- Optimización de código
+- Optimización del código
 
 # 24/11/2020
 
-- Nueva presentación de la lista de objetos
-- Adición de la etiqueta "compatibilidad V4"
+- Nuevo diseño de la lista de objetos
+- Se ha añadido la etiqueta «Compatibilidad con la versión 4»
 
 # 28/07/2020
 
-- Posibilidad de poner etiquetas para las diferentes condiciones *(opcional pero permite ejecutar un escenario siguiendo el posicionamiento de la persiana, por ejemplo)*
+- Posibilidad de asignar etiquetas a las diferentes condiciones *(opcional, pero permite ejecutar un escenario tras, por ejemplo, el posicionamiento de la persiana)*
 
-# 05/11/2020
+# 11/05/2020
 
 - Corrección de errores en los paneles
 
-# 10/09/2019
+# 09/10/2019
 
-- Correcciones de errores
+- Corrección de errores
 
 # 30/08/2019
 
-- Correcciones de errores
+- Corrección de errores
 
 # 26/08/2019
 
-- Correcciones de errores
-- Actualización de documentación
-- Visualización fija de casillas de verificación
+- Corrección de errores
+- Actualización de la documentación
+- Corrección de la visualización de las casillas de selección
 
-# 08/12/2019
+# 12/08/2019
 
-- Correcciones de errores
-- Actualización de documentación
+- Corrección de errores
+- Actualización de la documentación

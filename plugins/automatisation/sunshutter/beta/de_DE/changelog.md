@@ -1,59 +1,61 @@
-# Changelog Shutter Management
+# Änderungsprotokoll Rollladen-Steuerung
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zur Aktualisierung vorliegen, liegt dies daran, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt.
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-- Unterstützung für benutzerdefinierte Gerätebilder (Jeedom 4.5)
+- Unterstützung benutzerdefinierter Gerätebilder (Jeedom 4.5)
+- Behebung einer Race Condition, die die automatische Verwaltung unmittelbar nach einer Unterbrechung wieder aktivieren konnte (gleichzeitige Cron-Jobs/Befehle)
+- Jeedom v4.5 erforderlich
 
-# 22.02.2024
+# 22/02/2024
 
 - Vorbereitung auf Core 4.4
-- Fehlerbehebung
-- Optimisations
+- Fehlerbehebungen
+- Optimierungen
 
-# 02.05.2022
+# 02/05/2022
 
 - Fehlerbehebung (danke @florentde)
 
-# 07.01.2022
+# 07/01/2022
 
-- Logs umschreiben und Code optimieren
-- Modernisierung der Schnittstelle
-- Dokumentations-Update
+- Überarbeitung der Protokolle und Optimierung des Codes
+- Modernisierung der Benutzeroberfläche
+- Aktualisierung der Dokumentation
 
-# 14.01.2021
+# 14/01/2021
 
-- Codeoptimierung
+- Code-Optimierung
 
 # 24/11/2020
 
-- Neue Darstellung der Objektliste
-- Hinzufügung des Tags "V4-Kompatibilität"
+- Neue Darstellung der Liste der Objekte
+- Hinzufügen des Tags „V4-Kompatibilität“
 
-# 28.07.2020
+# 28/07/2020
 
-- Möglichkeit, Etiketten für die verschiedenen Bedingungen anzubringen *(optional, ermöglicht aber zum Beispiel die Ausführung eines Szenarios nach der Positionierung des Rollladens)*
+- Möglichkeit, den verschiedenen Zuständen Bezeichnungen zuzuweisen *(optional, ermöglicht jedoch beispielsweise die Ausführung eines Szenarios nach einer bestimmten Positionierung des Rollladens)*
 
-# 05/11/2020
+# 11/05/2020
 
-- Fehlerbehebungen an Panels
+- Behebung von Fehlern bei den Bedienfeldern
 
-# 10/09/2019
+# 09/10/2019
 
-- Fehlerbehebungen
+- Fehlerbehebung
 
-# 30.08.2019
+# 30/08/2019
 
-- Fehlerbehebungen
+- Fehlerbehebung
 
-# 26.08.2019
+# 26/08/2019
 
-- Fehlerbehebungen
-- Dokumentations-Update
-- Anzeige von Checkboxen korrigiert
+- Fehlerbehebung
+- Aktualisierung der Dokumentation
+- Korrektur der Anzeige der Kontrollkästchen
 
-# 08/12/2019
+# 12/08/2019
 
-- Fehlerbehebungen
-- Dokumentations-Update
+- Fehlerbehebung
+- Aktualisierung der Dokumentation

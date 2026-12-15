@@ -1,132 +1,132 @@
-# Shutter Management Plugin
+# Shutter Control Plugin
 
-The plugin **Management of shutters** will allow you to easily manage the automatic positioning of your shutters according to the elevation and azimuth of the sun and / or other conditions of your choice. All calculations are carried out directly by the plugin without requiring an internet connection.
+The **Shutter Control** plugin allows you to easily manage the automatic positioning of your shutters based on the sun’s elevation and azimuth and/or other conditions of your choice. All calculations are performed directly by the plugin without requiring an internet connection.
 
-Well understood, this plugin is able to replace all the scenarios relating to the opening, closing or positioning of your shutters. You can find an example of use by reading [this blog article written by Loïc](https://blog.jeedom.com/5543-gestion-de-mes-volets/).
+When used correctly, this plugin can replace all the scenarios related to opening, closing, or adjusting the position of your shutters. You can find an example of how to use it by reading [this blog post written by Loïc](https://blog.jeedom.com/5543-gestion-de-mes-volets/).
 
->**Important**
+>**IMPORTANT**
 >
->The plugin **Management of shutters** only works with equipment that has **an action / cursor command** allowing to **position the shutter at a certain opening / closing percentage**. If your shutter only works when opening / closing, the plugin will not be usable.
+>The **Shutter Control** plugin only works with devices that have **an action/slider command** allowing you to **set the shutter to a specific percentage of open or closed**. If your shutter only operates in the open/closed positions, the plugin will not work.
 
-# Configuration
+# Setup
 
-The plugin **Management of shutters** just needs to be enabled after installation and does not require further configuration.
+The **Shutter Management** plugin simply needs to be enabled after installation and requires no further configuration.
 
-## Configuration of the shutters
+## Shutter Configuration
 
-To access the various equipment of **Management of shutters**, you have to go to the menu **Plugins → Automation → Shutters Management**.
+To access the various **Shutter Management** features, go to the **Plugins → Automation → Shutter Management** menu.
 
 >**INFORMATION**
->    
->The button **+ Add** allows you to add a new shutter to automate.
+>   
+>The **+ Add** button lets you add a new shutter to automate.
 
-All of the automation configuration for each component is carried out from the first tab of the equipment :
+All automation settings for each shutter are configured from the first tab of the device:
 
-- **Component name** : Name of equipment.
-- **Parent object** : Indicates the parent object to which the equipment belongs.
-- **Category** : Allows you to choose the equipment category.
-- **Options** :
-    - **Activate** : Used to make the equipment active.
-    - **Visible** : Make equipment visible.
+- **Shutter Name**: Name of the device.
+- **Parent Object**: Specifies the parent object to which the device belongs.
+- **Category**: Allows you to select the category of the device.
+- **Options**:
+    - **Activate**: Turns the device active.
+    - **Visible**: Makes the device visible.
 
-Below, we will be able to configure the automatic management engine itself :
+Below, we'll be able to configure the automation engine itself:
 
-- **Condition for verification** : Condition to be fulfilled for automatic management to activate, if this condition is not true, the plugin will not modify the position of the pane *(empty by default = always active)*.
-- **Frequency of verification** : Frequency of checking exceptions and positioning conditions.
-- **Regain control** : Authorize or not the automatic management system to modify the position of the shutter if it has been operated manually.
->*Example : the system closes the shutter then you open it manually a few minutes later, then the automatic management will only be done if **Regain control** is at "**Yes**" or that the recovery time has passed or that the command **Take over management** is triggered.*
+- **Condition for verification**: Condition that must be met for automatic control to activate; if this condition is not true, the plugin will not change the shutter position *(default value: always active)*.
+- **Check Frequency**: Frequency at which exceptions and positioning conditions are checked.
+- **Take Control**: Choose whether or not to allow the automated control system to change the shutter's position if it has been operated manually.
+>*Example: The system closes the shutter, and then you open it manually a few minutes later. In this case, automatic control will only resume if **Take Control** is set to "**Yes**," if the time limit for resuming manual control has expired, or if the **Resume Control** command is triggered.*
 
-- **Resume on change of mode** : Check the box to resume automatic management in the event of a change of mode.
-- **Priority immediate action** : Check the box to have immediate action exceptions run regardless of other conditions, even if suspended.
+- **Resume on mode change**: Check the box to resume automatic control when the mode changes.
+- **Priority Immediate Action**: Check the box to ensure that exceptions with immediate action are executed regardless of other conditions, even if the rule is suspended.
 
->**Important**
+>**IMPORTANT**
 >
->The "modes" mentioned here relate to the modes defined from the tab **Commands** of each plugin equipment **Shutters management** and do not in any way refer to any plugin modes **Mode**.
+>The "modes" mentioned here refer to the modes defined in the **Commands** tab for each device in the **Shutter Management** plugin and do not in any way refer to any modes in the **Mode** plugin.
 
-Subsequently it will be necessary to indicate the coordinates of the building to be able to calculate the position of the sun :
+Next, you'll need to enter the building's coordinates to calculate the sun's position:
 
-- **Use general configuration** : Check the box to use the contact details entered in the general configuration of Jeedom.
+- **Use General Settings**: Check the box to use the credentials entered in Jeedom's general settings.
 
-ou
+or
 
-- **Latitude** : The latitude of the building or shutter.
-- **Longitude** : The longitude of the building or shutter.
-- **Altitude** : The altitude of the building or shutter.
+- **Latitude**: The latitude of the building or the shutter.
+- **Longitude**: The longitude of the building or the shutter.
+- **Altitude**: The altitude of the building or the shutter.
 
-Finally, all that remains is to fill in the information relating to the control of the shutter :
+Finally, all that's left to do is enter the information regarding the shutter control:
 
-- **Closing / opening percentages** : Indicate the minimum percentage of closure *(usually 0)* and maximum opening *(usually 99 or 100)*.
-- **Duration of a trip** : Maximum time in seconds to perform a complete opening or closing movement.
-- **Status command** : Fill in the info / numeric command indicating the current position of the shutter.
-- **Positioning control** : Fill in the action / cursor command used to position the shutter.
-- **Refresh command** : Fill in the action command to refresh the position of the shutter *(facultatif)*.
-- **Default action** : Action that will be performed by default if no exception or position is valid.
+- **Closure/Opening Percentages**: Specify the minimum closure percentage *(usually 0)* and the maximum opening percentage *(usually 99 or 100)*.
+- **Movement Duration**: Maximum time, in seconds, required to complete a full opening or closing movement.
+- **Status Command**: Enter the info/numeric command indicating the shutter's current position.
+- **Positioning Command**: Enter the action/slider command used to position the shutter.
+- **Refresh Command**: Enter the action command that refreshes the shutter position *(optional)*.
+- **Default Action**: The action that will be performed by default if no exception or position is valid.
 
 ![Setup](../images/sunshutter_eqLogicConfig.png)
 
 # Exceptions
 
-This tab will allow you to define specific rules that will be an exception to the conditions relating to the position of the sun in the following tab. The rules are checked one after the other, the automatic management engine stops at the first valid rule and places the shutter in the indicated position.
+This tab allows you to define specific rules that will override the conditions related to the sun's position in the next tab. The rules are checked one after another; the automation engine stops at the first valid rule and moves the shutter to the specified position.
 
-- **Condition** : The condition to be fulfilled for the rule to be valid *(facultatif)*.
-- **Mode** : If entered, the condition will only be valid if the shutter is currently in the specified mode. It is possible to specify several modes by separating them with commas *(facultatif)*.
-- **Immediate exception** : Check the box to have the rule run immediately as soon as the condition is valid. Please note that this only works when the state of the commands changes. If you put for example `#hour# == 1022` the immediate exception will not work. Same for variables.
-- **To suspend** : Check the box to suspend automatic management as long as the rule is valid.
-- **Position** : The desired position in percentage if the rule is valid *(empty = no action)*.
-- **Label** : Label associated with the validation of the exception rule *(facultatif)*.
+- **Condition**: The condition that must be met for the rule to be valid *(optional)*.
+- **Mode**: If specified, the condition will be valid only if the shutter is currently in the specified mode. You can specify multiple modes by separating them with commas *(optional)*.
+- **Immediate exception**: Check the box to have the rule execute immediately as soon as the condition is met. Please note that this only works when the status of commands changes. For example, if you set `#hour# == 1022` The immediate exception won't work. The same goes for variables.
+- **Pause**: Check the box to pause automatic management as long as the rule is valid.
+- **Position**: The desired position as a percentage if the rule is valid *(blank = no action)*.
+- **Label**: Label associated with the validation of the exception rule *(optional)*.
 
 ![Exceptions](../images/sunshutter_exceptions.png)
 
-# Positionnement
+# Positioning
 
-It is within this tab that you will be able to manage the positioning of the shutter automatically according to the position of the sun.
+In this tab, you can automatically adjust the position of the shutter based on the sun's position.
 
-- **Condition** : Condition, complementary to the position, to be fulfilled for the positioning of the shutter to be validated *(facultatif)*.
-- **Azimuth** : Fill in the azimuth limits of the sun in degrees between which the condition will be valid.
-- **Elevation** : Fill in the sun elevation limits in degrees between which the condition will be valid.
-- **Position** : The desired position in percentage if the positioning conditions (and additional if applicable) are valid.
-- **Label** : Label associated with the validation of the positioning condition *(facultatif)*.
+- **Condition**: A condition, in addition to the position, that must be met for the shutter's position to be validated *(optional)*.
+- **Azimuth**: Enter the sun's azimuth range in degrees within which the condition will be valid.
+- **Elevation**: Enter the sun's elevation angles in degrees within which the condition will be valid.
+- **Position**: The desired position as a percentage if the positioning conditions (and any additional conditions, if applicable) are met.
+- **Label**: Label associated with the validation of the positioning condition *(optional)*.
 
-![Conditions](../images/sunshutter_conditions.png)
+![Terms and Conditions](../images/sunshutter_conditions.png)
 
->**TRICK**
+>**TIP**
 >
->The site [suncalc.org](https://www.suncalc.org){:target = "\_ blank"} allows, once your address entered, to visualize the position of the sun and the angles of azimuth and elevation according to the hours of the day *(just drag the little sun up)*.
+>The website [suncalc.org](https://www.suncalc.org){:target="\_blank"} Once you've entered your address, this feature lets you view the sun's position and the azimuth and elevation angles based on the time of day *(just drag the little sun at the top)*.
 
-# Programmation
+# Programming
 
-This tab only appears if the plugin **Agenda** is installed on your Jeedom. It lists the programming of the plugin **Agenda** acting on the automatic management of this component to, for example, plan a suspension and a manual resumption during a child's nap hours.
+This tab appears only if the **Agenda** plugin is installed on your Jeedom. It lists the **Agenda** plugin's schedules that control the automatic operation of this shutter—for example, to schedule a manual pause and resumption during a child's nap time.
 
-# Commandes
+# Commands
 
-This last tab gives access to the list of commands and allows to define / delete modes for the automatic management of the shutter :
+This last tab provides access to the list of commands and allows you to define or delete modes for automatic shutter control:
 
-- **Sun azimuth** : Current azimuth angle of the sun.
-- **Sun rise** : Current elevation angle of the sun.
-- **Refresh** : Force commands update **Sun azimuth** and **Sun rise**.
->It is of course possible to use the values of the commands **Azimuth sun** and **Sun rise** elsewhere in Jeedom.
+- **Sun Azimuth**: Current azimuth angle of the sun.
+- **Sun Elevation**: Current angle of the sun's elevation.
+- **Refresh**: Forces an update of the **Sun Azimuth** and **Sun Elevation** commands.
+>Of course, it is possible to use the values from the **Sun Azimuth** and **Sun Elevation** commands elsewhere in Jeedom.
 
-- **Management status** : Current state of automatic management in binary *(0 = suspended / 1 = active)*.
-- **Force action** : Force the calculation of the position of the shutter according to the position of the sun and the exceptions and applies the positioning regardless of the state of the automatic management *(suspended or not)*.
-- **Last Position** : Last position requested from the shutter by the plugin.
-- **Label** : Label corresponding to an exception or a valid positioning condition.
-- **To suspend** : Suspends automatic shutter management.
-- **Suspend (Label)** : Current status of the automatic shutter management suspension *(None / Manual / Auto)*.
-- **Resume** : Force restart of automatic management.
->This is the command that must be executed to switch back to automatic management if you have changed the position of your shutter manually and configured **Regain control** at "**No**".
+- **Management Status**: Current status of automatic management in binary *(0 = suspended / 1 = active)*.
+- **Force Action**: Forces the calculation of the shutter's position based on the sun's position and any exceptions, and applies the positioning regardless of the status of automatic control *(whether suspended or not)*.
+- **Last position**: The last position requested from the shutter by the plugin.
+- **Label**: A label corresponding to a valid exception or positioning condition.
+- **Pause**: Pauses automatic shutter control.
+- **Pause (Label)**: Current status of the automatic shutter control pause *(None / Manual / Auto)*.
+- **Reset**: Forces the automatic control system to restart.
+>This is the command you'll need to run to switch back to automatic control if you've manually adjusted the position of your shutter and set **Take Control** to "**No**".
 
-- **Mode** : Current shutter mode.
+- **Mode**: Current mode of the shutter.
 
-The blue button **Add a mode** allows you to add a new action command whose name will correspond to the new current mode from the moment it is executed.
+The blue **Add Mode** button allows you to add a new action command whose name will correspond to the new active mode as soon as it is executed.
 
->**TRICK**
+>**TIP**
 >
->You can, for example, define a mode **Day** and a mode **Night** and adjust the opening and closing of your shutter according to these 2 modes.
+>For example, you can set a **Day** mode and a **Night** mode and configure your roller shades to open and close according to these two modes.
 
-# Santé
+# Health
 
-The plugin **Management of shutters** has a window **Health**, on the general equipment page, which allows you to view at a glance the configurations of each automatic management.
+The **Shutter Management** plugin features a **Health** window on the general equipment page, which allows you to view the settings for each automatic control at a glance.
 
 # Panel
 
-The plugin also has a management panel available both in desktop and mobile version. To activate it, just go to **Plugins → Plugins management**, click on the plugin **Shutters management** and check the boxes to display the panels at the bottom right.
+The plugin also features a management panel available in both desktop and mobile versions. To enable it, simply go to **Plugins → Plugin Management**, click on the **Shutter Management** plugin, and check the boxes to display the panels at the very bottom right.

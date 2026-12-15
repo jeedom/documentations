@@ -1,132 +1,132 @@
-# Shutter Management Plugin
+# Complemento de gestión de persianas
 
-El complemento **Gestión de persianas** le permitirá gestionar fácilmente el posicionamiento automático de sus persianas de acuerdo con la elevación y el azimut del sol y / u otras condiciones de su elección. Todos los cálculos se llevan a cabo directamente por el complemento sin necesidad de una conexión a Internet.
+El complemento **Gestión de persianas** te permitirá gestionar fácilmente la posición automática de tus persianas en función de la elevación y el acimut del sol y/o de otras condiciones que elijas. Todos los cálculos los realiza directamente el complemento sin necesidad de conexión a Internet.
 
-Bien entendido, este complemento puede reemplazar todos los escenarios relacionados con la apertura, cierre o posicionamiento de sus persianas. Puede encontrar un ejemplo de uso leyendo [este artículo de blog escrito por Loïc](https://blog.jeedom.com/5543-gestion-de-mes-volets/).
+Si se utiliza correctamente, este complemento puede sustituir todos los escenarios relacionados con la apertura, el cierre o el posicionamiento de tus persianas. Puedes encontrar un ejemplo de uso en [esta entrada del blog escrita por Loïc](https://blog.jeedom.com/5543-gestion-de-mes-volets/).
 
->**Importante**
+>**IMPORTANTE**
 >
->El complemento **Gestión de persianas** solo funciona con equipos que tienen **una acción / comando de cursor** permitiendo **posicionar la persiana en un cierto porcentaje de apertura / cierre**. Si su obturador solo funciona al abrir / cerrar, el complemento no se podrá utilizar.
+>El complemento **Gestión de persianas** solo funciona con dispositivos que dispongan de **un mando de acción/cursor** que permita **ajustar la persiana a un determinado porcentaje de apertura o cierre**. Si tu persiana solo funciona en modo de apertura o cierre, no podrás utilizar este complemento.
 
-# Configuration
+# Configuración
 
-El complemento **Gestión de persianas** solo necesita habilitarse después de la instalación y no requiere configuración adicional.
+El complemento **Gestión de persianas** solo hay que activarlo tras la instalación y no requiere ninguna otra configuración.
 
 ## Configuración de las persianas
 
-Para acceder a los distintos equipos de **Gestión de persianas**, tienes que ir al menú **Complementos → Automatización → Gestión de persianas**.
+Para acceder a los distintos dispositivos de **Gestión de persianas**, hay que ir al menú **Plugins → Automatización → Gestión de persianas**.
 
 >**INFORMACIÓN**
->    
->El botón **+ Agregar** le permite agregar un nuevo obturador para automatizar.
+>   
+>El botón **+ Añadir** permite añadir una nueva persiana para automatizar.
 
-Toda la configuración de automatización de cada componente se realiza desde la primera pestaña del equipo :
+Toda la configuración de automatización de cada persiana se realiza desde la primera pestaña del equipo:
 
-- **Nombre del componente** : Nombre del equipo.
-- **Objeto padre** : Indica el objeto padre al que pertenece el equipo.
-- **Categoría** : Le permite elegir la categoría de equipo.
-- **Opciones** :
-    - **Activar** : Se utiliza para activar el equipo.
-    - **Visible** : Hacer visible el equipo.
+- **Nombre de la persiana**: Nombre del equipo.
+- **Objeto principal**: Indica el objeto principal al que pertenece el equipo.
+- **Categoría**: Permite seleccionar la categoría del equipo.
+- **Opciones**:
+    - **Activar**: Permite activar el equipo.
+    - **Visible**: Hace que el equipo sea visible.
 
-A continuación, podremos configurar el propio motor de gestión automática :
+A continuación, podremos configurar el propio motor de gestión automática:
 
-- **Condición para verificación** : Condición a cumplir para que se active la gestión automática, si esta condición no se cumple el plugin no modificará la posición del panel *(vacío por defecto = siempre activo)*.
-- **Frecuencia de verificación** : Frecuencia de comprobación de excepciones y condiciones de posicionamiento.
-- **Recuperar el control** : Autorizar o no al sistema de gestión automática a modificar la posición de la persiana si se ha accionado manualmente.
->*Ejemplo : el sistema cierra el obturador y luego lo abre manualmente unos minutos más tarde, luego la gestión automática solo se realizará si **Recuperar el control** Me senté "**Sí**" o que ha pasado el tiempo de recuperación o que la orden **Asumir la gestión** se activa.*
+- **Condición para la verificación**: Condición que debe cumplirse para que se active la gestión automática; si esta condición no se cumple, el complemento no modificará la posición de la persiana *(por defecto está vacía = siempre activa)*.
+- **Frecuencia de comprobación**: Frecuencia con la que se comprueban las excepciones y las condiciones de posicionamiento.
+- **Recuperar el control**: Permite o no que el sistema de gestión automática modifique la posición de la persiana si esta se ha accionado manualmente.
+>*Ejemplo: el sistema cierra la persiana y, unos minutos más tarde, usted la abre manualmente; en ese caso, la gestión automática solo se activará si la opción **Retomar el control** está en «**Sí**», si se ha superado el plazo para retomar el control o si se ha activado el comando **Retomar gestión**.*
 
-- **Reanudar al cambiar de modo** : Marque la casilla para reanudar la gestión automática en caso de cambio de modo.
-- **Acción prioritaria inmediata** : Marque la casilla para que las excepciones de acción inmediata se ejecuten independientemente de otras condiciones, incluso si están suspendidas.
+- **Reanudar al cambiar de modo**: Marca la casilla para reanudar la gestión automática en caso de cambio de modo.
+- **Acción inmediata prioritaria**: Marca la casilla para que las excepciones con acción inmediata se ejecuten independientemente de las demás condiciones, incluso en caso de suspensión.
 
->**Importante**
+>**IMPORTANTE**
 >
->Los "modos" mencionados aquí se relacionan con los modos definidos en la pestaña **Comandos** de cada equipo de complemento **Gestión de persianas** y no se refiera de ninguna manera a ningún modo de complemento **Modo**.
+>Los «modos» a los que se hace referencia aquí se refieren a los modos definidos en la pestaña **Comandos** de cada dispositivo del complemento **Gestión de persianas** y no hacen referencia en ningún caso a posibles modos del complemento **Modo**.
 
-Posteriormente será necesario indicar las coordenadas del edificio para poder calcular la posición del sol :
+A continuación, habrá que indicar las coordenadas del edificio para poder calcular la posición del sol:
 
-- **Usar configuración general** : Marque la casilla para usar los datos de contacto ingresados en la configuración general de Jeedom.
+- **Utilizar la configuración general**: Marca la casilla para utilizar los datos introducidos en la configuración general de Jeedom.
 
-ou
+o
 
-- **Latitud** : La latitud del edificio o la contraventana.
-- **Longitud** : La longitud del edificio o la contraventana.
-- **Altitud** : La altitud del edificio o la contraventana.
+- **Latitud**: La latitud del edificio o de la persiana.
+- **Longitud**: La longitud del edificio o de la persiana.
+- **Altitud**: La altitud del edificio o de la persiana.
 
-Finalmente, solo queda completar la información relativa al control de la persiana :
+Por último, solo queda introducir los datos relativos al control de la persiana:
 
-- **Porcentajes de cierre / apertura** : Indique el porcentaje mínimo de cierre *(generalmente 0)* y máxima apertura *(generalmente 99 o 100)*.
-- **Duración de un viaje** : Tiempo máximo en segundos para realizar un movimiento completo de apertura o cierre.
-- **Comando de estado** : Complete el comando info / numérico que indica la posición actual de la persiana.
-- **Control de posicionamiento** : Complete el comando de acción / cursor utilizado para colocar el obturador.
-- **Actualizar comando** : Complete el comando de acción para actualizar la posición del obturador *(facultatif)*.
-- **Acción por defecto** : Acción que se realizará de forma predeterminada si ninguna excepción o posición es válida.
+- **Porcentajes de cierre/apertura**: Indica el porcentaje mínimo de cierre *(normalmente 0)* y el máximo de apertura *(normalmente 99 o 100)*.
+- **Duración de un movimiento**: Tiempo máximo, en segundos, para realizar un movimiento completo de apertura o cierre.
+- **Comando de estado**: Introduce el comando info/numérico que indica la posición actual de la persiana.
+- **Comando de posicionamiento**: Indica el comando de acción/cursor que permite posicionar la persiana.
+- **Comando de actualización**: Introduce el comando de acción que permite actualizar la posición de la persiana *(opcional)*.
+- **Acción por defecto**: Acción que se llevará a cabo por defecto si no hay ninguna excepción ni posición válida.
 
 ![Configuración](../images/sunshutter_eqLogicConfig.png)
 
-# Exceptions
+# Excepciones
 
-Esta pestaña te permitirá definir reglas específicas que serán una excepción a las condiciones relativas a la posición del sol en la siguiente pestaña. Las reglas se revisan una tras otra, el motor de gestión automática se detiene en la primera regla válida y coloca la persiana en la posición indicada.
+Esta pestaña permite definir reglas específicas que constituirán excepciones a las condiciones relativas a la posición del sol que se indican en la siguiente pestaña. Las reglas se comprueban una tras otra; el motor de gestión automática se detiene en la primera regla válida y coloca la persiana en la posición indicada.
 
-- **Condición** : La condición que debe cumplirse para que la regla sea válida *(facultatif)*.
-- **Modo** : Si se ingresa, la condición solo será válida si el obturador se encuentra actualmente en el modo especificado. Es posible especificar varios modos separándolos con comas *(facultatif)*.
-- **Excepción inmediata** : Marque la casilla para que la regla se ejecute inmediatamente tan pronto como la condición sea válida. Tenga en cuenta que esto solo funciona cuando cambia el estado de los comandos. Si pones por ejemplo `#hour# == 1022` la excepción inmediata no funcionará. Lo mismo para las variables.
-- **Suspender** : Marque la casilla para suspender la gestión automática mientras la regla sea válida.
-- **Posición** : La posición deseada en porcentaje si la regla es válida *(vacío = sin acción)*.
-- **Etiqueta** : Etiqueta asociada a la validación de la regla de excepción *(facultatif)*.
+- **Condición**: La condición que debe cumplirse para que la regla sea válida *(opcional)*.
+- **Modo**: Si se especifica, la condición solo será válida si la persiana se encuentra actualmente en el modo indicado. Se pueden especificar varios modos separándolos con comas *(opcional)*.
+- **Excepción inmediata**: Marca la casilla para que la regla se ejecute inmediatamente en cuanto se cumpla la condición. Atención: esto solo funciona cuando cambia el estado de los controles. Si, por ejemplo, pones `#hour# == 1022` La excepción inmediata no funcionará. Lo mismo ocurre con las variables.
+- **Suspender**: Marca la casilla para suspender la gestión automática mientras la regla sea válida.
+- **Posición**: La posición deseada en porcentaje si la regla es válida *(vacío = ninguna acción)*.
+- **Etiqueta**: Etiqueta asociada a la validación de la regla de excepción *(opcional)*.
 
 ![Excepciones](../images/sunshutter_exceptions.png)
 
-# Positionnement
+# Posicionamiento
 
-Es dentro de esta pestaña donde podrás gestionar el posicionamiento de la persiana de forma automática según la posición del sol.
+En esta pestaña podrás gestionar la posición de la persiana de forma automática en función de la posición del sol.
 
-- **Condición** : Condición, complementaria a la posición, a cumplir para validar el posicionamiento de la persiana *(facultatif)*.
-- **Acimut** : Complete los límites de azimut del sol en grados entre los cuales la condición será válida.
-- **Elevacion** : Complete los límites de elevación del sol en grados entre los cuales la condición será válida.
-- **Posición** : La posición deseada en porcentaje si las condiciones de posicionamiento (y adicionales si aplica) son válidas.
-- **Etiqueta** : Etiqueta asociada a la validación de la condición de posicionamiento *(facultatif)*.
+- **Condición**: Condición, complementaria a la posición, que debe cumplirse para que se valide la posición de la persiana *(opcional)*.
+- **Azimut**: Introduce los valores de azimut del sol en grados entre los que se aplicará la condición.
+- **Elección**: Introduce los valores de elevación del sol en grados entre los que se aplicará la condición.
+- **Posición**: La posición deseada expresada en porcentaje si las condiciones de posicionamiento (y las complementarias, si las hubiera) son válidas.
+- **Etiqueta**: Etiqueta asociada a la validación de la condición de posicionamiento *(opcional)*.
 
-![Conditions](../images/sunshutter_conditions.png)
-
->**CONSEJO**
->
->El sitio [suncalc.org](https://www.suncalc.org){:target = "\_ blank"} permite, una vez ingresada su dirección, visualizar la posición del sol y los ángulos de acimut y elevación según las horas del día *(solo arrastra el solito hacia arriba)*.
-
-# Programmation
-
-Esta pestaña solo aparece si el complemento **Agenda** está instalado en tu Jeedom. Enumera la programación del complemento **Agenda** actuar sobre la gestión automática de este componente para, por ejemplo, planificar una suspensión y una reanudación manual durante las horas de siesta de un niño.
-
-# Commandes
-
-Esta última pestaña da acceso a la lista de comandos y permite definir / borrar modos para la gestión automática de la persiana :
-
-- **Azimut del sol** : Ángulo azimutal actual del sol.
-- **Salida del sol** : ángulo de elevación actual del sol.
-- **Refrescar** : Forzar actualización de pedidos **Azimut del sol** y **Salida del sol**.
->Por supuesto, es posible utilizar los valores de los comandos **Sol azimut** y **Salida del sol** en otros lugares de Jeedom.
-
-- **Estado de gestión** : Estado actual de la gestión automática en binario *(0 = suspendido / 1 = activo)*.
-- **Acción de la fuerza** : Forzar el cálculo de la posición de la persiana según la posición del sol y las excepciones y aplicar el posicionamiento independientemente del estado de la gestión automática *(suspendido o no)*.
-- **Última posición** : última posición solicitada al obturador por el complemento.
-- **Etiqueta** : Etiqueta correspondiente a una excepción o una condición de posicionamiento válida.
-- **Suspender** : Suspende la gestión automática de persianas.
-- **Suspender (etiqueta)** : Estado actual de la suspensión de la gestión automática de persianas *(Ninguno / Manual / Automático)*.
-- **Reanudar** : Forzar el reinicio de la gestión automática.
->Este es el comando que debe ejecutarse para volver a la gestión automática si ha cambiado la posición de su persiana manualmente y configurado **Recuperar el control** en "**No**".
-
-- **Modo** : Modo de obturador actual.
-
-El botón azul **Agregar un modo** le permite agregar un nuevo comando de acción cuyo nombre corresponderá al nuevo modo actual desde el momento en que se ejecuta.
+![Condiciones](../images/sunshutter_conditions.png)
 
 >**CONSEJO**
 >
->Puede, por ejemplo, definir un modo **Día** y un modo **Noche** y ajuste la apertura y el cierre de su persiana de acuerdo con estos 2 modos.
+>La página web [suncalc.org](https://www.suncalc.org){:target="\_blank"} te permite, una vez introducida tu dirección, visualizar la posición del sol y los ángulos de acimut y elevación en función de la hora del día *(solo tienes que arrastrar el solito de la parte superior)*.
 
-# Santé
+# Programación
 
-El complemento **Gestión de persianas** tiene una ventana **Salud**, en la página de equipamiento general, que le permite ver de un vistazo las configuraciones de cada gestión automática.
+Esta pestaña solo aparece si el complemento **Agenda** está instalado en tu Jeedom. Recoge las programaciones del complemento **Agenda** que intervienen en la gestión automática de esta persiana para, por ejemplo, programar una suspensión y una reactivación manual durante las horas de siesta de un niño.
+
+# Controles
+
+Esta última pestaña da acceso a la lista de comandos y permite definir o eliminar modos para la gestión automática de la persiana:
+
+- **Azimut del sol**: Ángulo de azimut actual del sol.
+- **Altitud del sol**: Ángulo de altitud actual del sol.
+- **Actualizar**: Fuerza la actualización de los controles **Azimut del sol** y **Elección del sol**.
+>Por supuesto, es posible utilizar los valores de los comandos **Azimut del sol** y **Elección del sol** en otras partes de Jeedom.
+
+- **Estado de gestión**: Estado actual de la gestión automática en formato binario *(0 = suspendida / 1 = activa)*.
+- **Forzar acción**: Obliga a calcular la posición de la persiana en función de la posición del sol y de las excepciones, y aplica el posicionamiento independientemente del estado de la gestión automática *(suspendida o no)*.
+- **Última posición**: Última posición solicitada a la persiana por el complemento.
+- **Etiqueta**: Etiqueta correspondiente a una excepción o a una condición de posicionamiento válida.
+- **Pausar**: Pausa el control automático de la persiana.
+- **Suspender (Etiqueta)**: Estado actual de la suspensión de la gestión automática de la persiana *(Ninguna / Manual / Automática)*.
+- **Reiniciar**: Obliga a reiniciar la gestión automática.
+>Este es el comando que deberá ejecutar para volver al modo automático si ha modificado manualmente la posición de su persiana y ha configurado **Tomar el control** en «**No**».
+
+- **Modo**: Modo actual de la persiana.
+
+El botón azul **Añadir un modo** permite añadir un nuevo comando de acción cuyo nombre se corresponderá con el nuevo modo activo desde el momento en que se ejecute.
+
+>**CONSEJO**
+>
+>Por ejemplo, puedes definir un modo **Día** y un modo **Noche** y configurar la apertura y el cierre de tus persianas en función de estos dos modos.
+
+# Salud
+
+El complemento **Gestión de persianas** cuenta con una ventana **Estado**, en la página general de equipos, que permite visualizar de un solo vistazo las configuraciones de cada control automático.
 
 # Panel
 
-El complemento también tiene un panel de administración disponible tanto en la versión de escritorio como en la versión móvil. Para activarlo, simplemente vaya a **Complementos → Gestión de complementos**, haga clic en el complemento **Gestión de persianas** y marque las casillas para mostrar los paneles en la parte inferior derecha.
+El complemento también cuenta con un panel de gestión disponible tanto en versión de escritorio como móvil. Para activarlo, basta con ir a **Complementos → Gestión de complementos**, hacer clic en el complemento **Gestión de persianas** y marcar las casillas para mostrar los paneles en la parte inferior derecha.
