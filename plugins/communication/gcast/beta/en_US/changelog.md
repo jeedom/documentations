@@ -1,62 +1,62 @@
-# Changelog Gcast
+# Gcast Changelog
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
-# 01/15/2024
+# 15/01/2024
 
 - Preparing for Jeedom 4.4
 - Adding a stop command
 
 # 06/06/2023
 
-- Major overhaul of the plugin 
-- Switching from python to PHP (faster)
+- Major plugin overhaul
+- Switching from Python to PHP (faster)
 
->**Important**
+>**IMPORTANT**
 >
->Attention certain commands are deleted and others are added, following the update it is ABSOLUTELY necessary to check your scenarios and other which uses commands from the plugin
+>Please note: Some commands have been removed and others have been added. Following the update, you MUST check your scenarios and other settings that use commands from the plugin.
 
-# 02/01/2022
+# 01/02/2022
 
-- Fixed a bug on the TTS
+- Fixed a bug in the TTS
 
-# 01/30/2022
+# 30/01/2022
 
 - Support 4.2
 
-# 06/09/2021
+# 09/06/2021
 
-- Fixed an issue with repetition of commands
+- Fixed an issue with command repetition
 
-# 10/18/2020
+# 18/10/2020
 
-- Fixed a bug on dependencies
+- Fixed a bug related to dependencies
 
-Thank you @Caelion for all of the following improvements :
+Thank you, @Caelion, for all of the following improvements:
 
-- creation of a status function : that says if a call is in progress with Jeedom (TTS)
-- adding a refresh command
-- added a mute command
-- application function creation : which gives details when a Cast application on the device (Name + Detail)
-- creation of a volume function : for current volume
+- Creating a "status" function: one that indicates whether communication with Jeedom (TTS) is in progress
+- Adding a "refresh" command
+- Adding a mute command
+- Creating an app function: one that provides details when an app casts to the device (Name + Details)
+- Creating a volume function: for the current volume
 
 # 31/03/2020
 
-- Cleaning and optimization
-- Elimination of engine choice
+- Cleaning and Optimization
+- Removal of motor selection
 - Compatibility with the sound plugin
 
->**Important**
+>**IMPORTANT**
 >
->This update leaves no choice in the TTS engine
+>This update no longer allows you to choose the TTS engine
 
 
-# 04/23/2019
+# 23/04/2019
 
-- Removal of Google voice engine
+- Removal of the Google voice engine
 
-# 03/18/2019
+# 18/03/2019
 
-- Addition of a system which automatically kills the plugin processes which have been running for more than 10min
+- Added a system that automatically terminates plugin processes that have been running for more than 10 minutes

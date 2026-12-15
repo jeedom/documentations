@@ -1,15 +1,15 @@
-# Gcast Plugin
+# Gcast-Plugin
 
-Mit dem Gcast-Plugin können Sie eine Verbindung zwischen Ihrem Google-Assistenten und Jeedom herstellen. Sie können Ihr Google Home / Google Mini verwenden, um TTS durchzuführen oder über Interaktionen mit Jeedom zu interagieren
+Das Gcast-Plugin ermöglicht es, eine Verbindung zwischen Ihrem Google Assistant und Jeedom herzustellen. So können Sie Ihr Google Home / Google Mini nutzen, um Text-to-Speech (TTS) zu verwenden oder über Interaktionen mit Jeedom zu interagieren.
 
-# Configuration
+# Konfiguration
 
-## Plugin Konfiguration
+## Einrichtung des Plugins
 
-Nach dem Herunterladen des Plugins müssen Sie es aktivieren und die IP Ihres Google-Assistenten eingeben. Dieses Plugin ermöglicht es, eine Google-Besetzung zu sprechen und ihre Lautstärke zu steuern. Es fungiert auch als Brücke für Interaktionen und Google Home.
+Nachdem Sie das Plugin heruntergeladen haben, müssen Sie es aktivieren und die IP-Adresse Ihres Google Assistant eingeben. Mit diesem Plugin können Sie einen Google Cast zum Sprechen bringen und dessen Lautstärke regeln. Es fungiert außerdem als Brücke für Interaktionen mit Google Home.
 
-# FAQ
+# Häufig gestellte Fragen
 
-> **Die Lautstärkeregelung funktioniert, aber nicht das TTS**
+> **Die Lautstärkeregelung funktioniert, aber nicht die TTS**
 >
-> Sie müssen Ihre interne Netzwerkkonfiguration überprüfen (das Plugin verwendet sie für die TTS-Generierung), insbesondere kein https in den internen Netzwerken.
+> Bitte überprüfen Sie Ihre interne Netzwerkkonfiguration (das Plugin nutzt diese für die TTS-Generierung), insbesondere darf im internen Netzwerk kein HTTPS verwendet werden.

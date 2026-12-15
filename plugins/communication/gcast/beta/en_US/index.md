@@ -1,15 +1,15 @@
-# Gcast plugin
+# Gcast Plugin
 
-The Gcast plugin makes it possible to establish a link between your Google Assistant and Jeedom. It will be possible to use your Google Home / Google Mini to do TTS or interact with Jeedom via interactions
+The Gcast plugin lets you connect your Google Assistant to Jeedom. You’ll be able to use your Google Home or Google Mini for text-to-speech (TTS) or to interact with Jeedom through voice commands.
 
-# Configuration
+# Setup
 
-## Plugin configuration
+## Plugin Configuration
 
-After downloading the plugin you must activate it and enter the IP of your Google Assistant. This plugin allows to speak a google cast and to control its volume. It also acts as a bridge for interactions and Google Home.
+After downloading the plugin, you’ll need to activate it and enter the IP address of your Google Assistant. This plugin lets you make a Google Cast device speak and control its volume. It also acts as a bridge for interactions with Google Home.
 
 # FAQ
 
-> **The volume control works but not the TTS**
+> **Volume control works, but TTS does not**
 >
-> You must check your internal network configuration (the plugin uses it for TTS generation), in particular no https on the internal networks.
+> You need to check your internal network configuration (the plugin uses it for TTS generation), specifically to ensure there is no HTTPS on the internal network.
