@@ -1,9 +1,9 @@
-# Changelog Denon
+# Änderungsprotokoll Denon
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 22.04.2024
+# 22/04/2024
 
-- Möglichkeit, den Port zu konfigurieren, an den der Verstärker angeschlossen werden soll
+- Möglichkeit, den Anschluss zu konfigurieren, an den der Verstärker angeschlossen werden soll

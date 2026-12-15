@@ -1,32 +1,32 @@
-# Denon AVR Plugin
+# Denon AVR-Plugin
 
-Plugin zur Steuerung von Denon-Verstärkern. Sie können die zu verwendenden Eingänge steuern, aufwachen, den Verstärker in den Standby-Modus versetzen und die Lautstärke steuern. Sie haben auch eine Statusrückmeldung, die angibt, ob die Zone aktiv ist, den Lautstärkepegel, den ausgewählten Eingang und den Audiotyp.
+Plugin zur Steuerung von Denon-Verstärkern. Sie können die zu verwendenden Eingänge auswählen, den Standby-Modus aktivieren, den Verstärker in den Standby-Modus versetzen und die Lautstärke regeln. Außerdem erhalten Sie eine Statusrückmeldung, die angibt, ob die Zone aktiv ist, wie hoch die Lautstärke ist, welcher Eingang ausgewählt ist und um welchen Audiotyp es sich handelt.
 
-# Plugin Konfiguration
+# Einrichtung des Plugins
 
-Nach dem Herunterladen des Plugins müssen Sie das Plugin lediglich aktivieren
+Nachdem Sie das Plugin heruntergeladen haben, müssen Sie es lediglich aktivieren.
 
-# Gerätekonfiguration
+# Konfiguration der Geräte
 
-Auf die Konfiguration der Denon-Geräte kann über das Plugins-Menü und dann über Multimedia zugegriffen werden
+Die Konfiguration der Denon-Geräte erfolgt über das Menü „Plugins“ und anschließend „Multimedia“.
 
-Hier finden Sie die gesamte Konfiguration Ihrer Geräte :
+Hier finden Sie alle Einstellungen für Ihre Geräte:
 
--   **Name der Denon-Ausrüstung** : Name Ihrer Denon-Ausrüstung,
--   **Übergeordnetes Objekt** : Gibt das übergeordnete Objekt an, zu dem das Gerät gehört,
--   **Kategorie** : Gerätekategorien (es kann zu mehreren Kategorien gehören),
--   **Aktivieren** : macht Ihre Ausrüstung aktiv,
--   **Sichtbar** : macht Ihre Ausrüstung auf dem Armaturenbrett sichtbar,
--   **IP** : Denon-Verstärker ip
--   **Bereich** : zu kontrollierende Zone (Haupt- oder Zone 2)
+-   **Name des Denon-Geräts**: Name Ihres Denon-Geräts,
+-   **Übergeordnetes Objekt**: Gibt das übergeordnete Objekt an, zu dem das Gerät gehört,
+-   **Kategorie**: Die Kategorien des Geräts (es kann mehreren Kategorien angehören),
+-   **Aktivieren**: Damit können Sie Ihre Geräte aktivieren,
+-   **Sichtbar**: Macht Ihre Geräte auf dem Dashboard sichtbar,
+-   **IP**: IP-Adresse des Denon-Verstärkers
+-   **Zone**: zu regelnde Zone (Hauptzone oder Zone 2)
 
-Nachfolgend finden Sie die Liste der Bestellungen :
+Nachfolgend finden Sie eine Liste der Befehle:
 
--   **Name** : Der im Dashboard angezeigte Name,
--   **Erweiterte Konfiguration** : Zeigt das erweiterte Konfigurationsfenster des Befehls an,
--   **Optionen** : Mit dieser Option können Sie bestimmte Befehle anzeigen oder ausblenden und / oder protokollieren
--   **Test** : Wird zum Testen des Befehls verwendet
+-   **Name**: Der Name, der auf dem Dashboard angezeigt wird,
+-   **Erweiterte Einstellungen**: Hiermit wird das Fenster mit den erweiterten Einstellungen des Befehls angezeigt,
+-   **Optionen**: Hier können Sie bestimmte Befehle ein- oder ausblenden und/oder deren Verlauf aufzeichnen
+-   **Testen**: Ermöglicht das Testen des Befehls
 
-> **Notiz**
+> **Hinweis**
 >
 > Die Befehle werden automatisch entsprechend dem Modell Ihres Verstärkers generiert

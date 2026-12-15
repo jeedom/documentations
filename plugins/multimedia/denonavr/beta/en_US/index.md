@@ -1,32 +1,32 @@
-# Denon AVR plugin
+# Denon AVR Plugin
 
-Plugin to control Denon amplifiers. You will be able to control the inputs to use, wake up, put the amplifier on standby and control the volume. You also have status feedback indicating whether the zone is active, the volume level, the selected input and the audio type.
+Plugin for commanding Denon amplifiers. You can select which inputs to use, wake the amplifier from standby, put the amplifier into standby mode, and adjust the volume. You also receive status feedback indicating whether the zone is active, the volume level, the selected input, and the audio type.
 
-# Plugin configuration
+# Plugin Configuration
 
-After downloading the plugin, you will simply need to activate the plugin
+After downloading the plugin, all you need to do is activate it
 
-# Equipment configuration
+# Device Setup
 
-The configuration of Denon equipment is accessible from the Plugins menu then multimedia
+You can access the Denon device settings from the Plugins menu, then Multimedia
 
-Here you find all the configuration of your equipment :
+Here you'll find all the settings for your equipment:
 
--   **Name of the Denon Equipment** : name of your Denon equipment,
--   **Parent object** : indicates the parent object to which the equipment belongs,
--   **Category** : equipment categories (it can belong to several categories),
--   **Activate** : makes your equipment active,
--   **Visible** : makes your equipment visible on the dashboard,
--   **IP** : Denon amplifier ip
--   **Zoned** : zone to be controlled (main or zone 2)
+-   **Denon Device Name**: the name of your Denon device,
+-   **Parent object**: specifies the parent object to which the device belongs,
+-   **Category**: the device's categories (it may belong to multiple categories),
+-   **Activate**: turns your device active,
+-   **Visible**: makes your equipment visible on the dashboard,
+-   **IP**: IP address of the Denon amplifier
+-   **Zone**: zone to be controlled (main or zone 2)
 
-Below you find the list of orders :
+Below is a list of commands:
 
--   **Name** : the name displayed on the dashboard,
--   **Advanced configuration** : displays the command's advanced configuration window,
--   **Options** : allows you to display or hide certain commands and / or log them
--   **Test** : Used to test the command
+-   **Name**: the name displayed on the dashboard,
+-   **Advanced Configuration**: displays the command's advanced configuration window,
+-   **Options**: allows you to show or hide certain commands and/or log them
+-   **Test**: allows you to test the command
 
-> **NOTE**
+> **Note**
 >
-> The commands are generated automatically according to the model of your amplifier
+> Commands are generated automatically based on your amplifier model

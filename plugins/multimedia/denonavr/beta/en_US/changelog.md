@@ -1,9 +1,9 @@
-# Changelog Denon
+# Denon Changelog
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
-# 04/22/2024
+# 22/04/2024
 
-- Ability to configure the port on which to connect the amplifier
+- Option to configure the port to which the amplifier is connected

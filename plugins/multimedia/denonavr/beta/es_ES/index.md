@@ -1,32 +1,32 @@
 # Complemento Denon AVR
 
-Plugin para controlar amplificadores Denon. Podrá controlar las entradas para usar, despertar, poner el amplificador en espera y controlar el volumen. También tiene comentarios de estado que indican si la zona está activa, el nivel de volumen, la entrada seleccionada y el tipo de audio.
+Complemento para controlar los amplificadores Denon. Podrás controlar las entradas que se van a utilizar, la salida del modo de espera, poner el amplificador en modo de espera y controlar el volumen. También dispones de información de estado que indica si la zona está activa, el nivel de volumen, la entrada seleccionada y el tipo de audio.
 
-# Configuración del plugin
+# Configuración del complemento
 
-Después de descargar el complemento, simplemente deberá activar el complemento
+Una vez descargado el complemento, solo tendrás que activarlo
 
-# Configuración del equipo
+# Configuración de los dispositivos
 
-Se puede acceder a la configuración del equipo Denon desde el menú Complementos y luego multimedia
+Se puede acceder a la configuración de los equipos Denon desde el menú «Plugins» y, a continuación, «Multimedia».
 
-Aquí encontrarás toda la configuración de tu equipo :
+Aquí encontrarás toda la configuración de tu equipo:
 
--   **Denon nombre del equipo** : nombre de su equipo Denon,
--   **Objeto padre** : indica el objeto padre al que pertenece el equipo,
--   **Categoría** : categorías de equipos (puede pertenecer a varias categorías),
--   **Activar** : activa su equipo,
--   **Visible** : hace que su equipo sea visible en el tablero,
--   **IP** : Denon amplificador ip
--   **Zona** : zona a controlar (principal o zona 2)
+-   **Nombre del equipo Denon**: nombre de tu equipo Denon,
+-   **Objeto principal**: indica el objeto principal al que pertenece el equipo,
+-   **Categoría**: las categorías del equipo (puede pertenecer a varias categorías),
+-   **Activar**: permite poner en marcha tu equipo,
+-   **Visible**: hace que tu equipo aparezca en el panel de control,
+-   **IP**: Dirección IP del amplificador Denon
+-   **Zona**: zona que se desea controlar (principal o zona 2)
 
-A continuación encontrará la lista de pedidos :
+A continuación encontrarás la lista de comandos:
 
--   **Nombre** : el nombre que se muestra en el tablero,
--   **Configuración avanzada** : muestra la ventana de configuración avanzada del comando,
--   **Opciones** : le permite mostrar u ocultar ciertos comandos y / o registrarlos
--   **Probar** : Se usa para probar el comando
+-   **Nombre**: el nombre que se muestra en el panel de control,
+-   **Configuración avanzada**: permite mostrar la ventana de configuración avanzada del comando,
+-   **Opciones**: te permite mostrar u ocultar determinados comandos y/o registrar su historial
+-   **Probar**: permite probar el comando
 
 > **Nota**
 >
-> Los comandos se generan automáticamente de acuerdo con el modelo de su amplificador
+> Los comandos se generan automáticamente en función del modelo de tu amplificador
