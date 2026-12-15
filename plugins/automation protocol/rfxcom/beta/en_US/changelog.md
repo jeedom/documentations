@@ -1,127 +1,127 @@
-# Changelog RFXcom
+# RFXcom Changelog
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
-- 
+- Code cleaning
 
-# 11/21/2024
+# 21/11/2024
 
-- Fixed a bug that could fill up logs
+- Fixed a bug that could fill up the logs
 
-# 07/27/2024
+# 27/07/2024
 
-- Added Debian 12 compatibility (Jeedom 4.4 version).7 required for Debian 12)
-- Correction to the management of daemon shutdown in the event of a configuration or connection problem with rfxcom
+- Added compatibility with Debian 12 (Jeedom version 4.4.7 required for Debian 12)
+- Fixed the way the daemon is stopped in the event of a configuration or connection issue with rfxcom
 
-# 06/11/2024
+# 11/06/2024
 
-- The plugin is less strict on the rfxcom firmware (firmware authorization not up to date)
-- Redesigned the daemon to correct a memory leak issue on Debian 11 (thanks @Mips2648)
+- The plugin is less strict regarding the rfxcom firmware (allows outdated firmware)
+- Rewrote the daemon to fix a memory leak issue on Debian 11 (thanks @Mips2648)
 
 # 03/01/2024
 
-- Preparing for jeedom 4.4
+- Preparing for Jeedom 4.4
 
-# 09/26/2022
+# 26/09/2022
 
-- Fixed a problem if the user has hard-coded the activation of the protocols in the rfxcom rom
+- Fixed an issue that occurred if the user had hard-coded protocol activation in the RFXCOM ROM
 
-# 02/07/2022
+# 07/02/2022
 
-- Fixed issue installing dependencies under jeedom 4.2
+- Fixed the issue with installing dependencies in Jeedom 4.2
 
-# 02/03/2022
+# 03/02/2022
 
-- Fixed issue installing dependencies under jeedom 4.2
-- Bug fix on 0x71 type modules (thanks @Doubledom)
+- Fixed the issue with installing dependencies in Jeedom 4.2
+- Bug fix for 0x71-type modules (thanks @Doubledom)
 
-# 02/08/2021
+# 08/02/2021
 
-- Possibility of authorizing only a certain type of packet in the processing of equipment information (rare case)
-- Correction of a bug on conf 0x1A : Somfy RTS Motor which may not appear in certain cases.
+- Option to allow only certain types of packets when processing information from a device (rare case)
+- Fixed a bug in configuration 0x1A: Somfy RTS Motor, which might not have appeared in certain cases.
 
-# 01/07/2020
+# 07/01/2020
 
-- Bug fixes and optimization (thanks @Doubledom)
+- Bug fixes and optimizations (thanks @Doubledom)
 
 # 07/12/2020
 
-- Correction of a bug on Somfy equipment (ID of 8 instead of 6)
+- Fixed a bug with Somfy devices (ID set to 8 instead of 6)
 
 # 03/12/2020
 
-- Fixed bugs on the update process
-- Correction of wind direction (division by 10 too much)
+- Bug fixes related to the update process
+- Wind direction correction (divided by 10 too much)
 
-# 12/01/2020
+# 01/12/2020
 
 - Bug fixes
 
-# 11/29/2020
+# 29/11/2020
 
-- Correction of bugs on battery recovery
-- Bug fixing on mcz 2 fan stove control
+- Bug fixes related to battery status reporting
+- Bug fixes for controlling MCZ 2-fan stoves
 - Bug fixes
 
-# 11/26/2020
+# 26/11/2020
 
-- Complete overhaul of the plugin daemon
-- Passage in python3
-- Full support of all RFXcom modules
+- Complete overhaul of the plugin's daemon
+- Migration to Python 3
+- Full support for all RFXcom modules
 
-Be careful : This update is important and requires restarting the installation of dependencies. It is also possible that it is necessary to redo the inclusion of certain sensors.
+WARNING: This is a major update and requires you to reinstall the dependencies. You may also need to re-register certain sensors.
 
-# 05/27/2019
+# 27/05/2019
 
-- Bugfix
+- Bug fixes
 
-# 10/02/2019
+# 02/10/2019
 
-- Improvement of the rfxcom port detection function
+- Improvements to the rfxcom port detection feature
 
-# 05/16/2019
+# 16/05/2019
 
-- Correction bug interface
+- Interface bug fix
 
-# 05/03/2019
+# 03/05/2019
 
-- Remove the fan MCZ 3 fan
+- Removal of the MCZ 3-fan bracket
 
-# 04/30/2019
+# 30/04/2019
 
 - Bug fix
 
-# 04/29/2019
+# 29/04/2019
 
-- Correction of a bug if the log level is none
-- MCZ 3 fan support
-- Updating the doc
+- Fixed a bug that occurred when the log level was set to "none"
+- MCZ 3-Fan Mount
+- Documentation Update
 
-# 10/08/2018
+# 08/10/2018
 
-- Fix comparison expected and wanted protocols in lowercase
+- Fix comparison of "expected" and "wanted" protocols in lowercase
 
-# 10/08/2018
+# 08/10/2018
 
-- Demon startup review (by Sarakha)
+- Review of the daemon startup (by Sarakha)
 - Compatible with the latest RFXCOM (by Sarakha)
-- Separation in thread of listening socket and RFXCOM key (by Sarakha)
+- Separating socket listening and the RFXCOM key into separate threads (by Sarakha)
 
-# 04/14/2018
+# 14/04/2018
 
-- Correction of a bug or the demon can miss certain message if these arrived before sending to Jeedom at the same time with the same packet type
+- Fixed a bug where the daemon might miss certain messages if they arrived before being sent to Jeedom at the same time with the same packet type
 
-# 03/17/2018
+# 17/03/2018
 
-- Updating the doc
+- Documentation Update
 
-# 02/28/2018
+# 28/02/2018
 
-- Correction of a bug on the battery change
+- Fixed a bug related to battery replacement
 
-# 2017-12-01
+# 01-12-2017
 
-- The action commands for the remote control type modules are
-    automatically created
+- The action commands for remote-control-type modules are
+automatically created

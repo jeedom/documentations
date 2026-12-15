@@ -1,127 +1,127 @@
-# Changelog RFXcom
+# RFXcom-Änderungsprotokoll
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-- 
+- Code-Bereinigung
 
-# 21.11.2024
+# 21/11/2024
 
-- Es wurde ein Fehler behoben, der Protokolle füllen konnte
+- Behebung eines Fehlers, der zu überfüllten Protokollen führen konnte
 
-# 27.07.2024
+# 27/07/2024
 
-- Debian 12-Kompatibilität hinzugefügt (Jeedom 4.4-Version).7 für Debian 12 erforderlich)
-- Korrektur der Verwaltung des Daemon-Abschaltens im Falle eines Konfigurations- oder Verbindungsproblems mit rfxcom
+- Debian 12-Kompatibilität hinzugefügt (Jeedom-Version 4.4.7 für Debian 12 erforderlich)
+- Korrektur bei der Beendigung des Daemons im Falle eines Konfigurations- oder Verbindungsproblems mit rfxcom
 
-# 11.06.2024
+# 11/06/2024
 
-- Das Plugin ist weniger streng in Bezug auf die rfxcom-Firmware (Firmware-Autorisierung nicht auf dem neuesten Stand))
-- Der Daemon wurde neu gestaltet, um ein Speicherleckproblem unter Debian 11 zu beheben (danke @Mips2648))
+- Das Plugin ist hinsichtlich der RFXCOM-Firmware weniger streng (veraltete Firmware wird zugelassen)
+- Überarbeitung des Daemons zur Behebung eines Speicherlecks unter Debian 11 (danke an @Mips2648)
 
-# 01.03.2024
+# 03/01/2024
 
 - Vorbereitung auf Jeedom 4.4
 
-# 26.09.2022
+# 26/09/2022
 
-- Behebung eines Problems, wenn der Benutzer die Aktivierung der Protokolle im rfxcom-ROM fest codiert hat
+- Behebung eines Problems, das auftrat, wenn der Benutzer die Aktivierung der Protokolle fest im ROM des RFXCOM gespeichert hatte
 
-# 02.07.2022
+# 07/02/2022
 
-- Problem beim Installieren von Abhängigkeiten unter Jeedom 4.2 behoben
+- Behebung des Problems bei der Installation von Abhängigkeiten unter Jeedom 4.2
 
-# 02.03.2022
+# 03/02/2022
 
-- Problem beim Installieren von Abhängigkeiten unter Jeedom 4.2 behoben
+- Behebung des Problems bei der Installation von Abhängigkeiten unter Jeedom 4.2
 - Fehlerbehebung bei Modulen vom Typ 0x71 (danke @Doubledom)
 
-# 02/08/2021
+# 08/02/2021
 
-- Möglichkeit, nur einen bestimmten Pakettyp bei der Verarbeitung von Geräteinformationen zu autorisieren (seltener Fall))
-- Korrektur eines Fehlers auf conf 0x1A : Somfy RTS Motor, der in bestimmten Fällen möglicherweise nicht angezeigt wird.
+- Möglichkeit, bei der Verarbeitung von Informationen eines Geräts nur bestimmte Pakettypen zuzulassen (seltener Fall)
+- Behebung eines Fehlers in der Konfiguration 0x1A: Somfy RTS-Motor, der in bestimmten Fällen möglicherweise nicht angezeigt wurde.
 
-# 01/07/2020
+# 07/01/2020
 
-- Fehlerbehebungen und Optimierung (danke @Doubledom)
+- Fehlerbehebung und Optimierung (danke @Doubledom)
 
 # 07/12/2020
 
-- Korrektur eines Fehlers an Somfy-Geräten (ID 8 statt 6)
+- Behebung eines Fehlers bei Somfy-Geräten (ID 8 statt 6)
 
 # 03/12/2020
 
-- Fehler beim Update behoben
-- Korrektur der Windrichtung (Division durch 10 zu viel)
+- Behebung von Fehlern im Aktualisierungsprozess
+- Korrektur der Windrichtung (um das Zehnfache zu hoch)
 
-# 01.12.2020
-
-- Fehlerbehebungen
-
-# 29.11.2020
-
-- Behebung von Fehlern bei der Wiederherstellung der Batterie
-- Fehlerbehebung bei der Steuerung des mcz 2-Lüfterofens
-- Fehlerbehebungen
-
-# 26.11.2020
-
-- Vollständige Überarbeitung des Plugin-Daemons
-- Passage in Python3
-- Volle Unterstützung aller RFXcom-Module
-
-Achtung : Dieses Update ist wichtig und erfordert einen Neustart der Installation von Abhängigkeiten. Es ist auch möglich, dass bestimmte Sensoren wiederholt werden müssen.
-
-# 27.05.2019
+# 01/12/2020
 
 - Fehlerbehebungen
 
-# 10/02/2019
+# 29/11/2020
 
-- Verbesserung der rfxcom-Porterkennungsfunktion
+- Behebung von Fehlern bei der Anzeige des Zustands der Batterie
+- Behebung von Fehlern bei der Steuerung der MCZ-Öfen mit zwei Lüftern
+- Fehlerbehebungen
 
-# 16.05.2019
+# 26/11/2020
 
-- Korrekturfehler-Oberfläche
+- Komplette Überarbeitung des Plugin-Daemons
+- Umstellung auf Python 3
+- Umfassende Unterstützung aller RFXcom-Module
 
-# 05/03/2019
+ACHTUNG: Dieses Update ist wichtig und erfordert eine erneute Installation der Abhängigkeiten. Möglicherweise müssen auch bestimmte Sensoren erneut eingebunden werden.
 
-- Entfernen Sie den Lüfter MCZ 3
-
-# 30.04.2019
+# 27/05/2019
 
 - Fehlerbehebung
 
-# 29.04.2019
+# 02/10/2019
 
-- Korrektur eines Fehlers, wenn die Protokollstufe keine ist
-- MCZ 3 Lüfterunterstützung
-- Aktualisieren des Dokuments
+- Verbesserung der Funktion zur Erkennung des RFXCOM-Anschlusses
 
-# 10/08/2018
+# 16/05/2019
 
-- Korrigieren Sie die erwarteten und gewünschten Vergleichsprotokolle in Kleinbuchstaben
+- Behebung eines Fehlers in der Benutzeroberfläche
 
-# 10/08/2018
+# 03/05/2019
 
-- Demon Startup Review (von Sarakha)
-- Kompatibel mit dem neuesten RFXCOM (von Sarakha)
-- Trennung im Thread von Abhörbuchse und RFXCOM-Schlüssel (von Sarakha)
+- Entfernung der Halterung für den MCZ 3-Lüfter
 
-# 14.04.2008
+# 30/04/2019
 
-- Die Korrektur eines Fehlers oder des Dämons kann bestimmte Nachrichten übersehen, wenn diese eintreffen, bevor sie gleichzeitig mit demselben Pakettyp an Jeedom gesendet werden
+- Fehlerbehebung
 
-# 17.03.2008
+# 29/04/2019
 
-- Aktualisieren des Dokuments
+- Behebung eines Fehlers, wenn die Protokollierungsstufe auf „Keine“ gesetzt ist
+- Halterung für den MCZ 3 Fan
+- Aktualisierung der Dokumentation
 
-# 28.02.2008
+# 08/10/2018
 
-- Behebung eines Fehlers beim Batteriewechsel
+- Korrektur des Vergleichs zwischen „expected“ und „wanted“ – Protokolle in Kleinbuchstaben
 
-# 2017-12-01
+# 08/10/2018
 
-- Die Aktionsbefehle für die Fernbedienungsmodule sind
-    automatisch erstellt
+- Überarbeitung des Daemon-Starts (von Sarakha)
+- Kompatibel mit der neuesten RFXCOM-Version (von Sarakha)
+- Trennung des Socket-Listeners und des RFXCOM-Schlüssels in separate Threads (von Sarakha)
+
+# 14/04/2018
+
+- Behebung eines Fehlers, durch den der Daemon bestimmte Nachrichten möglicherweise überspringen konnte, wenn diese vor dem Versand an Jeedom gleichzeitig mit demselben Pakettyp eintrafen
+
+# 17/03/2018
+
+- Aktualisierung der Dokumentation
+
+# 28/02/2018
+
+- Behebung eines Fehlers beim Wechsel der Batterie
+
+# 01-12-2017
+
+- Die Befehle für Module vom Typ Fernbedienung lauten
+automatisch erstellt
