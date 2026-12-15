@@ -1,48 +1,54 @@
-# Changelog dyndns
+# Dyndns Changelog
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
-# 10/24/2024
+# 14/12/2026
 
-- Optimization of IP recovery
+- changeip.com Support
+- Gandi: Transition to the LiveDNS v5 API (api.gandi.net) and support for Personal Access Tokens (PAT)
+- Jeedom 4.4 or higher required
 
-# 05/31/2024
+# 24/10/2024
 
-- Optimization of IP recovery
+- Optimizing IP recovery
 
-# 10/20/2022
+# 31/05/2024
 
-- Interface update for Jeedom v4.3
+- Optimizing IP recovery
 
-# 03/12/2022
+# 20/10/2022
 
-- Infomaniak.com support
+- Interface Update for Jeedom v4.3
+
+# 12/03/2022
+
+- Support from Infomaniak.com
 - IPv6 support (thanks @henribi)
 
-# 08/05/2021
+# 05/08/2021
 
-- Fixed "429 Too Many Requests" error"
+- Fixing the "429 Too Many Requests" error
 
-# 07/27/2021
+# 27/07/2021
 
-- Fixed a bug on updating disabled equipment
-- Gandi support (thanks @mildis)
-- Fixed url for noipcom (thanks @Pulpyyyy)
+- Fixed a bug related to updating deactivated devices
+- Gandi Support (thanks @mildis)
+- Fixed the URL for noipcom (thanks @Pulpyyyy)
 
-# 01/13/2020
+# 13/01/2020
 
-- Improvement and bug fix for jeedom V4
+- Improvements and bug fixes for Jeedom V4
 
-# 08/13/2019
+# 13/08/2019
 
-- Support for php 7.3
+- PHP 7.3 Support
 
-# 04/17/2019
+# 17/04/2019
 
-- Correction of a bug on the equipment icon
+- Fixed a bug with the device icon
 
-# 12/20/2018
+# 20/12/2018
 
-- Fixed a bug if the username or password contains a special character
+- Fixed a bug that occurred if the username or password contained a special character

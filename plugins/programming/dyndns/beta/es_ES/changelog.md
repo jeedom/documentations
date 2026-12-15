@@ -1,48 +1,54 @@
-# Registro de cambios dyndns
+# Registro de cambios de Dyndns
 
->**Importante**
+>**IMPORTANTE**
 >
->Como recordatorio si no hay información sobre la actualización, significa que solo se refiere a la actualización de documentación, traducción o texto
+>Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
+
+# 14/12/2026
+
+- Soporte técnico de changeip.com
+- Gandi: cambio a la API LiveDNS v5 (api.gandi.net) y compatibilidad con los tokens de acceso personales (PAT)
+- Se requiere como mínimo Jeedom 4.4
 
 # 24/10/2024
 
-- Optimización de la recuperación de IP
+- Optimización de la recuperación de la dirección IP
 
 # 31/05/2024
 
-- Optimización de la recuperación de IP
+- Optimización de la recuperación de la dirección IP
 
 # 20/10/2022
 
-- Actualización de interfaz para Jeedom v4.3
+- Actualización de la interfaz para Jeedom v4.3
 
 # 12/03/2022
 
-- Soporte infomaniak.com
-- Compatibilidad con IPv6 (gracias @henribi)
+- Soporte técnico de Infomaniak.com
+- Compatibilidad con IPv6 (gracias, @henribi)
 
 # 05/08/2021
 
-- Se corrigió el error "429 Demasiadas solicitudes""
+- Solución del error «429 Too Many Requests»
 
 # 27/07/2021
 
-- Se corrigió un error al actualizar el equipo deshabilitado
-- Soporte de Gandi (gracias @mildis)
-- URL fija para noipcom (gracias @Pulpyyyy)
+- Se ha corregido un error en la actualización de los dispositivos desactivados
+- Soporte técnico de Gandi (gracias, @mildis)
+- Corrección de la URL de noipcom (gracias, @Pulpyyyy)
 
-# 01/13/2020
+# 13/01/2020
 
-- Mejora y corrección de errores para jeedom V4
+- Mejoras y corrección de errores en Jeedom V4
 
-# 08/13/2019
+# 13/08/2019
 
-- Soporte para php 7.3
+- Compatibilidad con PHP 7.3
 
-# 04/17/2019
+# 17/04/2019
 
-- Corrección de un error en el icono del equipo
+- Se ha corregido un error en el icono de los dispositivos
 
-# 12/20/2018
+# 20/12/2018
 
-- Se corrigió un error si el nombre de usuario o contraseña contenía un carácter especial
+- Se ha corregido un error que se producía si el nombre de usuario o la contraseña contenían un carácter especial

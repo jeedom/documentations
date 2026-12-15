@@ -1,48 +1,54 @@
-# Changelog Dyndns
+# Änderungsprotokoll Dyndns
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 24.10.2024
+# 14/12/2026
+
+- Support von changeip.com
+- Gandi: Umstellung auf die LiveDNS-API v5 (api.gandi.net) und Unterstützung persönlicher Zugriffstoken (PAT)
+- Jeedom 4.4 (Mindestanforderung)
+
+# 24/10/2024
 
 - Optimierung der IP-Wiederherstellung
 
-# 31.05.2024
+# 31/05/2024
 
 - Optimierung der IP-Wiederherstellung
 
-# 20.10.2022
+# 20/10/2022
 
-- Schnittstellen-Update für Jeedom v4.3
+- Aktualisierung der Benutzeroberfläche für Jeedom v4.3
 
-# 12.03.2022
+# 12/03/2022
 
-- Infomaniak.com-Unterstützung
+- Support von Infomaniak.com
 - IPv6-Unterstützung (danke @henribi)
 
-# 08.05.2021
+# 05/08/2021
 
-- Fehler "429 zu viele Anfragen" behoben"
+- Behebung des Fehlers „429 Too Many Requests“
 
-# 27.07.2021
+# 27/07/2021
 
-- Fehler beim Aktualisieren deaktivierter Ausrüstung behoben
-- Gandi-Unterstützung (danke @mildis)
-- Feste URL für Noipcom (danke @Pulpyyyy)
+- Behebung eines Fehlers bei der Aktualisierung deaktivierter Geräte
+- Gandi-Support (danke @mildis)
+- Korrektur der URL für noipcom (danke @Pulpyyyy)
 
-# 2020.01.13
+# 13/01/2020
 
-- Verbesserung und Fehlerbehebung für Jeedom V4
+- Verbesserungen und Fehlerbehebungen für Jeedom V4
 
-# 2019.08.13
+# 13/08/2019
 
 - Unterstützung für PHP 7.3
 
-# 2019.04.17
+# 17/04/2019
 
-- Korrektur eines Fehlers auf dem Ausrüstungssymbol
+- Behebung eines Fehlers beim Symbol der Geräte
 
-# 2018.12.20
+# 20/12/2018
 
-- Ein Fehler wurde behoben, wenn der Benutzername oder das Passwort ein Sonderzeichen enthielt
+- Behebung eines Fehlers, wenn der Benutzername oder das Passwort ein Sonderzeichen enthält
