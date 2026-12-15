@@ -1,219 +1,225 @@
-# Registro de cambios Philips Hue
+# Registro de cambios de Philips Hue
 
-# Complemento de registro de cambios Philips Hue
+# Registro de cambios del complemento Philips Hue
 
->**Importante**
+>**IMPORTANTE**
 >
->Como recordatorio si no hay información sobre la actualización, significa que solo se refiere a la actualización de documentación, traducción o texto
+>Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
+
+# 11/12/2026
+
+- Corrección de un error 500 al sincronizar una lámpara sin valor de luminosidad
+- Sensores: eliminación de avisos de PHP y actualizaciones de comandos con un valor vacío cuando el puente no envía los datos
+- Se ha añadido la imagen del TRADFRI Driver 30W
 
 # 22/09/2024
 
-- Se corrigió una advertencia al iniciar el demonio
-- Se solucionó un problema con nodejs 20
-- Arreglar advertencia
+- Corrección de un aviso que aparecía al iniciar el demonio
+- Solución de un problema con Node.js 20
+- Corrección de un aviso
 
 # 13/08/2024
 
-- Se corrigió un error en la detección del estado del demonio
-- Controles de activación/desactivación de sensores mejorados
-- Gestión de módulos con el mismo servicio varias veces (como módulos con doble salida de relé))
+- Se ha corregido un error en la detección del estado del demonio
+- Mejora de los controles de activación y desactivación de los sensores
+- Gestión de módulos con varios servicios iguales (como los módulos con doble salida de relé)
 - Optimización del demonio
 
 # 28/02/2024
 
-- Mejor manejo de casos en los que dos escenas tienen el mismo nombre
-- Se agregó una imagen faltante para los módulos
+- Mejor gestión de los casos en los que dos escenas tienen el mismo nombre
+- Se han añadido las imágenes que faltaban en los módulos
 
 # 10/02/2024
 
-- Correcciones de errores
+- Corrección de errores
 
 # 07/02/2024
 
-- Se corrigió un error que cambiaba la configuración de controles para habitaciones, grupos de lámparas y zonas durante la sincronización
+- Se ha corregido un error que modificaba la configuración de los controles de las habitaciones, los grupos de luces y las zonas durante la sincronización.
 
 # 25/01/2024
 
-- Gestión de transición mejorada
+- Mejora de la gestión de las transiciones
 
 # 24/01/2024
 
-- Se corrigió un error que en ciertos casos podía causar que ocurrieran eventos duplicados.
+- Se ha corregido un error que, en algunos casos, podía provocar que los eventos se repitieran.
 
 # 19/01/2024
 
-- Solución alternativa para corregir el error de brillo al activar Hue apiv2
+- Solución provisional para corregir el error de luminosidad al activar el API v2 de Hue
 
 # 17/01/2024
 
-- Reanudación del brillo anterior durante un encendido
-- Se agregaron transiciones a zonas, habitaciones y luces agrupadas
-- Revisión completa de la creación de pedidos : no es necesario tener una configuración para que tu lámpara tenga los controles correctos, todo viene del puente
-- Comando de alerta agregado
-- Importante : para aquellos que tienen sockets es posible que tengan un error de sincronización, por lo tanto deben eliminar el comando de estado en los sockets y reiniciar la sincronización
+- Restablecimiento de la intensidad luminosa anterior al encender
+- Incorporación de transiciones en las zonas, estancias y luces agrupadas
+- Rediseño completo de la creación de controles: ya no es necesario realizar ninguna configuración para que tu lámpara tenga los controles adecuados, todo viene del puente
+- Incorporación del comando «alerta»
+- IMPORTANTE: para aquellos que tengan enchufes, es posible que se produzca un error durante la sincronización; por lo tanto, hay que eliminar el comando de estado de los enchufes y volver a iniciar la sincronización.
 
 # 16/01/2024
 
-- Se agregaron ilustraciones de productos HUE (LTV001, LTA011, LTA009, 5047431P6, 929003479601))
+- Se han añadido imágenes de los productos HUE (LTV001, LTA011, LTA009, 5047431P6, 929003479601)
 
 # 15/01/2024
 
-- Gestión de transición mejorada
-- LTC002 (techo de ambiente Hue)
+- Mejora de la gestión de las transiciones
+- LTC002 (Hue Ambiance Ceiling)
 
-# 01/10/2024
+# 10/01/2024
 
-- Soporte para escenas en zonas
+- Compatibilidad con escenas en las zonas
 
 # 08/01/2024
 
-- Reescritura completa del complemento para usar la api hue 2.0
-- Requiere resincronización para caminar
-- ATENCIÓN : Para los sensores, los comandos cambian por completo, por lo que debe revisar sus escenarios
-- Importante : algunos comandos ya no estarán disponibles con esta nueva versión, incluidas las alertas, el arcoíris y las animaciones
-- Importante : Las escenas ahora son de tipo action other, por lo que hay un comando, no una escena
-- MUY IMPORTANTE : Solo el puente v2 es compatible; si está en el puente v1, definitivamente no debería actualizar porque Philips Hue no ha portado la API v2 al puente v1.
+- Reescritura completa del complemento para utilizar la API Hue 2.0
+- Necesita una resincronización para funcionar
+- ATENCIÓN: En el caso de los sensores, los comandos cambian por completo, por lo que es necesario revisar tus escenarios
+- IMPORTANTE: algunos comandos ya no estarán disponibles en esta nueva versión, entre ellos las alertas, el arcoíris y las animaciones.
+- IMPORTANTE: Las escenas ahora son del tipo «acción otra», por lo que hay un comando «no escena».
+- MUY IMPORTANTE: Solo el puente v2 es compatible; si tienes el puente v1, no debes actualizarlo bajo ningún concepto, ya que Philips Hue no ha adaptado la API v2 al puente v1.
 
 
-# 10/04/2021
+# 04/10/2021
 
-- Añadiendo módulo
-- Correcciones de errores
+- Añadir módulo
+- Corrección de errores
 
 # 16/06/2021
 
-- Arregle adaptive_light a adaptive_lighting
+- Corrección de «adaptive_light» por «adaptive_lighting»
 
 # 07/06/2021
 
-- Agregar una animación adaptive_light
-- Se solucionó un problema con el descubrimiento de escenas en el segundo puente Hue
+- Incorporación de una animación «adaptive_light»
+- Se ha corregido un problema relacionado con la detección de escenas en el segundo puente Hue
 
 # 15/03/2021
 
-- Adición de la bombilla Hue White A67 E27 1600lm
-- Optimizaciones y corrección de errores
+- Incorporación de la bombilla Hue White Bulb A67 E27 de 1600 lm
+- Optimizaciones y correcciones de errores
 - Modernización de la interfaz
-- Optimización de imagen
-- Se agregó un nuevo interruptor de atenuación de tono
-- Adición del enchufe inteligente (encendido / apagado solo sin comentarios de estado por el momento)
+- Optimización de imágenes
+- Incorporación del nuevo interruptor regulador Hue
+- Incorporación del enchufe inteligente (solo encendido/apagado; por el momento, sin información sobre el estado)
 
-# 12/11/2020
+# 11/12/2020
 
-- Corrección de una falla de sobrecarga de la CPU al desactivar un sensor (el demonio debe reiniciarse después de la actualización para aplicar la corrección)
+- Se ha corregido un error de sobrecarga de la CPU al desactivar un sensor (es necesario reiniciar el demonio tras la actualización para aplicar la corrección)
 
 # 25/06/2020
 
-- Soporte para múltiples puentes (2 por el momento)
+- Compatibilidad con varios puentes (2 por el momento)
 
-# 05/11/2020
+# 11/05/2020
 
-- Adición de una orden para saber si la bombilla es accesible o no
+- Se ha añadido un comando para saber si se puede acceder a la bombilla o no
 
-# 01/02/2020
+# 02/01/2020
 
-- Imagen agregada para bombillas genéricas
+- Añadir imagen para las bombillas genéricas
 
 # 10/10/2019
 
-- Corrección de restablecer el estado de la lámpara a 0 cuando se vuelve a encender
+- Se ha corregido el reinicio a 0 del estado de la lámpara al volver a encenderla
 
-# 09/23/2019
+# 23/09/2019
 
-- Correcciones de errores
-- Optimisations
+- Corrección de errores
+- Optimizaciones
 
 # 01/08/2019
 
-- Soporte para Feller EDIZIOdue colore
-- Registros de sincronización mejorados
+- Compatibilidad con el Feller EDIZIOdue colore
+- Mejora de los registros de sincronización
 
 # 24/04/2019
 
-- Agregar un botón para eliminar un pedido
-- Corrección de las configuraciones para las bombillas Ikea (cuidado, hay que sacarlas de jeedom y rehacer una sincronización)
+- Se ha añadido un botón para eliminar un comando
+- Corrección de las configuraciones de las bombillas de Ikea (atención: hay que eliminarlas de Jeedom y volver a sincronizarlas)
 
 # 20/04/2019
 
-- Soporte para SML002
-- Soporte para retroalimentación de estado de los enchufes OSRAM SMART (la atención requiere una nueva inclusión)
+- Compatibilidad con el SML002
+- Compatibilidad con la información de estado de los enchufes OSRAM SMART (atención: requiere una nueva incorporación)
 
 # 17/01/2019
 
-- Adición de la lámpara LTC016
-- Agregue un botón de sincronización en la página de administración de equipos
+- Incorporación de la lámpara LTC016
+- Se ha añadido un botón de sincronización en la página de gestión de equipos
 
 # 16/01/2019
 
-- Configuración agregada de luces genéricas de color y no color
-- Soporte para botones Niko 4
+- Incorporación de la configuración de luces genéricas, tanto de colores como sin colores
+- Compatibilidad con Niko de 4 botones
 - Corrección de errores
 
-# 01/15/2019
+# 15/01/2019
 
-- Actualización de documentación
-- Corrección de un error en el estado de los botones al reiniciar el puente
-- Agregar Hue Lightstrip al aire libre
+- Actualización de la documentación
+- Se ha corregido un error relacionado con el estado de los botones al reiniciar el puente
+- Incorporación de la tira de luces Hue para exteriores
 
 # 16/10/2018
 
-- Corrección de un error en la inversión de presencia para el sensor de movimiento (para los ya creados, será necesario marcar la casilla de inversión en la línea del comando Presence)
+- Se ha corregido un error relacionado con la inversión de la presencia en el sensor de movimiento (para los ya creados, habrá que marcar la casilla de inversión en la línea del comando «Presencia»).
 
-# 10/12/2018
+# 12/10/2018
 
-- Se corrigió un error en el estado de las partes (encendido / apagado) si no tenía una lámpara de color
-- Adición RB 145
-- Adición LPT003
+- Se ha corregido un error relacionado con el estado de las habitaciones (encendida/apagada) cuando no hay ninguna lámpara de color en ellas.
+- Incorporación del RB 145
+- Incorporación de LPT003
 
-# 07/09/2018
+# 09/07/2018
 
-- Agregar el enchufe blanco vivo
+- Incorporación del Living White Plug
 
 # 27/06/2018
 
-- Corrección de errores (gracias @ mixman68)
+- Corrección de errores (gracias, @mixman68)
 
-# 05/31/2018
+# 31/05/2018
 
--	LTC001 (techo de ambiente Hue)
+-	LTC001 (Hue Ambiente de techo)
 
 # 14/04/2018
 
-- Corrección del tiempo de los valores del sensor
-- Panel FLOALT WS 30x90
-- Bombilla TRADFRI E14 WS opal 400lm
--	TRADFRI E27 WS opal 980lm
--	TRADFRI E27 color 600lm
+- Corrección de la hora de los valores de los sensores
+- Panel FLOALT WS 30 x 90
+- Bombilla TRADFRI E14 WS opalina 400 lm
+-	TRADFRI E27 WS opalino 980 lm
+-	TRADFRI E27 color 600 lm
 
 # 23/02/2018
 
--	Bombilla TRADFRI E27 W opal 1000lm
--	Bombilla TRADFRI GU10 WS 400lm
--	Bombilla TRADFRI E27 opal 1000lm
+-	Bombilla TRADFRI E27 W opalina 1000 lm
+-	Bombilla TRADFRI GU10 WS 400 lm
+-	Bombilla TRADFRI E27 opalina 1000 lm
 
 # 21/01/2018
 
-- Cambiar al nuevo sistema de documentación
-- Adición del modelo MWB001
-- Agregar el modelo ltw010
-- Adición del modelo OSRAM
-- Adición del modelo de bombilla TRADFRI GU10 W 400lm
+- Transición al nuevo sistema de documentación
+- Incorporación del modelo MWB001
+- Incorporación del modelo ltw010
+- Incorporación del modelo OSRAM
+- Incorporación del modelo TRADFRI bombilla GU10 W 400 lm
 
 # 20/11/2017
 
-- Adición del modelo LCT015
+- Incorporación del modelo LCT015
 
 # 28/03/2017
 
-- Adición de animaciones de salida y puesta del sol (tenga cuidado
-    las lámparas no son necesariamente compatibles)
+- Se han añadido animaciones de amanecer y atardecer (atención: todas las
+(las lámparas no son necesariamente compatibles)
 
 # 21/01/2017
 
-- Soporte de movimiento Hue
-- Compatibilidad con hue tap
+- Compatibilidad con Hue Motion
+- Compatibilidad con Hue Tap
 - Corrección de escenas
-- Corrección de cambio de color
-- Agregar imágenes de módulo
-- Soporte para más módulos
-- Además de la gestión de la temperatura de color
+- Corrección del desajuste de colores
+- Añadir imágenes de los módulos
+- Compatibilidad con más módulos
+- Incorporación de la gestión de la temperatura del color

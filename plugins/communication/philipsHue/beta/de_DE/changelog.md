@@ -1,219 +1,225 @@
-# Changelog Philips Hue
+# Änderungsprotokoll Philips Hue
 
-# Changelog Plugin Philips Hue
+# Änderungsprotokoll für das Philips Hue-Plugin
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 22.09.2024
+# 11/12/2026
 
-- Eine Warnung beim Starten des Daemons wurde behoben
-- Ein Problem mit NodeJS 20 wurde behoben
-- Warnung beheben
+- Behebung eines Fehlers 500 bei der Synchronisierung einer Lampe ohne Helligkeitswert
+- Sensoren: Unterdrückung von PHP-Warnungen und Aktualisierung von Befehlen mit einem leeren Wert, wenn die Brücke keine Daten sendet
+- Hinzufügen des Bildes des TRADFRI Driver 30W
 
-# 13.08.2024
+# 22/09/2024
 
-- Ein Fehler bei der Daemon-Statuserkennung wurde behoben
-- Verbesserte Steuerung zum Aktivieren/Deaktivieren von Sensoren
-- Verwaltung von Modulen mit dem gleichen Dienst mehrmals (z. B. Module mit doppelten Relaisausgängen))
-- Daemon-Optimierung
+- Behebung einer Warnmeldung beim Start des Daemons
+- Behebung eines Problems mit Node.js 20
+- Behebung einer Warnmeldung
 
-# 28.02.2024
+# 13/08/2024
+
+- Behebung eines Fehlers bei der Erkennung des Daemon-Status
+- Verbesserung der Befehle zum Ein- und Ausschalten der Sensoren
+- Verwaltung von Modulen mit mehreren Instanzen desselben Dienstes (z. B. Module mit zwei Relaisausgängen)
+- Optimierung des Daemons
+
+# 28/02/2024
 
 - Bessere Handhabung von Fällen, in denen zwei Szenen denselben Namen haben
-- Fehlendes Bild für Module hinzugefügt
+- Fehlende Bilder für die Module hinzufügen
 
-# 10.02.2024
+# 10/02/2024
 
-- Fehlerbehebungen
-
-# 02.07.2024
-
-- Es wurde ein Fehler behoben, der die Konfiguration der Steuerungen für Räume, Lampengruppen und Zonen während der Synchronisierung änderte
-
-# 25.01.2024
-
-- Verbessertes Übergangsmanagement
-
-# 24.01.2024
-
-- Es wurde ein Fehler behoben, der in bestimmten Fällen dazu führen konnte, dass doppelte Ereignisse auftraten.
-
-# 19.01.2024
-
-- Problemumgehung zur Behebung des Helligkeitsfehlers beim Einschalten von Hue apiv2
-
-# 17.01.2024
-
-- Wiederaufnahme der vorherigen Helligkeit während eines Einschaltvorgangs
-- Übergänge zu gruppierten Zonen, Räumen und Lichtern hinzugefügt
-- Komplette Überarbeitung der Auftragserstellung : Es ist keine Konfiguration erforderlich, damit Ihre Lampe über die richtigen Bedienelemente verfügt. Alles kommt von der Brücke
-- Alarmbefehl hinzugefügt
-- Wichtig : Für diejenigen, die über Sockets verfügen, liegt möglicherweise ein Synchronisierungsfehler vor. Sie müssen daher den Statusbefehl auf den Sockets löschen und die Synchronisierung neu starten
-
-# 16.01.2024
-
-- HUE-Produktabbildungen hinzugefügt (LTV001, LTA011, LTA009, 5047431P6, 929003479601))
-
-# 15.01.2024
-
-- Verbessertes Übergangsmanagement
-- LTC002 (Hue Ambiance Decke))
-
-# 10.01.2024
-
-- Unterstützung für Szenen in Zonen
-
-# 01.08.2024
-
-- Komplette Neufassung des Plugins zur Verwendung der hue 2.0 API
-- Zum Gehen ist eine Neusynchronisation erforderlich
-- WARNUNG : Für die Sensoren ändern sich die Befehle vollständig, sodass Sie Ihre Szenarien überprüfen müssen
-- Wichtig : Einige Befehle sind mit dieser neuen Version nicht mehr verfügbar, darunter Warnungen, Regenbogen und Animationen
-- Wichtig : Szenen sind jetzt vom Typ Aktion andere, also gibt es einen Befehl nicht Szene
-- SEHR WICHTIG : Nur die v2-Bridge ist kompatibel. Wenn Sie sich auf der v1-Bridge befinden, sollten Sie auf keinen Fall aktualisieren, da Philips Hue die v2-API nicht auf die v1-Bridge portiert hat.
-
-
-# 10.04.2021
-
-- Modul hinzufügen
-- Fehlerbehebungen
-
-# 16.06.2021
-
-- Adaptive_light an adaptive_lighting anpassen
-
-# 07.06.2021
-
-- Eine adaptive_light-Animation hinzufügen
-- Ein Problem beim Auffinden von Szenen auf der 2. Hue-Brücke wurde behoben
-
-# 15.03.2021
-
-- Zugabe der Hue White Bulb A67 E27 1600lm
-- Optimierungen und Fehlerbehebungen
-- Modernisierung der Schnittstelle
-- Bildoptimierung
-- Neuer Farbton-Dimmerschalter hinzugefügt
-- Hinzufügen des Smart Plug (Ein / Aus nur momentan keine Statusrückmeldung)
-
-# 11.12.2020
-
-- Korrektur eines CPU-Überlastungsfehlers beim Deaktivieren eines Sensors (der Dämon muss nach dem Update neu gestartet werden, um die Korrektur anzuwenden)
-
-# 25.06.2020
-
-- Unterstützung für mehrere Brücken (derzeit 2)
-
-# 05/11/2020
-
-- Hinzufügen einer Bestellung, um zu wissen, ob die Glühbirne erreichbar ist oder nicht
-
-# 01/02/2020
-
-- Bild für generische Glühbirnen hinzugefügt
-
-# 2019.10.10
-
-- Korrektur des Zurücksetzens des Lampenzustands auf 0, wenn er wieder eingeschaltet wird
-
-# 2019.09.23
-
-- Fehlerbehebungen
-- Optimisations
-
-# 2019.01.08
-
-- Unterstützung für Feller EDIZIOdue colore
-- Verbesserte Synchronisationsprotokolle
-
-# 24.04.2019
-
-- Fügen Sie eine Schaltfläche hinzu, um eine Bestellung zu löschen
-- Korrektur der Konfigurationen für die Ikea-Lampen (Vorsicht, sie müssen aus dem Jeedom entfernt werden und eine Synchronisation wiederholen)
-
-# 20.04.2019
-
-- Unterstützung für SML002
-- Unterstützung für Statusrückmeldungen von OSRAM SMART-Sockets (Aufmerksamkeit erfordert eine neue Aufnahme)
-
-# 17.01.2019
-
-- Zugabe der LTC016 Lampe
-- Fügen Sie auf der Geräteverwaltungsseite eine Synchronisierungsschaltfläche hinzu
-
-# 16.01.2019
-
-- Konfiguration von generischen Farb- und Nichtfarblichtern hinzugefügt
-- Unterstützung für Niko 4-Tasten
 - Fehlerbehebung
 
-# 2019.01.15
+# 07/02/2024
+
+- Behebung eines Fehlers, der bei der Synchronisierung die Konfiguration der Befehle für Räume, Lampengruppen und Zonen veränderte
+
+# 25/01/2024
+
+- Verbesserung des Übergangsmanagements
+
+# 24/01/2024
+
+- Behebung eines Fehlers, der in bestimmten Fällen dazu führen konnte, dass Ereignisse doppelt angezeigt wurden.
+
+# 19/01/2024
+
+- Workaround zur Behebung des Helligkeitsfehlers beim Einschalten von Hue API v2
+
+# 17/01/2024
+
+- Wiederherstellung der vorherigen Helligkeit beim Einschalten
+- Hinzufügen von Übergängen zu Zonen, Räumen und gruppierten Leuchten
+- Komplette Überarbeitung der Befehlserstellung: Es ist keine Konfiguration mehr erforderlich, damit Ihre Lampe die richtigen Befehle erhält – alles wird über die Bridge gesteuert.
+- Hinzufügen des Befehls „alerte“
+- WICHTIG: Bei Nutzern mit Steckdosen kann es zu einem Fehler bei der Synchronisierung kommen. Entfernen Sie daher bei den Steckdosen den Befehl „Status“ und starten Sie die Synchronisierung erneut.
+
+# 16/01/2024
+
+- Hinzufügen von Produktabbildungen für HUE-Produkte (LTV001, LTA011, LTA009, 5047431P6, 929003479601)
+
+# 15/01/2024
+
+- Verbesserung des Übergangsmanagements
+- LTC002 (Hue Ambiance Ceiling)
+
+# 10/01/2024
+
+- Unterstützung von Szenarien in Zonen
+
+# 08/01/2024
+
+- Komplette Neuprogrammierung des Plugins zur Nutzung der Hue 2.0-API
+- Muss neu synchronisiert werden, damit es funktioniert
+- ACHTUNG: Bei den Sensoren ändern sich die Befehle komplett, daher müssen Sie Ihre Szenarien überarbeiten.
+- WICHTIG: Bestimmte Befehle stehen in dieser neuen Version nicht mehr zur Verfügung, darunter Warnmeldungen, der Regenbogen und Animationen.
+- WICHTIG: Die Szenen gehören nun zum Typ „Action Other“, daher gibt es den Befehl „pas scene“.
+- SEHR WICHTIG: Nur die Bridge v2 ist kompatibel. Wenn Sie die Bridge v1 verwenden, dürfen Sie auf keinen Fall ein Update durchführen, da Philips Hue die API v2 nicht auf die Bridge v1 portiert hat.
+
+
+# 04/10/2021
+
+- Modul hinzufügen
+- Fehlerbehebung
+
+# 16/06/2021
+
+- Korrektur von „adaptive_light“ zu „adaptive_lighting“
+
+# 07/06/2021
+
+- Hinzufügen einer „adaptive_light“-Animation
+- Behebung eines Problems bei der Erkennung von Szenen auf der zweiten Hue-Brücke
+
+# 15/03/2021
+
+- Hue White Bulb A67 E27 1600 lm hinzugefügt
+- Optimierungen und Fehlerbehebungen
+- Modernisierung der Benutzeroberfläche
+- Bildoptimierung
+- Hinzufügen des neuen Hue-Dimmerschalters
+- Hinzufügen des Smart Plugs (derzeit nur Ein/Aus, keine Statusrückmeldung)
+
+# 11/12/2020
+
+- Behebung eines Fehlers, der beim Deaktivieren eines Sensors zu einer CPU-Überlastung führte (der Daemon muss nach dem Update neu gestartet werden, damit die Korrektur wirksam wird)
+
+# 25/06/2020
+
+- Unterstützung mehrerer Bridges (derzeit 2)
+
+# 11/05/2020
+
+- Hinzufügen eines Befehls, um festzustellen, ob die Glühbirne erreichbar ist oder nicht
+
+# 02/01/2020
+
+- Bild für generische Glühbirnen hinzufügen
+
+# 10/10/2019
+
+- Korrektur des Zurücksetzens des Lampenstatus auf 0 beim erneuten Einschalten
+
+# 23/09/2019
+
+- Fehlerbehebung
+- Optimierungen
+
+# 01/08/2019
+
+- Unterstützung für Feller EDIZIOdue colore
+- Verbesserung der Synchronisationsprotokolle
+
+# 24/04/2019
+
+- Hinzufügen einer Schaltfläche zum Löschen einer Bestellung
+- Korrektur der Konfigurationen für die Ikea-Glühbirnen (Achtung: Diese müssen aus Jeedom gelöscht und die Synchronisierung erneut durchgeführt werden)
+
+# 20/04/2019
+
+- Unterstützung für SML002
+- Unterstützung der Statusrückmeldung der OSRAM SMART-Steckdosen (Achtung: erfordert eine erneute Einbindung)
+
+# 17/01/2019
+
+- Hinzufügen der Lampe LTC016
+- Hinzufügen einer Schaltfläche zum Synchronisieren auf der Seite zur Geräteverwaltung
+
+# 16/01/2019
+
+- Hinzufügen von Konfigurationen für generische farbige und nicht farbige Leuchten
+- Unterstützung für Niko 4-Tasten-Schalter
+- Fehlerbehebung
+
+# 15/01/2019
 
 - Aktualisierung der Dokumentation
-- Korrektur eines Fehlers im Status der Schaltflächen beim Neustart der Bridge
-- Hinzufügen von Hue Lightstrip im Freien
+- Behebung eines Fehlers bezüglich des Zustands der Schaltflächen beim Neustart der Bridge
+- Hue Lightstrip Outdoor hinzufügen
 
-# 16.10.2008
+# 16/10/2018
 
-- Korrektur eines Fehlers bei der Anwesenheitsinversion für den Bewegungssensor (für die bereits erstellten muss das Kontrollkästchen "Inversion" in der Zeile des Befehls "Anwesenheit" aktiviert werden)
+- Behebung eines Fehlers bei der Umkehrung der Anwesenheitserkennung für den Bewegungssensor (bei bereits erstellten Einträgen muss das Kontrollkästchen „Umkehrung“ in der Zeile des Befehls „Anwesenheit“ aktiviert werden)
 
-# 10/12/2018
+# 12/10/2018
 
-- Es wurde ein Fehler im Status von Teilen (Ein / Aus) behoben, wenn keine farbige Lampe darin war
-- Zusatz RB 145
-- Zusatz LPT003
+- Behebung eines Fehlers beim Status von Räumen (eingeschaltet/ausgeschaltet), wenn sich darin keine farbige Lampe befindet
+- Ergänzung RB 145
+- Ergänzung LPT003
 
-# 07/09/2018
+# 09/07/2018
 
-- Hinzufügen des lebenden weißen Steckers
+- Hinzufügen des „Living White Plug“
 
-# 27.06.2008
+# 27/06/2018
 
-- Fehlerbehebungen (danke @ mixman68)
+- Fehlerbehebung (Danke an @mixman68)
 
-# 2018.05.31
+# 31/05/2018
 
--	LTC001 (Hue Ambiente Decke)
+-	LTC001 (Hue Ambiente Deckenleuchte)
 
-# 14.04.2008
+# 14/04/2018
 
-- Korrektur der Zeit der Sensorwerte
-- FLOALT Panel WS 30x90
-- TRADFRI Birne E14 WS Opal 400lm
--	TRADFRI E27 WS opal 980lm
--	TRADFRI E27 Farbe 600lm
+- Korrektur der Uhrzeit der Sensorwerte
+- FLOALT-Paneel WS 30x90
+- TRADFRI Glühbirne E14 WS opal 400 lm
+-	TRADFRI E27 WS Opal 980 lm
+-	TRADFRI E27, farbig, 600 lm
 
-# 23.02.2008
+# 23/02/2018
 
--	TRADFRI Birne E27 W opal 1000lm
--	TRADFRI Birne GU10 WS 400lm
--	TRADFRI Birne E27 Opal 1000lm
+-	TRADFRI Glühbirne E27 W, opal, 1000 lm
+-	TRADFRI GU10-Glühbirne WS 400 lm
+-	TRADFRI Glühbirne E27 opal 1000 lm
 
-# 21.01.2008
+# 21/01/2018
 
-- Wechseln Sie zum neuen Dokumentationssystem
+- Umstellung auf das neue Dokumentationssystem
 - Hinzufügung des Modells MWB001
-- Hinzufügen des Modells ltw010
-- Hinzufügung des OSRAM-Modells
-- Ergänzung der TRADFRI-Glühlampe GU10 W 400lm
+- Das Modell ltw010 wurde hinzugefügt
+- OSRAM-Modell hinzugefügt
+- Das Modell TRADFRI Glühbirne GU10 W 400 lm wurde hinzugefügt
 
-# 20.11.2017
+# 20/11/2017
 
 - Hinzufügung des Modells LCT015
 
-# 28.03.2017
+# 28/03/2017
 
-- Hinzufügen von Sonnenauf- und -untergangsanimationen (Vorsicht)
-    Lampen sind nicht unbedingt kompatibel)
+- Hinzufügen von Sonnenauf- und -untergangsanimationen (Achtung: alle
+(Lampen sind nicht unbedingt kompatibel)
 
-# 21.01.2017
+# 21/01/2017
 
-- Farbton Bewegungsunterstützung
-- Unterstützung für Farbtonabgriffe
-- Korrektur von Szenen
-- Farbverschiebungskorrektur
-- Modulbilder hinzufügen
-- Unterstützung für weitere Module
-- Hinzufügen eines Farbtemperaturmanagements
+- Unterstützung für Hue Motion
+- Unterstützung für den Hue Tap
+- Anpassung der Szenen
+- Korrektur der Farbverschiebung
+- Hinzufügen von Bildern der Module
+- Unterstützung weiterer Module
+- Einführung der Farbtemperaturregelung

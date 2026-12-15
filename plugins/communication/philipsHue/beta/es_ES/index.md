@@ -1,34 +1,34 @@
-# Complemento Philips Hue
+# Complemento de Philips Hue
 
-# Description
+# Descripción
 
-Este complemento le permitirá integrar su ecosistema Philips Hue en Jeedom. El complemento ofrece la posibilidad de conducir hasta 2 puentes Philips Hue simultáneamente.
+Este complemento te permitirá integrar tu ecosistema Philips Hue en Jeedom. El complemento ofrece la posibilidad de controlar hasta dos puentes Philips Hue simultáneamente.
 
-# Configuration
+# Configuración
 
-## Configuración del plugin
+## Configuración del complemento
 
-Como cualquier complemento de Jeedom, el complemento **Philips Hue** debe activarse después de la instalación.
+Al igual que cualquier plugin de Jeedom, el plugin **Philips Hue** debe activarse tras su instalación.
 
-Una vez que se activa el complemento, deberá ingresar la dirección IP en la que se puede acceder a su puente Philips Hue. Normalmente, el complemento debería pedirle que presione el botón de puente durante la primera sincronización.
+Una vez activado el complemento, tendrás que introducir la dirección IP en la que se puede acceder a tu puente Philips Hue. Normalmente, el complemento debería pedirte que pulses el botón del puente durante la primera sincronización.
 
->**TRUCO**
+>**CONSEJO**
 >
->Puede ingresar hasta 2 puentes Philips Hue que podrán comunicarse con Jeedom simultáneamente.
+>Puedes configurar hasta 2 puentes Philips Hue que podrán comunicarse con Jeedom simultáneamente.
 
-El complemento **Philips Hue** utiliza su propio demonio para mantenerse en contacto constante con los puentes Philips Hue. Puede verificar el estado en la página de configuración del complemento.
+El complemento **Philips Hue** utiliza su propio demonio para mantenerse en contacto constante con el puente o los puentes de Philips Hue. Puedes comprobar su estado en la página de configuración del complemento.
 
 
-## Compatibilité
+## Compatibilidad
 
-Todos los módulos compatibles con el puente Hue son compatibles con el complemento Jeedom. 
+Todos los módulos compatibles con el puente Hue son compatibles con el complemento de Jeedom.
 
-## Configuración del equipo
+## Configuración de los dispositivos
 
-Para acceder a los diferentes equipos **Philips Hue**, ir al menú **Complementos → Comunicación → Philips Hue**.
+Para acceder a los distintos dispositivos **Philips Hue**, ve al menú **Plugins → Comunicación → Philips Hue**.
 
-# Transition
+# Transición
 
-Un pequeño comando peculiar que está diseñado para usarse en un escenario. Permite definir la duración en segundos de la transición entre el estado actual y el siguiente comando.
+Un comando un poco especial, diseñado para utilizarse en un escenario. Permite definir la duración, en segundos, de la transición entre el estado actual y el siguiente comando.
 
-Por ejemplo, por la mañana, es posible que desee simular el amanecer en 3 minutos. En su escenario, solo tiene que llamar al comando de transición con ``180`` en el parámetro, luego llame al comando de color al color deseado.
+Por ejemplo, por la mañana quizá quieras simular la salida del sol en 3 minutos. En tu escenario, solo tienes que llamar al comando «transition» con ``180`` como parámetro y, a continuación, ejecutar el comando de color para seleccionar el color deseado.

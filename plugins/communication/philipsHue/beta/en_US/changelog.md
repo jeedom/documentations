@@ -1,219 +1,225 @@
-# Changelog Philips Hue
+# Philips Hue Changelog
 
-# Changelog plugin Philips Hue
+# Philips Hue plugin Changelog
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
-# 09/22/2024
+# 11/12/2026
 
-- Fixed warning when starting the daemon
-- Fixed an issue with nodejs 20
+- Fixed a 500 error that occurred when synchronizing a light without a brightness value
+- Sensors: Removal of PHP warnings and command updates with an empty value when the bridge does not send the data
+- Added image of the TRADFRI Driver 30W
+
+# 22/09/2024
+
+- Fixed a warning that occurred when starting the daemon
+- Fixed an issue with Node.js 20
 - Warning correction
 
-# 08/13/2024
+# 13/08/2024
 
-- Fixed bug on daemon state detection
-- Improved sensor enable/disable controls
-- Management of modules with multiple times the same service (such as modules with dual relay outputs)
+- Fixed a bug related to detecting the daemon's status
+- Improvements to sensor activation/deactivation commands
+- Managing modules with multiple instances of the same service (such as modules with dual relay outputs)
 - Daemon Optimization
 
-# 02/28/2024
+# 28/02/2024
 
-- Better handling of cases where two scenes have the same name
-- Added missing image for modules
+- Improved handling of cases where two scenes have the same name
+- Added missing images for the modules
 
-# 02/10/2024
+# 10/02/2024
 
-- Bugfix
+- Bug fixes
 
-# 02/07/2024
+# 07/02/2024
 
-- Fixed a bug that changed the configuration of controls for rooms, lamp groups and zones during synchronization
+- Fixed a bug that changed the configuration of commands for rooms, light groups, and zones during synchronization
 
-# 01/25/2024
+# 25/01/2024
 
-- Improved transition management
+- Improving transition management
 
-# 01/24/2024
+# 24/01/2024
 
-- Fixed a bug which in certain cases could cause duplicate events to occur.
+- Fixed a bug that, in certain cases, could cause events to be duplicated.
 
-# 01/19/2024
+# 19/01/2024
 
-- Workaround to correct the brightness bug when switching on Hue apiv2
+- Workaround to fix the brightness bug when enabling Hue's API v2
 
-# 01/17/2024
+# 17/01/2024
 
-- Resumption of the previous brightness during an on
-- Added transitions to grouped zones, rooms and lights
-- Complete overhaul of order creation : no need to have a configuration so that your lamp has the right controls, everything comes from the bridge
-- Added alert command
-- Important : for those who have sockets it is possible that you have a synchronization error, you must therefore delete the status command on the sockets and restart the synchronization
+- Restores the previous brightness level when turned on
+- Adding transitions to zones, rooms, and grouped lights
+- Complete overhaul of command creation: you no longer need to configure your lamp to have the right commands—everything comes from the bridge
+- Add the "alert" command
+- IMPORTANT: For those with smart plugs, you may encounter a synchronization error. To resolve this, remove the "status" command from the smart plugs and restart synchronization.
 
-# 01/16/2024
+# 16/01/2024
 
-- Added HUE product illustrations (LTV001, LTA011, LTA009, 5047431P6, 929003479601)
+- Added product images for HUE (LTV001, LTA011, LTA009, 5047431P6, 929003479601)
 
-# 01/15/2024
+# 15/01/2024
 
 - Improved transition management
 - LTC002 (Hue Ambiance Ceiling)
 
-# 01/10/2024
+# 10/01/2024
 
-- Support for scenes on zones
+- Support for scenes in zones
 
-# 01/08/2024
+# 08/01/2024
 
-- Complete rewrite of the plugin to use the hue 2.0 api
-- Requires resynchronization to walk
-- WARNING : For the sensors the commands change completely so you have to review your scenarios
-- Important : certain commands will no longer be available with this new version, including alerts, the rainbow and animations
-- Important : Scenes are now of type action other, so there is a command not scene
-- VERY IMPORTANT : Only the v2 bridge is compatible, if you are on the v1 bridge then you should definitely not update because Philips Hue has not ported the v2 API to the v1 bridge.
+- Complete rewrite of the plugin to use the Hue 2.0 API
+- Requires resynchronization to work
+- ATTENTION: The commands for the sensors have changed completely, so you'll need to review your scenarios.
+- IMPORTANT: Certain commands will no longer be available in this new version, including alerts, the rainbow effect, and animations.
+- IMPORTANT: Scenes are now of the "other" action type, so there is a "not scene" command
+- VERY IMPORTANT: Only the v2 bridge is compatible. If you are using the v1 bridge, do not update under any circumstances, as Philips Hue has not ported the v2 API to the v1 bridge.
 
 
 # 04/10/2021
 
-- Adding module
-- Bugfix
+- Add a module
+- Bug fixes
 
-# 06/16/2021
+# 16/06/2021
 
-- Fix adaptive_light to adaptive_lighting
+- Corrected "adaptive_light" to "adaptive_lighting"
 
-# 06/07/2021
+# 07/06/2021
 
 - Adding an adaptive_light animation
-- Fixed a problem with the discovery of scenes on the 2nd Hue bridge
+- Fixed an issue with scene discovery on the second Hue bridge
 
-# 03/15/2021
+# 15/03/2021
 
-- Addition of the Hue White Bulb A67 E27 1600lm
+- Added the Hue White Bulb A67 E27 1600lm
 - Optimizations and bug fixes
-- Modernization of the interface
+- Interface Upgrade
 - Image optimization
-- Added new hue Dimmer Switch
-- Addition of the smart plug (on / off only no status feedback for the moment)
+- Adding the new Hue Dimmer Switch
+- Added the smart plug (on/off only; no status feedback at this time)
 
-# 12/11/2020
+# 11/12/2020
 
-- Correction of a CPU overload fault when deactivating a sensor (the daemon must be restarted following the update to apply the correction)
+- Fixed a CPU overload issue that occurred when disabling a sensor (you must restart the daemon after the update to apply the fix)
 
-# 06/25/2020
+# 25/06/2020
 
-- Support for multiple bridges (2 at the moment)
+- Support for multiple bridges (2 at this time)
 
-# 05/11/2020
+# 11/05/2020
 
-- Addition of an order to know if the bulb is reachable or not
+- Added a command to check whether the light bulb is reachable or not
 
-# 01/02/2020
+# 02/01/2020
 
-- Added image for generic bulbs
+- Added images for generic light bulbs
 
 # 10/10/2019
 
-- Correction of resetting the lamp state to 0 when it is turned back on
+- Fixed an issue where the lamp's status was reset to 0 when it was turned back on
 
-# 09/23/2019
+# 23/09/2019
 
-- Bugfix
-- Optimisations
+- Bug fixes
+- Optimizations
 
-# 08/01/2019
+# 01/08/2019
 
-- Support for Feller EDIZIOdue colore
-- Improved synchronization logs
+- Support for the Feller EDIZIOdue colore
+- Improvements to synchronization logs
 
-# 04/24/2019
+# 24/04/2019
 
-- Add a button to delete an order
-- Correction of the configurations for the Ikea bulbs (be careful, they must be removed from jeedom and redo a synchronization)
+- Add a button to delete a command
+- Fixing configurations for IKEA light bulbs (note: you must remove them from Jeedom and resync)
 
-# 04/20/2019
+# 20/04/2019
 
-- Support for SML002
-- Support for status feedback from OSRAM SMART sockets (attention requires a new inclusion)
+- Support for the SML002
+- Support for status feedback from OSRAM SMART outlets (note: requires re-adding the device)
 
-# 01/17/2019
+# 17/01/2019
 
-- Addition of LTC016 lamp
-- Add a synchronization button on the equipment management page
+- Adding the LTC016 lamp
+- Added a synchronization button to the device management page
 
-# 01/16/2019
+# 16/01/2019
 
-- Added configuration of generic color and non-color lights
-- Support for Niko 4 buttons
+- Added configuration for generic colored and non-colored lights
+- Support for Niko 4-button switches
 - Bug fix
 
-# 01/15/2019
+# 15/01/2019
 
-- Documentation update
-- Correction of a bug on the state of the buttons when restarting the bridge
-- Adding Hue lightstrip outdoor
+- Documentation Update
+- Fixed a bug related to button states when restarting the bridge
+- Add Hue Outdoor Light Strip
 
-# 10/16/2018
+# 16/10/2018
 
-- Correction of a bug on the presence inversion for the motion sensor (for those already created, it will be necessary to check the inversion box on the line of the Presence command)
+- Fixed a bug related to presence inversion for the motion sensor (for those already created, you'll need to check the inversion box on the "Presence" command line)
 
-# 10/12/2018
+# 12/10/2018
 
-- Fixed a bug on the status of parts (on / off) if there is no colored lamp in it
-- Addition RB 145
-- Addition LPT003
+- Fixed a bug related to room status (on/off) when there are no colored lights in the room
+- Add RB 145
+- Add LPT003
 
-# 07/09/2018
+# 09/07/2018
 
-- Adding the living white plug
+- Adding the Living White Plug
 
-# 06/27/2018
+# 27/06/2018
 
-- Bug fixes (thanks @ mixman68)
+- Bug fixes (thanks @mixman68)
 
-# 05/31/2018
+# 31/05/2018
 
--	LTC001 (Hue ambiance ceiling)
+-	LTC001 (Hue Ambiance Ceiling)
 
-# 04/14/2018
+# 14/04/2018
 
-- Correction of the time of the sensor values
-- FLOALT panel WS 30x90
-- TRADFRI bulb E14 WS opal 400lm
--	TRADFRI E27 WS opal 980lm
--	TRADFRI E27 color 600lm
+- Correcting the time of sensor readings
+- FLOALT WS 30x90 Panel
+- TRADFRI E14 WS Opal Bulb, 400 lm
+-	TRADFRI E27 WS Opal 980 lm
+-	TRADFRI E27 Color 600 lm
 
-# 02/23/2018
+# 23/02/2018
 
--	TRADFRI bulb E27 W opal 1000lm
--	TRADFRI bulb GU10 WS 400lm
--	TRADFRI bulb E27 opal 1000lm
+-	TRADFRI E27 W Opal Bulb, 1000 lm
+-	TRADFRI GU10 WS 400 lm Bulb
+-	TRADFRI E27 Opal Bulb, 1000 lm
 
-# 01/21/2018
+# 21/01/2018
 
-- Switch to the new documentation system
-- Addition of model MWB001
-- Adding the ltw010 model
-- Addition of the OSRAM model
-- Addition of the TRADFRI bulb GU10 W 400lm model
+- Transition to the new documentation system
+- Added model MWB001
+- Added the ltw010 model
+- Added the OSRAM model
+- Added the TRADFRI GU10 W 400lm bulb model
 
-# 11/20/2017
+# 20/11/2017
 
-- Addition of model LCT015
+- Addition of the LCT015 model
 
-# 03/28/2017
+# 28/03/2017
 
-- Addition of sunrise and sunset animations (be careful all
-    lamps are not necessarily compatible)
+- Added sunrise and sunset animations (note: all
+(Lamps may not necessarily be compatible.)
 
-# 01/21/2017
+# 21/01/2017
 
-- Hue motion support
-- Hue tap support
-- Correction of scenes
-- Color shift correction
-- Adding module images
+- Support for Hue Motion
+- Support for Hue Tap
+- Editing scenes
+- Color Offset Correction
+- Adding images of the modules
 - Support for more modules
-- Addition of color temperature management
+- Added color temperature control
