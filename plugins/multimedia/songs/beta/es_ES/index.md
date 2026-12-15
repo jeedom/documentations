@@ -1,19 +1,19 @@
-# Plugin de sonido
+# Complemento de sonido
 
-Este complemento permite interceptar ciertas solicitudes de TTS (pasando por el Tedom Jeedom y solo este) y reemplazarlo con el sonido de su elección.
+Este complemento permite interceptar determinadas solicitudes de TTS (que pasan por el TTS de Jeedom y solo por este) y sustituirlas por el sonido que elijas.
 
-# Configuration
+# Configuración
 
-Este complemento no requiere ninguna configuración particular.
+Este complemento no requiere ninguna configuración especial.
 
-# Añadiendo sonido
+# Incorporación de sonido
 
-Solo tienes que en Complementos → Multimedia → Sonidos para hacer clic **Añadir** después :
+Solo tienes que ir a Plugins → Multimedia → Sonidos, hacer clic en **Añadir** y, a continuación:
 
-- **Nombre del sonido** : nombre de sonido para una fácil recuperación.
-- **Identificación* : identificador de sonido, es recomendable poner solo letras o números aquí. Este identificador debe usarse en la solicitud TTS.
-- **Suena** : Envíe el sonido para reproducir (la extensión del archivo debe estar en ``mp3``, 50 MB máximo).
+- **Nombre del sonido**: nombre del sonido para poder encontrarlo fácilmente.
+- **ID*: identificador del sonido; se recomienda introducir aquí solo letras o números. Este identificador es el que habrá que utilizar en la solicitud TTS.
+- **Sonidos**: Envía el sonido que se va a reproducir (la extensión del archivo debe ser ``mp3``, 50 MB como máximo).
 
-# Utilisation
+# Uso
 
-Una vez que se agrega su sonido, puede poner el mensaje TTS ``#id#`` *(id siendo el identificador del sonido creado previamente)*.
+Una vez que hayas añadido el sonido, puedes incluirlo en el mensaje TTS ``#id#`` *(siendo «id» el identificador del sonido creado anteriormente)*.

@@ -1,19 +1,19 @@
 # Sound Plugin
 
-This plugin makes it possible to intercept certain TTS requests (passing through the Tedom jeedom and only this one) and to replace it with the sound of your choice.
+This plugin allows you to intercept certain TTS requests (those routed through the Jeedom TTS service and only that one) and replace them with the sound of your choice.
 
-# Configuration
+# Setup
 
-This plugin does not require any particular configuration.
+This plugin does not require any special configuration.
 
 # Adding sound
 
-You just have to in Plugins → Multimedia → Sounds to click on **Add** then :
+Simply go to Plugins → Multimedia → Sounds, click **Add**, and then:
 
-- **Sound name** : sound name for easy retrieval.
-- **Id* : sound identifier, it is advisable to put only letters or numbers here. This identifier should be used in the TTS request.
-- **Sounds** : Send the sound to play (the file extension must be in ``mp3``, 50MB maximum).
+- **Sound Name**: Name the sound so you can find it easily.
+- **ID*: sound identifier; it is recommended that you use only letters or numbers here. This is the identifier you will need to use in the TTS request.
+- **Sounds**: Send the sound to play (the file extension must be ``mp3``, 50 MB maximum).
 
-# Utilisation
+# Usage
 
-Once your sound is added, you can put in the TTS message ``#id#`` *(id being the identifier of the sound created previously)*.
+Once you've added your audio, you can include it in the TTS message ``#id#`` *(where id is the identifier of the sound created earlier)*.

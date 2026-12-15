@@ -1,25 +1,25 @@
-# Changelog Sounds and TTS
+# Changelog: Sounds and TTS
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
-# 01/08/2024
+# 08/01/2024
 
-- Preparing for jeedom 4.4
+- Preparing for Jeedom 4.4
 
-# 04/06/2021
+# 06/04/2021
 
-- [BETA] Possibility of using the plugin for TTS (based on the google service, following the update of the plugin it is configured in the Jeedom cofniguration). Attention limited to 2 new TTS per day.
+- [BETA] You can use the plugin for TTS (based on Google's service; following the plugin update, this can be configured in the Jeedom settings). Please note: limited to 2 new TTS requests per day.
 
 # 24/11/2020
 
-- Addition of the tag "V4 compatibility"
+- Added the "V4 Compatibility" tag
 
-# 12/16/2019
+# 16/12/2019
 
-- Prohibition to put a number in sound name
+- Prohibition on using a number as a name
 
-# 10/16/2019
+# 16/10/2019
 
-- Bugfix
+- Bug fixes

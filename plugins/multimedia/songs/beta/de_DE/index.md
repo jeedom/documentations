@@ -1,19 +1,19 @@
-# Sound Plugin
+# Sound-Plugin
 
-Dieses Plugin ermöglicht es, bestimmte TTS-Anfragen (die durch das Tedom Jeedom und nur dieses gehen) abzufangen und durch den Sound Ihrer Wahl zu ersetzen.
+Mit diesem Plugin können Sie bestimmte TTS-Anfragen (die über den Jeedom-TTS-Dienst laufen und ausschließlich über diesen) abfangen und durch eine Audiodatei Ihrer Wahl ersetzen.
 
-# Configuration
+# Konfiguration
 
-Dieses Plugin erfordert keine bestimmte Konfiguration.
+Dieses Plugin erfordert keine besondere Konfiguration.
 
-# Sound hinzufügen
+# Ton hinzufügen
 
-Sie müssen nur in Plugins → Multimedia → Sounds klicken **Einfügen** dann :
+Gehen Sie einfach unter „Plugins“ → „Multimedia“ → „Sounds“ auf **Hinzufügen** und dann:
 
-- **Soundname** : Soundname zum einfachen Abrufen.
-- **Identifikation* : Tonkennung, es ist ratsam, hier nur Buchstaben oder Zahlen zu setzen. Diese Kennung sollte in der TTS-Anforderung verwendet werden.
-- **Klingt** : Senden Sie den Sound zur Wiedergabe (die Dateierweiterung muss in sein ``mp3``, Maximal 50 MB).
+- **Name der Audiodatei**: Name der Audiodatei, damit man sie leicht wiederfinden kann.
+- **ID*: Kennung des Sounds; es wird empfohlen, hier nur Buchstaben oder Zahlen einzugeben. Diese Kennung muss in der TTS-Anfrage verwendet werden.
+- **Töne**: Den abzuspielenden Ton senden (die Dateiendung muss ``mp3``(maximal 50 MB).
 
-# Utilisation
+# Verwendung
 
-Sobald Ihr Sound hinzugefügt wurde, können Sie die TTS-Nachricht eingeben ``#id#`` *(id ist die Kennung des zuvor erstellten Sounds)*.
+Sobald Sie Ihren Ton hinzugefügt haben, können Sie ihn in die TTS-Nachricht einfügen ``#id#`` *(wobei „id“ die Kennung des zuvor erstellten Sounds ist)*.
