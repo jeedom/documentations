@@ -1,166 +1,171 @@
-# Changelog Alexa
+# Alexa Changelog
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
-- 
+# 24/07/2026
+
+- Fixed a bug related to the reversal of the shutters
+- Bug fixes
+- Added garage door (thanks @ripleyXLR8)
+
 
 # 06/11/2024
 
-- Fixed an issue with PHP8
+- Fixed an issue with PHP 8
 
-# 09/23/2024
+# 23/09/2024
 
-- Fixed a bug on jeedom 4.4
-- Please note the plugin is only jeedom 4 compatible.4 or more
-- Fixed a warning on the taAutosize function
+- Bug fix in Jeedom 4.4
+- Please note: This plugin is only compatible with Jeedom 4.4 or later.
+- Fixed a warning related to the taAutosize function
 
-# 01/15/2024
+# 15/01/2024
 
-- Preparing for jeedom 4.4
+- Preparing for Jeedom 4.4
 
 # 25/10/2022
 
-- Bugfix
+- Bug fixes
 
 # 02/06/2022
 
-- Optimization of the api key rotation process
+- Optimization of the API key rotation process
 
-# 09/27/2021
+# 27/09/2021
 
-- Possibility to prohibit any request from Alexa based on a condition
-- Addition of new types
-- Improved lock type"
+- Option to block any Alexa request based on a condition
+- Adding new types
+- "Lock" type improvement
 
-# 04/21/2021
+# 21/04/2021
 
-- Fixed a bug on modes
+- Fixed a bug related to modes
 
-# 04/08/2021
+# 08/04/2021
 
-- Fixed a bug on the thermostat
+- Bug fix for the thermostat
 
-# 04/07/2021
+# 07/04/2021
 
-- Fixed a bug on devices using Controller Mode 
-- Fixed a bug on the display of NOK equipment
+- Fixed a bug affecting devices using Controller Mode
+- Fixed a bug related to the display of NOK devices
 
-# 04/06/2021
+# 06/04/2021
 
-- Redesign of the plugin
-- Addition of new type
+- Plugin redesign
+- Add a new type
 
->**Important**
+>**IMPORTANT**
 >
->Following the update, you must redo an equipment detection from Alexa (remember to check the configuration page of the equipment sent to Alexa that the types are correct, there are things to adapt following the update)
+>After the update, you’ll need to rescan your devices via Alexa (be sure to check the configuration page for the devices you’re sending to Alexa to make sure the device types are correct; some adjustments are needed following the update)
 
 
 # 08/11/2020
 
-- Fixed a bug on scenes when renaming an order / equipment / item
+- Fixed a bug related to scenes when renaming a command, device, or object
 
 # 03/11/2020
 
-- Possibility to choose the thermostat mode (only with a thermostat from the jeedom thermostat plugin and if the modes are called heat, cool, off, auto, eco)
-- Possibility of activating the automatic rotation of the API key
-- Bugfix
+- Option to select the thermostat mode (only with a thermostat from the Jeedom thermostat plugin and if the modes are named "heat," "cool," "off," "auto," or "eco")
+- Option to enable automatic rotation of the API key
+- Bug fixes
 
-# 04/30/2020
+# 30/04/2020
 
-- Correction of a problem with the shutter descent control
+- Fixed an issue with the shutter-lowering command
 
-# 04/28/2020
+# 28/04/2020
 
-- Fixed a problem with lighting the lamps
-- Improved shutter support
-- Improved interface
-- Modes are now handled
+- Fixed an issue with turning on the lights
+- Improved support for shutters
+- Interface Improvements
+- Support for devices of the mode type
 
-# 01/23/2020
+# 23/01/2020
 
-- Correction of concerns about equipment discovery
+- Fixed issues with device discovery
 
-# 01/20/2020
+# 20/01/2020
 
-- Preparing for synchronization support without cache
+- Preparing the cache-free synchronization backend
 
-# 12/30/2019
+# 30/12/2019
 
-- Correction of a bug on thermostats
+- Bug fix for thermostats
 
-# 12/13/2019
+# 13/12/2019
 
-- Correction of an icon problem
+- Fixed an icon issue
 
-# 12/11/2019
+# 11/12/2019
 
-- Documentation update
+- Documentation Update
 
-# 12/02/2019
+# 02/12/2019
 
-- Bug correction on the management of multiple generic type of type state
+- Bug fix related to handling multiple generic types of the "state" type
 
-# 10/15/2019
+# 15/10/2019
 
-- Automatic sending of information to the market when installing the plugin
+- Automatically send information to the marketplace when the plugin is installed
 
-# 06/23/2019
+# 23/06/2019
 
-- Updating the doc
-- Improved shutter support
-- Possibility to reverse the direction of the flaps
+- Documentation Update
+- Improved support for shutters
+- Option to reverse the direction of the shutters
 
-# 06/05/2019
+# 05/06/2019
 
 - Bug fix
-- Possibility of having information on the generic type required when clicking on the NOK label
+- Option to view information about the required generic types when clicking on the NOK label
 
-# 06/03/2019
+# 03/06/2019
 
-- Updating the doc
-- Addition of information and a link to the Voice Assistant service
+- Documentation Update
+- Added information and a link to the Voice Assistant service
 
-# 05/31/2019
+# 31/05/2019
 
 - Shutter support
-- Support of sensors (movement, contact, temperature)
-- Bugfix
-- Important : from 01/06/2019 the voice services become chargeable, you can see your status on your profile page on the market, tab my services
+- Support for sensors (motion, contact, temperature)
+- Bug fixes
+- IMPORTANT: Starting June 1, 2019, voice services will be subject to a fee. You can check your status on your profile page in the Market, under the "My Services" tab.
 
-# 04/24/2019
+# 24/04/2019
 
-- New device synchronization method
+- New method for synchronizing devices
 
-# 11/02/2018
+# 02/11/2018
 
-- Updating the doc
+- Documentation Update
 
-# 10/25/2018
+# 25/10/2018
 
-- Correction of a bug on the panes
-- Updating the doc
+- Bug fix for the shutters
+- Documentation Update
 
 # 10/10/2018
 
-- Updating the doc
+- Documentation Update
 
-# 10/09/2018
+# 09/10/2018
 
-- Correction of many bugs on status returns (light, outlet, temperature, thermostat...)
+- Fixed numerous bugs related to status feedback (lights, outlets, temperature, thermostats, etc.)
 
-# 10/08/2018
+# 08/10/2018
 
-- Bug correction on sockets, shutters...
+- Bug fixes for outlets, shutters, etc.
 
-# 10/05/2018
+# 05/10/2018
 
-- Improved management of equipment names
-- Possibility to nick a device
-- Correction of a bug indicating a server problem
+- Improvements to device name management
+- Option to assign a nickname to a device
+- Fixed a bug indicating a server issue
 
-# 10/04/2018
+# 04/10/2018
 
-- Correction of a bug when sending the configuration
-- Correction of a bug during the temperature request
+- Fixed a bug that occurred when sending the configuration
+- Fixed a bug that occurred when requesting the temperature

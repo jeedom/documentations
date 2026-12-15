@@ -1,166 +1,171 @@
-# Changelog Alexa
+# Änderungsprotokoll Alexa
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-- 
+# 24/07/2026
 
-# 11.06.2024
+- Behebung eines Fehlers bei der Umkehrung der Rollläden
+- Fehlerbehebung
+- Garagentor hinzugefügt (danke @ripleyXLR8)
 
-- Ein Problem mit PHP8 wurde behoben
 
-# 23.09.2024
+# 06/11/2024
 
-- Ein Fehler in Jeedom 4.4 wurde behoben
-- Bitte beachten Sie, dass das Plugin nur mit Jeedom 4 kompatibel ist.4 oder mehr
-- Eine Warnung zur taAutosize-Funktion wurde behoben
+- Behebung eines Problems mit PHP 8
 
-# 15.01.2024
+# 23/09/2024
+
+- Behebung eines Fehlers in Jeedom 4.4
+- Bitte beachten Sie, dass das Plugin nur mit Jeedom 4.4 oder höher kompatibel ist.
+- Behebung einer Warnmeldung bezüglich der Funktion „taAutosize“
+
+# 15/01/2024
 
 - Vorbereitung auf Jeedom 4.4
 
-# 25.10.2022
+# 25/10/2022
 
-- Fehlerbehebungen
+- Fehlerbehebung
 
-# 02.06.2022
+# 02/06/2022
 
-- Optimierung des API-Schlüsselrotationsprozesses
+- Optimierung des Drehvorgangs des API-Schlüssels
 
-# 27.09.2021
+# 27/09/2021
 
-- Möglichkeit, jede Anfrage von Alexa basierend auf einer Bedingung zu verbieten
-- Aufnahme neuer Typen
-- Verbesserter Schlosstyp"
+- Möglichkeit, alle Alexa-Anfragen unter bestimmten Bedingungen zu blockieren
+- Hinzufügen neuer Typen
+- Verbesserung des „Schloss“-Typs
 
-# 21.04.2021
+# 21/04/2021
 
-- Ein Fehler in den Modi wurde behoben
+- Behebung eines Fehlers in den Modi
 
-# 04.08.2021
+# 08/04/2021
 
-- Ein Fehler am Thermostat wurde behoben
+- Behebung eines Fehlers beim Thermostat
 
-# 04/07/2021
+# 07/04/2021
 
-- Ein Fehler auf Geräten, die den Controller-Modus verwenden, wurde behoben 
-- Ein Fehler in der Anzeige von NOK-Geräten wurde behoben
+- Behebung eines Fehlers bei Geräten, die den Controller-Modus verwenden
+- Behebung eines Fehlers bei der Anzeige von NOK-Geräten
 
-# 04/06/2021
+# 06/04/2021
 
-- Neugestaltung des Plugins
-- Hinzufügung eines neuen Typs
+- Überarbeitung des Plugins
+- Neuen Typ hinzufügen
 
->**Wichtig**
+>**WICHTIG**
 >
->Nach dem Update müssen Sie eine Geräteerkennung von Alexa wiederholen (denken Sie daran, auf der Konfigurationsseite des an Alexa gesendeten Geräts zu überprüfen, ob die Typen korrekt sind. Nach dem Update müssen einige Anpassungen vorgenommen werden)
+>Nach dem Update muss die Erkennung der Geräte über Alexa erneut durchgeführt werden (denken Sie bitte daran, auf der Konfigurationsseite der an Alexa zu übertragenden Geräte zu überprüfen, ob die Typen korrekt sind; nach dem Update müssen einige Anpassungen vorgenommen werden).
 
 
 # 08/11/2020
 
-- Ein Fehler in Szenen beim Umbenennen einer Bestellung / Ausrüstung / eines Artikels wurde behoben
+- Behebung eines Fehlers bei Szenen beim Umbenennen eines Befehls, Geräts oder Objekts
 
 # 03/11/2020
 
-- Möglichkeit, den Thermostatmodus zu wählen (nur mit einem Thermostat aus dem Jeedom-Thermostat-Plugin und wenn die Modi Wärme, Kühlen, Aus, Auto, Öko heißen)
-- Möglichkeit der Aktivierung der automatischen Drehung des API-Schlüssels
-- Fehlerbehebungen
+- Möglichkeit, den Modus des Thermostats auszuwählen (nur bei einem Thermostat aus dem Jeedom-Thermostat-Plugin und sofern die Modi „heat“, „cool“, „off“, „auto“ und „eco“ heißen)
+- Möglichkeit, die automatische Drehung des API-Schlüssels zu aktivieren
+- Fehlerbehebung
 
-# 30.04.2020
+# 30/04/2020
 
-- Behebung eines Problems mit der Verschlussabstiegssteuerung
+- Behebung eines Problems bei der Steuerung des Herunterfahrens der Rollläden
 
-# 28.04.2020
+# 28/04/2020
 
-- Ein Problem mit dem Anzünden der Lampen wurde behoben
-- Verbesserte Verschlussunterstützung
-- Verbesserte Oberfläche
-- Unterstützung für Modeausrüstung
+- Behebung eines Problems beim Einschalten der Lampen
+- Verbesserung der Rollladenhalterung
+- Verbesserung der Benutzeroberfläche
+- Unterstützung von Geräten vom Typ „Mode“
 
-# 23.01.2020
+# 23/01/2020
 
-- Korrektur von Bedenken hinsichtlich der Entdeckung von Geräten
+- Behebung von Problemen bei der Erkennung von Geräten
 
-# 20.01.2020
+# 20/01/2020
 
-- Vorbereiten der Synchronisierungsunterstützung ohne Cache
+- Vorbereitung der Unterstützung für die Synchronisation ohne Cache
 
-# 2019.12.30
+# 30/12/2019
 
-- Korrektur eines Fehlers an Thermostaten
+- Behebung eines Fehlers bei den Thermostaten
 
-# 13.12.2019
+# 13/12/2019
 
-- Korrektur eines Symbolproblems
+- Behebung eines Problems mit dem Symbol
 
-# 12/11/2019
+# 11/12/2019
 
 - Aktualisierung der Dokumentation
 
-# 12/02/2019
+# 02/12/2019
 
-- Fehlerkorrektur bei der Verwaltung mehrerer generischer Typstatusarten
+- Behebung eines Fehlers bei der Verwaltung mehrerer generischer Typen vom Typ „Status“
 
-# 15.10.2019
+# 15/10/2019
 
-- Automatisches Senden von Informationen an den Markt bei der Installation des Plugins
+- Automatische Übermittlung der Informationen an den Market bei der Installation des Plugins
 
-# 23.06.2019
+# 23/06/2019
 
-- Aktualisieren des Dokuments
-- Verbesserte Verschlussunterstützung
-- Möglichkeit, die Richtung der Klappen umzukehren
+- Aktualisierung der Dokumentation
+- Verbesserung der Rollladenhalterung
+- Möglichkeit, die Laufrichtung der Rollläden umzukehren
 
-# 06/05/2019
+# 05/06/2019
 
 - Fehlerbehebung
-- Möglichkeit, Informationen über den generischen Typ zu erhalten, die beim Klicken auf das NOK-Etikett erforderlich sind
+- Möglichkeit, beim Klicken auf das NOK-Label Informationen zu den erforderlichen generischen Typen anzuzeigen
 
-# 06/03/2019
+# 03/06/2019
 
-- Aktualisieren des Dokuments
-- Hinzufügen von Informationen und eines Links zum Voice Assistant-Dienst
+- Aktualisierung der Dokumentation
+- Hinzufügen von Informationen und eines Links zum Dienst „Sprachassistenten“
 
-# 31.05.2019
+# 31/05/2019
 
-- Verschlussunterstützung
+- Fensterladenhalterung
 - Unterstützung von Sensoren (Bewegung, Kontakt, Temperatur)
-- Fehlerbehebungen
-- Wichtig : Ab dem 01.06.2019 werden Sprachdienste kostenpflichtig. Sie können Ihren Status auf Ihrer Profilseite auf dem Markt sehen
+- Fehlerbehebung
+- WICHTIG: Ab dem 01.06.2019 sind Sprachdienste kostenpflichtig. Ihren Status können Sie auf Ihrer Profilseite im Market unter dem Reiter „Meine Dienste“ einsehen.
 
-# 24.04.2019
+# 24/04/2019
 
-- Neue Gerätesynchronisationsmethode
+- Neue Methode zur Synchronisierung von Peripheriegeräten
 
-# 11/02/2018
+# 02/11/2018
 
-- Aktualisieren des Dokuments
+- Aktualisierung der Dokumentation
 
-# 25.10.2008
+# 25/10/2018
 
-- Korrektur eines Fehlers in den Scheiben
-- Aktualisieren des Dokuments
+- Behebung eines Fehlers bei den Rollläden
+- Aktualisierung der Dokumentation
 
 # 10/10/2018
 
-- Aktualisieren des Dokuments
+- Aktualisierung der Dokumentation
 
-# 10/09/2018
+# 09/10/2018
 
-- Korrektur vieler Fehler bei Statusrückgaben (Licht, Steckdose, Temperatur, Thermostat)...)
+- Behebung zahlreicher Fehler bei den Statusmeldungen (Beleuchtung, Steckdose, Temperatur, Thermostat...)
 
-# 10/08/2018
+# 08/10/2018
 
-- Fehlerkorrektur an Steckdosen, Fensterläden...
+- Fehlerbehebung bei Steckdosen, Rollläden...
 
-# 10/05/2018
+# 05/10/2018
 
-- Verbesserte Verwaltung von Gerätenamen
-- Möglichkeit, ein Gerät zu klauen
-- Korrektur eines Fehlers, der auf ein Serverproblem hinweist
+- Verbesserung der Verwaltung von Gerätenamen
+- Möglichkeit, einem Gerät einen Spitznamen zu geben
+- Behebung eines Fehlers, der auf ein Serverproblem hinwies
 
-# 10/04/2018
+# 04/10/2018
 
 - Behebung eines Fehlers beim Senden der Konfiguration
-- Korrektur eines Fehlers während der Temperaturanforderung
+- Behebung eines Fehlers bei der Abfrage der Temperatur

@@ -1,8 +1,11 @@
 # Complemento Alexa Smarthome
 
-Este complemento permite hacer el enlace entre su Jeedom y Alexa
+Para enviar automáticamente los cambios de estado a Alexa, consulta
+[Envío automático de informes](state-reporting.md).
 
-Puede operar a través de un servicio en la nube proporcionado por Jeedom.
+Este complemento permite conectar tu Jeedom con Alexa
+
+Puede funcionar a través de un servicio en la nube que ofrece Jeedom.
 
 > **Importante**
 >
@@ -10,90 +13,90 @@ Puede operar a través de un servicio en la nube proporcionado por Jeedom.
 
 > **Importante**
 >
-> AMAZON requiere que su Jeedom sea accesible en HTTPS (el complemento no funciona en HTTP) con un certificado válido (por lo tanto, sin certificado autofirmado)
+> AMAZON exige que tu Jeedom sea accesible a través de HTTPS (el complemento no funciona con HTTP) y cuente con un certificado válido (por lo tanto, no se admiten certificados autofirmados).
 >
-> Gracias a los paquetes de servicio Power o Ultimate, se puede acceder a su Jeedom a través de HTTPS.
-> Si tiene un Community Service Pack, debe instalar usted mismo un certificado SSL emitido por una autoridad de certificación (p. Ej: Vamos a cifrar, ...).
+> Gracias a los Service Pack Power o Ultimate, se puede acceder a tu Jeedom a través de HTTPS.
+> Si dispones de un Service Pack Community, debes instalar tú mismo un certificado SSL emitido por una autoridad de certificación (por ejemplo: Let's Encrypt, etc.).
 
 > **Importante**
 >
-> El complemento no es compatible con equipos con funciones duales (2 salidas como cierto módulo zwave Fibaro). Absolutamente tienes que pasar por 2 virtuales para descomponerlo.
+> El complemento no es compatible con dispositivos con doble función (2 salidas, como algunos módulos Z-Wave de Fibaro). Es imprescindible utilizar dos dispositivos virtuales para dividirlo.
 
-# Establecer la conexión a Alexa
+# Configuración de la conexión con Alexa
 
-> **Importante**
+> **IMPORTANTE**
 >
-> Es importante realizar los siguientes pasos en el orden indicado !!!
+> ¡¡¡Es importante seguir los siguientes pasos en el orden indicado!!!
 
-## Mercado de la configuración
+## Configuración de Market
 
-Después de instalar el complemento, solo necesita ir a la parte de configuración del complemento y luego hacer clic en enviar la configuración al mercado.
+Una vez instalado el complemento, solo tienes que ir a la sección de configuración del complemento y hacer clic en «Enviar la configuración al mercado».
 
 ## Configuración de Alexa
 
-Una vez que el servicio está activo, debe hacerlo en la aplicación Alexa o en el [sitio web](https://alexa.amazon.fr/spa/index.html) vaya a la parte de habilidad y busque la habilidad Jeedom, luego actívela, le pedirá identificadores que debe colocar en el mercado (tenga cuidado de poner sus identificadores de mercado y no los de su Jeedom)
+Una vez que el servicio esté activo, hay que ir a la aplicación de Alexa o al [página web](https://alexa.amazon.fr/spa/index.html) Ve a la sección de habilidades, busca la habilidad «Jeedom» y actívala; a continuación, te pedirá tus datos de acceso; debes introducir los del Market (atención: introduce tus datos de acceso del Market y no los de tu Jeedom).
 
-> **Importante**
+> **IMPORTANTE**
 >
-> Si tiene un mensaje de error que le indica que su contraseña de usuario o no es correcta, debe :
-> - compruebe que Amazon Alexa esté activa en el mercado
-> - si este es el caso, asegúrese de sus identificadores (atención debe respetar mayúsculas / minúsculas)) ?
-> - si este es el caso, cambie su contraseña en el mercado y en la configuración del servicio de asistente de voz (pestaña de página de perfiles de mercado mis servicios) guarde
+> Si aparece un mensaje de error indicando que tu contraseña o tu nombre de usuario no son correctos, debes:
+> - Comprueba que Amazon Alexa esté activa en la tienda de aplicaciones
+> - Si es así, ¿estás seguro de que tus datos de acceso son correctos (atención: hay que respetar las mayúsculas y minúsculas)?
+> - Si es así, cambia tu contraseña en el Market y en la configuración del servicio de asistente de voz (página «Perfiles» del Market, pestaña «Mis servicios») y guarda los cambios.
 
-> **Importante**
+> **IMPORTANTE**
 >
->Cualquier modificación a la configuración del equipo transmitido a Alexa (adición de equipo, eliminación de equipo, cambio de un tipo genérico de un pedido) necesariamente requiere ir a Plugin -> Comunicación -> Alexa y luego guardar y en la aplicación Alexa para rehacer un descubrimiento
+>Cualquier cambio en la configuración de los dispositivos transmitidos a Alexa (añadir un dispositivo, eliminar un dispositivo, cambiar el tipo genérico de un comando) requiere necesariamente acceder a «Plugin» -> «Comunicación» -> «Alexa», guardar los cambios y, a continuación, volver a realizar la detección en la aplicación de Alexa.
 
-## Configuración del plugin
+## Configuración del complemento
 
-El complemento le permite transmitir equipos o escenas a Alexa. Es necesario indicar qué equipo o escenas transmitir a Alexa.
-En tu Jeedom, ve a Complemento -> Comunicación -> Alexa.
+El complemento permite enviar dispositivos o escenas a Alexa. Es necesario indicar qué dispositivos o escenas se quieren enviar a Alexa.
+En tu Jeedom, ve a Complementos -> Comunicación -> Alexa.
 
-La pestaña cargada por defecto se refiere al equipo a transmitir : En esta parte debes seleccionar el equipo a transmitir a Alexa así como el tipo (una categoría para Alexa) del equipo (este tipo es diferente de los tipos genéricos de Jeedom que se aplican a los comandos)). Para obtener más detalles sobre las categorías de Alexa (consulte [aquí](https://developer.amazon.com/fr-FR/docs/alexa/device-apis/alexa-discovery.html#display-categories))
+La pestaña que aparece por defecto se refiere a los dispositivos que se van a transmitir: en esta sección hay que seleccionar los dispositivos que se van a transmitir a Alexa, así como el tipo (una categoría para Alexa) del dispositivo (este tipo es diferente de los tipos genéricos de Jeedom que se aplican a los comandos). Para obtener más detalles sobre las categorías de Alexa (véase [aquí](https://developer.amazon.com/fr-FR/docs/alexa/device-apis/alexa-discovery.html#display-categories))
 
-> **Importante**
+> **IMPORTANTE**
 >
-> El complemento se basa en los tipos genéricos de comandos Jeedom para controlar la automatización de su hogar. Por lo tanto, es muy importante configurarlos correctamente. Podéis ver [aquí](https://doc.jeedom.com/es_ES/core/4.2/types) explicaciones sobre genéricos genéricos
+> El complemento se basa en los tipos genéricos de Jeedom para los comandos que controlan tu sistema domótico. Por lo tanto, es muy importante configurarlos correctamente. Puedes ver [aquí](https://doc.jeedom.com/es_ES/core/4.2/types) explicaciones sobre los genéricos de tipo
 
-> **Importante**
+> **IMPORTANTE**
 >
-> Para los modos, necesita MINIMO dos; de lo contrario, Amazon rechaza la configuración y nada se sincronizará
+> Para los modos se necesitan como MÍNIMO dos; de lo contrario, Amazon rechaza la configuración y nada se sincronizará.
 
-También puede crear escenas en la pestaña de escena, con acciones de entrada y salida.
+También puedes crear escenas en la pestaña «Escena», con acciones de inicio y fin.
 
-> **Importante**
+> **IMPORTANTE**
 >
-> Si no envía ningún equipo (no está bien en la lista de equipos en el complemento de Alexa), Amazon considera que es un error y utiliza la última configuración conocida. Entonces, si olvida todo y no envía ningún equipo, Amazon tomará la última configuración conocida y, por lo tanto, hará que todo vuelva a aparecer.
+> Si no envías ningún dispositivo (no hay ningún «OK» en la lista de dispositivos del complemento de Alexa), Amazon lo considera un error y recupera la última configuración conocida. Por lo tanto, si borras todo y no envías ningún dispositivo, Amazon recuperará la última configuración conocida y, por lo tanto, hará que todo vuelva a aparecer.
 
-# FAQ
+# Preguntas frecuentes
 
->**Leí que el complemento requeriría una suscripción, por qué ?**
+>**He leído que el complemento requiere una suscripción, ¿por qué?**
 >
-> Es bastante simple, Jeedom es una solución que no es en la nube (escucha que todo está en casa, no hay un servidor de nuestro lado para tu Jeedom), pero Alexa solo puede enviar solicitudes a un solo servidor por una habilidad. Así que tuvimos que hacer un servidor que reciba todas las solicitudes de Alexa y las retransmita a su Jeedom. Lamentablemente, el servidor (además del costo de desarrollo y mantenimiento) tiene un costo de alquiler de nuestro lado. Es por eso que habrá una suscripción para el servicio "Asistente de voz" que cubrirá tanto Amazon como Google (no se preocupe por el precio, será mínimo, el objetivo es solo amortizar el costo del servidor)
+> Es bastante sencillo: Jeedom es una solución que no utiliza la nube (es decir, todo está en tu casa; no hay ningún servidor por nuestra parte para tu Jeedom), pero Alexa solo puede enviar solicitudes a un único servidor por cada skill. Por eso nos hemos visto obligados a crear un servidor que reciba todas las solicitudes de Alexa y las reenvíe a tu Jeedom. Por desgracia, este servidor (además del coste de desarrollo y mantenimiento) supone un gasto de alquiler por nuestra parte. Por eso habrá una suscripción para el servicio «Asistente de voz» que cubrirá tanto a Amazon como a Google (no te preocupes por el precio, será mínimo; el objetivo es simplemente amortizar el coste del servidor).
 
->**Para abrir / cerrar las persianas debo decir encender / apagar ?**
+>**¿Para abrir o cerrar las persianas tengo que decir «encender» o «apagar»?**
 >
-> Esto es normal, Alexa no admite equipos de tipo de apertura (por razones de seguridad), por lo que debe hacer que crea que es una luz. Por contra, gracias a las rutinas puedes decir abrir / cerrar
+> Es normal que Alexa no sea compatible con dispositivos de tipo «abrir/cerrar» (por motivos de seguridad), por lo que hay que hacerle creer que se trata de una luz. Sin embargo, gracias a las rutinas, puedes decirle «abre» o «cierra».
 
->**Alexa me dice "el dispositivo no responde" mientras la acción está bien hecha**
+>**Alexa me dice «el dispositivo no responde», aunque la acción se ha realizado correctamente**
 >
-> Mire sus tipos genéricos, Alexa requiere absolutamente un retorno de estado, de lo contrario le dirá que el dispositivo no responde. También preste atención a la demora para realizar la acción si es demasiado largo, recibirá el mensaje de que el dispositivo no responde.
+> Revisa tus tipos genéricos; Alexa necesita SIN FALTA una respuesta de estado; de lo contrario, te indicará que el dispositivo no responde. Presta atención también al tiempo de respuesta de la acción; si tarda demasiado, aparecerá el mensaje de que el dispositivo no responde.
 
->**Durante la asociación tengo un error (pero no un problema de contraseña / nombre de usuario)**
+>**Al conectarme, me aparece un error (pero no se debe a un problema con la contraseña ni con el nombre de usuario)**
 >
->Si tiene un error durante la asociación con Jeedom, probablemente se deba al hecho de que no agregó / transmitió equipo antes de realizar la asociación. Para corregir, vaya a Complementos -> Comunicación -> Alexa, luego marcó al menos un equipo para transmitir y guardó (verifique que el equipo esté en buen estado, si está en NOK, haga clic en NOK para ver por qué o preguntar sobre tipo genérico en libertad). Luego rehaga la asociación
+>Si te aparece un error al vincularte con Jeedom, seguramente se deba a que no has añadido ni transmitido ningún dispositivo antes de realizar la vinculación. Para solucionarlo, ve a Plugins -> Comunicación -> Alexa, marca al menos un dispositivo que quieras transmitir y guarda los cambios (comprueba que el dispositivo esté en «OK»; si está en «NOK», haz clic en «NOK» para ver el motivo o consulta los tipos genéricos en Jeedom). A continuación, vuelve a realizar la asociación.
 
->**Cuando agrego equipo tengo NOK**
+>**Al añadir los dispositivos, me aparecen mensajes de error**
 >
->Simplemente haga clic en NOK, una ventana le indicará el tipo genérico que debe tener en los controles del equipo para que funcione. Podéis ver [aquí](https://doc.jeedom.com/es_ES/concept/generic_type) la documentación sobre tipo genérico
+>Solo tienes que hacer clic en el NOK y aparecerá una ventana que te indicará los tipos genéricos que deben figurar en los controles del equipo para que funcione. Puedes ver [aquí](https://doc.jeedom.com/es_ES/concept/generic_type) documentación sobre los tipos genéricos
 
->**Agregar equipo / escena no aparece en la aplicación alexa**
+>**La incorporación de dispositivos o escenas no aparece en la aplicación de Alexa**
 >
-> Hay que :
-> - borré todo mi equipo transmitido (verde OK) del complemento Alexa
-> - guardar bien
-> - “oublié” tous mes équipement jeedom visibles dans la rubrique Maison connectée de Alexa.amazon.com (o la aplicación)
-> - en el complemento -> administración de complementos, luego alexa haga clic en "enviar la configuración al mercado"
-> - hacer una detección de Alexa
-> - devolver equipo
-> - rehacer detección de Alexa
+> Se necesita:
+> - He eliminado todos mis dispositivos conectados (verde: OK) desde el complemento de Alexa
+> - guardar correctamente
+> - «He olvidado» todos mis dispositivos Jeedom visibles en la sección «Hogar conectado» de Alexa.amazon.com (o en la aplicación).
+> - En «Plugins» -> «Gestión de plugins», en «Alexa», haz clic en «Enviar la configuración al Market».
+> - Realizar una detección desde Alexa
+> - entregar los equipos
+> - Volver a realizar una detección desde Alexa

@@ -1,6 +1,9 @@
-# Alexa Smarthome plugin
+# Alexa Smart Home Plugin
 
-This plugin makes it possible to make the link between your Jeedom and Alexa
+To automatically send status changes to Alexa, see
+[Automatic Sending of Reports](state-reporting.md).
+
+This plugin connects your Jeedom to Alexa
 
 It can operate through a cloud service provided by Jeedom.
 
@@ -10,90 +13,90 @@ It can operate through a cloud service provided by Jeedom.
 
 > **Important**
 >
-> AMAZON requires that your Jeedom be accessible in HTTPS (the plugin does not work in HTTP) with a valid certificate (therefore no self-signed certificate)
+> AMAZON requires that your Jeedom be accessible via HTTPS (the plugin does not work over HTTP) with a valid certificate (so no self-signed certificates)
 >
-> Thanks to the Power or Ultimate Service Packs, your Jeedom is accessible via HTTPS.
-> If you have a Community Service Pack, you must install yourself an SSL certificate issued by a certification authority (ex: Let's encrypt, ...).
+> With the Power or Ultimate Service Packs, your Jeedom is accessible via HTTPS.
+> If you have a Community Service Pack, you must install an SSL certificate issued by a certificate authority (e.g., Let's Encrypt, etc.) yourself.
 
 > **Important**
 >
-> The plugin does not support equipment with dual functions (2 output as certain zwave Fibaro module). You absolutely have to go through 2 virtual ones to break it down.
+> The plugin does not support devices with dual functions (such as certain Fibaro Z-Wave modules with two outputs). You must use two virtual devices to split it up.
 
-# Establishing the connection to Alexa
+# Setting up the connection to Alexa
 
-> **Important**
+> **IMPORTANT**
 >
-> It is important to do the following steps in the order listed !!!
+> It is important to follow these steps in the order listed!!!
 
-## Configuration Market
+## Market Setup
 
-After installing the plugin, you just need to go to the configuration part of the plugin then click on send the configuration to the market.
+After installing the plugin, simply go to the plugin's settings section and click "Submit configuration to the market."
 
-## Alexa configuration
+## Alexa Setup
 
-Once the service is active, you have to on the Alexa app or on the [website](https://alexa.amazon.fr/spa/index.html) go to the skill part and look for the Jeedom skill then activate it, there it will ask you for identifiers you must put those from the market (be careful to put your market identifiers and not those of your Jeedom)
+Once the service is fully active, you'll need to use the Alexa app or the [website](https://alexa.amazon.fr/spa/index.html) Go to the "Skills" section, search for the Jeedom skill, and activate it. You'll then be asked for your login credentials; make sure to enter the ones from the Market (be careful to use your Market credentials, not your Jeedom credentials).
 
-> **Important**
+> **IMPORTANT**
 >
-> If you have an error message telling you that your user password or not is not correct you must :
-> - check that Amazon Alexa is active in the market
-> - if this is the case, be sure of your identifiers (attention you must respect upper / lower case) ?
-> - if this is the case change your password on the market and on the configuration of the voice assistant service (market profiles page tab my services) have it saved
+> If you see an error message indicating that your password or username is incorrect, you should:
+> - Check that Amazon Alexa is active on the Marketplace
+> - If that's the case, are you sure your login credentials are correct (please note that they are case-sensitive)?
+> - If so, change your password in the Market and in the voice assistant service settings (Market > Profiles > My Services tab), then save your changes.
 
-> **Important**
+> **IMPORTANT**
 >
->Any modification to the configuration of the equipment transmitted to Alexa (addition of equipment, deletion of equipment, change of a generic type of an order) necessarily requires going to Plugin -> Communication -> Alexa and then saving and in the Alexa application to redo a discovery
+>Any configuration changes to devices sent to Alexa (adding a device, removing a device, changing the generic command type) require you to go to Plugin -> Communication -> Alexa, save the changes, and then perform a rediscovery in the Alexa app.
 
-## Plugin configuration
+## Plugin Configuration
 
-The Plugin allows you to transmit Equipment or Scenes to Alexa. It is necessary to indicate which equipment or scenes to transmit to Alexa.
+The plugin allows you to send devices or scenes to Alexa. You must specify which devices or scenes to send to Alexa.
 On your Jeedom, go to Plugin -> Communication -> Alexa.
 
-The tab loaded by default concerns the equipment to be transmitted : In this part you must select the equipment to transmit to Alexa as well as the type (a category for Alexa) of the equipment (this type is different from the generic types of Jeedom which apply to commands). For more details on Alexa categories (see [here](https://developer.amazon.com/fr-FR/docs/alexa/device-apis/alexa-discovery.html#display-categories))
+The tab that loads by default is for devices to be transmitted: In this section, you must select the devices to be transmitted to Alexa as well as the device type (a category for Alexa). This type is different from the generic Jeedom types that apply to commands. For more details on Alexa categories (see [here](https://developer.amazon.com/fr-FR/docs/alexa/device-apis/alexa-discovery.html#display-categories))
 
-> **Important**
+> **IMPORTANT**
 >
-> The plugin is based on the generic Jeedom types of commands to control your home automation. It is therefore very important to configure these correctly. You can see [here](https://doc.jeedom.com/en_US/core/4.2/types) explanations on generic generics
+> The plugin relies on Jeedom's generic commands to control your home automation system. It is therefore very important to configure these correctly. You can see [here](https://doc.jeedom.com/en_US/core/4.2/types) explanations about generic types
 
-> **Important**
+> **IMPORTANT**
 >
-> For the modes you need MINIMUM two otherwise Amazon refuses the configuration and nothing will synchronize
+> You need at least two modes; otherwise, Amazon will refuse the setup and nothing will sync.
 
-You can also create scenes in the scene tab, with input and output actions.
+You can also create scenes in the "Scenes" tab, with entry and exit actions.
 
-> **Important**
+> **IMPORTANT**
 >
-> If you do not send any equipment (no OK in the equipment list on the Alexa plugin), Amazon considers that it is an error and uses the last known configuration. So if you forget everything and do not send any equipment amazon will take the last known configuration and therefore will make everything reappear.
+> If you don't send any devices (no "OK" in the device list on the Alexa plugin), Amazon considers this an error and reverts to the last known configuration. So if you clear everything and don't send any devices, Amazon will revert to the last known configuration and restore everything.
 
 # FAQ
 
->**I read that the plugin would require a subscription, why ?**
+>**I read that the plugin requires a subscription. Why is that?**
 >
-> It's quite simple, Jeedom is a non-cloud solution (hear everything is at home there is no server on our side for your Jeedom) but Alexa can only send requests to a single server for a skill. So we had to make a server that receives all requests from Alexa and retransmits them to your Jeedom. Unfortunately server (in addition to the cost of development and maintenance) at a rental cost on our side. This is why there will be a subscription for the service "Voice Assistant" which will cover both Amazon and Google (don't worry for the price it will be minimal, the goal is just to amortize the cost of the server)
+> It’s pretty simple: Jeedom is a non-cloud solution (meaning everything is hosted on your end—there’s no server on our end for your Jeedom), but Alexa can only send requests to a single server per skill. So we had to set up a server that receives all requests from Alexa and forwards them to your Jeedom. Unfortunately, this server (in addition to development and maintenance costs) incurs a hosting fee on our end. That’s why there will be a subscription for the “Voice Assistant” service, which will cover both Amazon and Google (don’t worry about the price—it will be minimal; the goal is simply to offset the cost of the server).
 
->**To open / close the shutters I must say turn on / off ?**
+>**To open/close the shutters, do I need to say "on" or "off"?**
 >
-> This is normal Alexa does not support opening type equipment (for security reasons) so you have to make it believe that it is a light. By cons thanks to the routines you can say open / close
+> That's normal—Alexa doesn't support devices of the opening and closing type (for security reasons), so you have to make her think it's a light. However, thanks to routines, you can say "open" or "close."
 
->**Alexa tells me "the device does not respond" while the action is well done**
+>**Alexa tells me "the device isn't responding" even though the action was completed successfully**
 >
-> Look at your generic types, Alexa absolutely requires a status return otherwise it will tell you that the device is not responding. Also pay attention to the delay to do the action if it is too long you will get the message the device does not respond.
+> Check your generic types—Alexa ABSOLUTELY requires a status response; otherwise, it will tell you that the device isn't responding. Also, be mindful of the time it takes to perform the action—if it takes too long, you'll get the message that the device isn't responding.
 
->**During the association I have an error (but not on a problem of password / username)**
+>**I get an error when pairing (but it's not a username or password issue)**
 >
->If you have an error during the association with Jeedom it probably comes from the fact that you did not add / transmit equipment before making the association. To correct go to Plugins -> Communication -> Alexa then ticked at least one piece of equipment to transmit and save (check that the piece of equipment is in OK, if it is in NOK click on the NOK to see why or ask about generic type in jeedom). Then redo the association
+>If you encounter an error while pairing with Jeedom, it’s likely because you didn’t add or register any devices before attempting the pairing. To fix this, go to Plugins -> Communication -> Alexa, then check at least one device to transmit and click Save (make sure the device status is OK; if it’s NOK, click on the NOK to see why, or check the generic device types in Jeedom). Then try pairing again.
 
->**When adding equipment I have NOK**
+>**I'm getting "NOK" errors when adding devices**
 >
->Just click on the NOK a window will tell you the generic type to have on the equipment controls for it to work. You can see [here](https://doc.jeedom.com/en_US/concept/generic_type) the documentation on generic type
+>Just click on the NOK, and a window will tell you the generic types of commands the equipment needs to work. You can see [here](https://doc.jeedom.com/en_US/concept/generic_type) documentation on generic types
 
->**Adding equipment / scene does not appear in the alexa application**
+>**The device/scene I added doesn't appear in the Alexa app**
 >
-> It is necessary :
-> - deleted all my transmitted equipment (green OK) from the Alexa plugin
-> - save well
-> - “oublié” tous mes équipement jeedom visibles dans la rubrique Maison connectée de Alexa.amazon.com (or the app)
-> - in plugin -> plugin management then alexa click on "send the configuration to the market"
-> - do a detection from Alexa
-> - return equipment
-> - redo detection from Alexa
+> You'll need:
+> - Deleted all my connected devices (green OK) from the Alexa plugin
+> - back up properly
+> - “Forgot” all my Jeedom devices visible in the Smart Home section of Alexa.amazon.com (or the app)
+> - In Plugins -> Plugin Management, then Alexa, click "Submit configuration to the Marketplace"
+> - Trigger a detection via Alexa
+> - return the equipment
+> - Resend a detection request via Alexa
