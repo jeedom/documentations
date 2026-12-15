@@ -1,161 +1,166 @@
 # Registro de cambios de Google Smarthome
 
->**Importante**
+>**IMPORTANTE**
 >
->Como recordatorio si no hay información sobre la actualización, significa que solo se refiere a la actualización de documentación, traducción o texto
+>Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
+
+# 24/08/2026
+
+- Actualización de las traducciones
+- Corrección de errores
 
 # 11/06/2025
 
-- Ajout du type décodeur
-- Ajout de la prise en compte des différents modes sur un équipement de type Thermostat
-- Corrección de errores para PHP8
-- Correction de la gestion du MFA
+- Incorporación del tipo «decodificador»
+- Se ha añadido la consideración de los diferentes modos en un dispositivo de tipo termostato
+- Corrección de un error en PHP 8
+- Corrección de la gestión del MFA
 
-# 11/06/2024
+# 06/11/2024
 
-- Corrección de errores para PHP8
-- Mejor gestión de modos
+- Corrección de un error en PHP 8
+- Mejor gestión de los modos
 
 # 24/10/2024
 
-- Se corrigió un error en el equipo de tipo moda
-- Corrección en equipos tipo Termostato
-- Se corrigió un error en el informe del valor de humedad
+- Se ha corregido un error en los dispositivos de tipo «modo»
+- Corrección en los equipos de tipo termostato
+- Se ha corregido un error en la lectura del valor de humedad
 
 # 11/08/2024
 
-- Alternar soporte
+- Compatibilidad con los interruptores de palanca
 
 # 09/05/2024
 
-- Correcciones de errores
+- Corrección de errores
 
 # 29/04/2024
 
-- Se corrigió un error con Jeedom 4.4
-- Versión sólo compatible con Jeedom 4.4 o más
+- Corrección de un error con Jeedom 4.4
+- Versión compatible únicamente con Jeedom 4.4 o superior
 
-# 01/03/2024
+# 03/01/2024
 
-- Preparándose para el apuro 4.4
-- Soporte de luz mejorado
-- Correcciones de errores
-- Visualización solo de dispositivos activos
+- Preparación para Jeedom 4.4
+- Mejora de la compatibilidad con las luces
+- Corrección de errores
+- Mostrar solo los dispositivos activos
 
 # 14/10/2023
 
-- Tipo de barra de sonido agregado
-- Se corrigió un error en la autenticación en modo independiente (gracias @bad)
-- Gestión mejorada de la temperatura del color (gracias @apern)
-- Correcciones de errores
+- Se ha añadido el tipo «Barra de sonido»
+- Se ha corregido un error en la autenticación en modo autónomo (gracias, @bad)
+- Mejora en la gestión de la temperatura de color (gracias, @apern)
+- Corrección de errores
 
 # 12/09/2022
 
-- Se corrigió un error en los comentarios de los sensores (tenga cuidado de que aún no se muestre en Google Home ni de los comentarios de voz, debe esperar a que Google termine la implementación))
-- Adición de gestión de modo Eco para termostatos, gracias @ Corentin3011
+- Se ha corregido un error en la respuesta de los sensores (atención: todavía no aparece nada en Google Home ni hay respuesta de voz; hay que esperar a que Google termine la implementación).
+- Se ha añadido la gestión del modo Eco para los termostatos. Gracias, @Corentin3011
 
-# 06/02/2022
+# 02/06/2022
 
-- Optimización del proceso de rotación de claves api
+- Optimización del proceso de giro de la llave API
 
 # 17/05/2022
 
-- Actualizando el documento
+- Actualización de la documentación
 
 # 12/05/2022
 
-- Mejor gestión de gráficos de enlaces cuando se utiliza un equipo/comando/escenario en Google Smarthome
-- Actualizando el documento
+- Mejor gestión de los gráficos de enlace cuando se utiliza un dispositivo, un comando o un escenario en Google Smarthome
+- Actualización de la documentación
 
 # 27/09/2021
 
-- Posibilidad de prohibir cualquier solicitud de Google basada en una condición
-- Posibilidad de no tener código al solicitar el desbloqueo de una cerradura
+- Posibilidad de bloquear cualquier consulta de Google en función de una condición
+- Posibilidad de no introducir ningún código al solicitar el desbloqueo de una cerradura
 
 # 05/04/2021
 
-- Cambiando a nodejs 14
+- Migración a Node.js 14
 
 # 02/03/2021
 
-- Adición de nuevo tipo de equipo
+- Añadir un nuevo tipo de dispositivo
 - Posibilidad de activar la rotación automática de la clave API
-- Correcciones de errores
+- Corrección de errores
 
 # 25/09/2020
 
-- Errores corregidos en la retroalimentación de activación de alarma
+- Corrección de errores en la respuesta tras la activación de la alarma
 
 # 21/09/2020
 
-- Compatibilidad con termostatos mejorada (que no proviene del complemento de termostato)
-- Mejora de la ventana de configuración para dispositivos Google Smarthome
-- Correcciones de errores
+- Mejora de la compatibilidad con los termostatos (que no proceden del complemento «thermostat»)
+- Mejora de la ventana de configuración de los dispositivos de Google Smarthome
+- Corrección de errores
 
-# 08/02/2020
+# 02/08/2020
 
-- Correcciones de errores
+- Corrección de errores
 
 # 07/07/2020
 
->**Importante**
+>**IMPORTANTE**
 >
->DEBE ABSOLUTAMENTE solicitar la sincronización del equipo y enviar la configuración al mercado desde Jeedom para que el complemento funcione
+>Es IMPRESCINDIBLE volver a solicitar la sincronización de los dispositivos y reenviar la configuración al Market desde Jeedom para que el complemento funcione
 
->**Importante**
+>**IMPORTANTE**
 >
->Esta actualización es importante y puede tener errores a pesar de las muchas pruebas realizadas. Haremos todo lo posible para corregirlos lo más rápido posible
+>Esta actualización es importante y, a pesar de las numerosas pruebas realizadas, puede contener errores. Haremos todo lo posible por corregirlos lo antes posible.
 
-- Rediseño del complemento para admitir más tipos (tenga cuidado porque puede haber regresiones no vistas durante la fase de prueba)
-- Adición de muchos tipos
-- Agregar muchas acciones / información
+- Rediseño del complemento para que admita más tipos (atención: puede haber regresiones que no se hayan detectado durante la fase de pruebas)
+- Se han añadido numerosos tipos
+- Se han añadido numerosas acciones e información
 
 # 25/05/2020
 
-- Corrección de un problema de devolución si hay un código para el pedido y es malo
-- Opción agregada para pedir confirmación a Google al realizar el pedido.
-- Supresión de un mensaje de error falso al guardar
+- Se ha corregido un problema con la respuesta en caso de que haya un código para el pedido y este sea incorrecto
+- Se ha añadido una opción para solicitar a Google una confirmación al realizar un comando.
+- Eliminación de un mensaje de error falso al guardar
 
 # 15/05/2020
 
-- Activación predeterminada de la ejecución local del hogar
+- Activación por defecto de la ejecución local en casa
 
 # 15/05/2020
 
-- Cambiar a nuevos servidores (se requiere actualización para poder agregar / eliminar nuevos equipos)
+- Migración a los nuevos servidores (actualización obligatoria para poder añadir o eliminar nuevos dispositivos)
 
 # 07/05/2020
 
-- Instalación mejorada de dependencias
+- Mejora de la instalación de las dependencias
 
-# 05/04/2020
+# 04/05/2020
 
-- Optimisations
+- Optimizaciones
 
 # 30/04/2020
 
-- Corrección de un error en la sincronización del equipo
+- Se ha corregido un error en la sincronización de los dispositivos
 
 # 29/04/2020
 
-- Correcciones de errores
+- Corrección de errores
 
 # 28/04/2020
 
-- Correcciones de errores
-- Optimización miscelánea
+- Corrección de errores
+- Optimización general
 
 # 23/01/2020
 
-- Soporte mejorado para termostatos (posibilidad de elegir cualquier comando de calefacción / frío / apagado)
-- Soporte de temperatura de color
-- Preparación para el soporte de sincronización sin caché
+- Mejora de la compatibilidad con los termostatos (posibilidad de elegir cualquier comando de calefacción/refrigeración/apagado)
+- Compatibilidad con la temperatura de color
+- Preparación del soporte para la sincronización sin caché
 
-# 12/11/2019
+# 11/12/2019
 
-- Soporte de ventilador mejorado (solo encendido / apagado ahora))
-- Adición de soporte de campana
-- Actualizando el documento
+- Mejora en la gestión de los ventiladores (ahora solo encendido/apagado)
+- Se ha añadido compatibilidad con campanas extractoras
+- Actualización de la documentación
 
 # 15/10/2019
 
@@ -163,85 +168,85 @@
 
 # 26/08/2019
 
-- Correcciones de errores
+- Corrección de errores
 
 # 23/08/2019
 
-- Actualizando el documento
+- Actualización de la documentación
 
-# 06/08/2019
+# 08/06/2019
 
-- Actualizando el documento
+- Actualización de la documentación
 
-# 06/03/2019
+# 03/06/2019
 
-- Correcciones de errores
-- Actualizando el documento
-- Adición de información sobre el estado de suscripción a los servicios de voz
+- Corrección de errores
+- Actualización de la documentación
+- Se ha añadido información sobre el estado de la suscripción a los servicios de voz
 
 # 31/05/2019
 
-- Actualizando el documento
-- Correcciones de errores
-- Agregar tipo
-- Posibilidad de tener información sobre el tipo genérico requerido al hacer clic en la etiqueta NOK
-- Importante : a partir del 01/06/2019 los servicios de voz cobran, puede ver su estado en su página de perfil en el mercado, pestaña mis servicios
+- Actualización de la documentación
+- Corrección de errores
+- Añadir tipo
+- Posibilidad de obtener información sobre los tipos genéricos necesarios al hacer clic en la etiqueta NOK
+- IMPORTANTE: a partir del 1 de junio de 2019, los servicios de voz pasarán a ser de pago. Puedes consultar tu estado en tu página de perfil del Market, en la pestaña «Mis servicios».
 
 # 13/05/2019
 
-- Actualizando el documento
+- Actualización de la documentación
 
-# 05/09/2019
+# 09/05/2019
 
-- Inversión de la inversión de los paneles (para estar de acuerdo con google)
-- Correcciones de errores
-- soporte para nuevos tipos de equipos
-- varias mejoras
+- Inversión de la inversión de las persianas (para adaptarse a Google)
+- corrección de errores
+- compatibilidad con nuevos tipos de equipos
+- diversas mejoras
 
 # 24/04/2019
 
-- Correcciones de errores
+- Corrección de errores
 
-# 02/02/2019
+# 08/02/2019
 
-- Soporte de modos en la alarma en el lado de Jeedom (aún no funciona en el lado de Google...)
-- Inversión agregada en persianas y persianas
-- Agregar televisores (requiere jeedom 3.3.x o más)
-- Adición de control de volumen y comando de medios (detener, pausar, reproducir, siguiente, anterior) para el tipo de altavoz (requiere jeedom 3.3.x o más)
-- Corrección de un problema de no desactivación de la transmisión al desactivar un equipo
+- Compatibilidad con los modos de alarma en Jeedom (todavía no funciona en Google...)
+- Incorporación de la función de inversión en las contraventanas y las persianas
+- Añadir televisores (requiere Jeedom 3.3.x o superior)
+- Se ha añadido el control de volumen y de reproducción multimedia (detener, pausar, reproducir, siguiente, anterior) para el tipo de altavoz (requiere Jeedom 3.3.x o superior)
+- Se ha corregido un problema por el que la transmisión no se desactivaba al desactivar un dispositivo
 
-# 01/07/2018
+# 07/01/2018
 
 - Actualización de la documentación
-- Agregue una opción para revertir la apertura / cierre de las persianas
-- Adición de opciones para el termostato
-- Informar apoyo estatal
-- Soporte de una confirmación durante una acción (el modo de validación de atención tiene errores en el lado de Google, el modo de código funciona)
-- Agregar sensores (aún no funciona, no hay documentos en la lista de Google)
-- Agregar persianas
-- Agregar ventanas (aún no funciona, no hay documentos en la lista de Google)
-- Agregar puertas (aún no funciona, no hay documentos en la lista de Google)
+- Se ha añadido una opción para invertir la apertura y el cierre de las persianas
+- Incorporación de opciones para el termostato
+- Compatibilidad con el estado de aplazamiento
+- Soporte para una confirmación durante una acción (atención: el modo de validación tiene un error por parte de Google; el modo de código funciona)
+- Incorporación de sensores (todavía no funciona, no hay documentación por parte de Google)
+- Incorporación de persianas
+- Añadir ventanas (todavía no funciona, no hay documentación al respecto por parte de Google)
+- Añadir puertas (todavía no funciona, no hay documentación al respecto por parte de Google)
 
 # 25/11/2018
 
-- Actualizando el documento
+- Actualización de la documentación
 
-# 10/04/2018
+# 04/10/2018
 
-- Soporte de las persianas (atención no es oficial en el lado de Google)
+- Compatibilidad con persianas (atención: no es oficial por parte de Google)
 
 # 31/07/2018
 
-- Correcciones de errores
+- Corrección de errores
 
 # 17/07/2018
 
-- Actualizando el documento
+- Actualización de la documentación
 
 # 10/07/2018
 
-- Correcciones de errores
+- Corrección de errores
 
-# 07/06/2018
+# 06/07/2018
 
-- Correcciones de errores
+- Corrección de errores
