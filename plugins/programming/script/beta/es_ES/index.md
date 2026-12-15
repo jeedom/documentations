@@ -1,283 +1,283 @@
-# Complemento de script
+# Script de plugin
 
-Complemento que permite ejecutar scripts (shell, php, ruby ...), solicitudes http, para recuperar información en XML o JSON.
+Complemento que permite ejecutar scripts (shell, PHP, Ruby…), realizar peticiones HTTP y recuperar información en formato XML o JSON.
 
-# Configuración del plugin
+# Configuración del complemento
 
-La configuración es muy simple, después de descargar el complemento, solo necesita activarlo y listo.
+La configuración es muy sencilla: una vez descargado el complemento, solo tienes que activarlo y ya está.
 
-![configuration](../images/configuration.png)
+![configuración](../images/configuration.png)
 
-La única opción es donde jeedom pone los scripts por defecto, se recomienda no tocarlos.
+La única opción es la carpeta donde Jeedom guarda los scripts por defecto; se recomienda no modificarla.
 
-# Configuración del equipo
+# Configuración de los dispositivos
 
-Se puede acceder a la configuración del equipo Script desde el menú de complementos / Programación
+Se puede acceder a la configuración de los dispositivos Script desde el menú «Plugin/Programación».
 
-Así es como se ve la página del complemento de Script (aquí ya con el equipo) :
+Así es como se ve la página del complemento Script (aquí ya con un dispositivo):
 
-![liste des équipements](../images/liste_equipement.png)
+![lista de equipos](../images/liste_equipement.png)
 
-Aquí está la lista de sus guiones. Una vez que haces clic en un equipo, obtienes :
+Aquí encontrarás la lista de tus scripts. Al hacer clic en un dispositivo, aparecerá lo siguiente:
 
-![équipement](../images/equipement.png)
+![equipos](../images/equipement.png)
 
-Aquí encontrarás toda la configuración de tu equipo :
+Aquí encontrarás toda la configuración de tu equipo:
 
-- **Nombre del equipo de script** : nombre de su equipo de script
-- **Categoría** : categorías de equipos (puede pertenecer a varias categorías)
-- **Activar** : activa su equipo
-- **Visible** : lo hace visible en el tablero
-- **Objeto padre** : indica el objeto padre al que pertenece el equipo
-- **Autorrealización** : permite especificar un cron de actualización automática para todos los comandos de tipo de información.
-- **Demora antes de actualizar la información después de una acción** : Ingrese el número de segundos
+- **Nombre del dispositivo de script**: nombre de tu dispositivo de script
+- **Categoría**: las categorías del equipo (puede pertenecer a varias categorías)
+- **Activar**: permite poner en funcionamiento tu equipo
+- **Visible**: lo muestra en el panel de control
+- **Objeto principal**: indica el objeto principal al que pertenece el equipo
+- **Actualización automática**: permite configurar una tarea Cron de actualización automática para todos los pedidos de tipo «info».
+- **Tiempo de espera antes de actualizar la información tras una acción**: Introduce un número de segundos
 
-![commandes](../images/commandes.png)
-Aquí encontrarás la lista de pedidos :
+![controles](../images/commandes.png)
+Aquí encontrarás la lista de comandos:
 
-- **Nombre** : Este campo contiene el nombre que desea dar a su pedido / información.
-- **Icono** : Este campo le permite asociar un icono con su nombre (en este caso, Jeedom reemplaza el nombre con el icono en el Tablero).
-- **Tipo de script** :
-  - El tipo **Guión** : se usa principalmente para ejecutar scripts internos de Jeedom. El ejemplo que servirá como soporte para el tipo de script será la configuración del script de monitoreo de temperatura de la frambuesa.
-  - El tipo **Http** : permite enviar una solicitud a un dispositivo externo sin esperar necesariamente la devolución de este comando. El ejemplo que servirá como soporte para el tipo http será la configuración de una solicitud a un Vera para encender una luz.
-  - El tipo **XML** : permite recuperar información codificada en XML desde un dispositivo remoto. El ejemplo que servirá como soporte para el tipo XML será la configuración del script para consultar un Eco-Device.
-  - El tipo **JSON** : permite recuperar información codificada en JSON desde un dispositivo remoto. El ejemplo que servirá de soporte para el tipo JSON será la configuración del script para consultar Sickbeard (o XBMC).
-- **el tipo** y el **Sub-tipo**
-- El campo **Petición**
-  - Este campo debe contener la consulta o la ruta del script si el campo "tipo de script" es script. .
+- **Nombre**: Este campo contiene el nombre que desea asignar a su pedido o información.
+- **Icono**: Este campo te permite asociar un icono a tu nombre (en este caso, Jeedom sustituye el nombre por el icono en el panel de control).
+- **Tipo de script**:
+  - El tipo **script**: se utiliza principalmente para ejecutar scripts internos de Jeedom. El ejemplo que servirá de referencia para el tipo script será la configuración del script de monitorización de la temperatura de la Raspberry Pi.
+  - El tipo **http**: permite enviar una solicitud a un dispositivo externo sin necesidad de esperar necesariamente una respuesta a dicho comando. El ejemplo que servirá para ilustrar el tipo http será la configuración de una solicitud a un Vera para encender una luz.
+  - El tipo **XML**: permite recuperar información codificada en XML desde un dispositivo remoto. El ejemplo que servirá de base para el tipo XML será la configuración del script para consultar un Eco-Device.
+  - El tipo **JSON**: permite recuperar información codificada en JSON desde un dispositivo remoto. El ejemplo que servirá de referencia para el tipo JSON será la configuración del script para consultar Sickbeard (o XBMC).
+- **el tipo** y el **subtipo**
+- El campo **solicitud**
+  - Este campo debe contener la consulta en sí misma o la ruta del script si el campo «tipo de script» es «script». El botón «Examinar» permite seleccionar el archivo que se encuentra en la carpeta interna de Jeedom.
 
-        > Este archivo es accesible en SSH en ``/var/www/html/plugins/script/data/``.  ``www-data``  : ``sudo chown www-data:www-datos NOMDUSCRIPT.EXTENSION``.  ``www-data``.
+        > Se puede acceder a esta carpeta mediante SSH en ``/var/www/html/plugins/script/data/``. A título informativo, el comando SSH para que ``www-data`` el propietario de un archivo es: ``sudo chown www-data:www-data NOMDUSCRIPT.EXTENSION``. Hay que tener en cuenta que, para ejecutar un script, este debe pertenecer a ``www-data``.
 
-  - El botón **Editar** : le permite editar usando un editor de código interno uno de los archivos contenidos en el directorio que le permite acceder al código del archivo.
-  - El botón **Nuevo** : permite crear un archivo de comando.
+  - El botón **Editar**: permite editar, mediante un editor de código interno, cualquiera de los archivos contenidos en el directorio, lo que permite acceder al código del archivo.
+  - El botón **Nuevo**: permite crear un archivo de comandos.
 
-        > No olvide ingresar el nombre del archivo y su extensión completa, de lo contrario su excelente script no funcionará. Sin extensión, Jeedom no podrá reconocer el idioma asociado con su archivo. .
+        > No olvides introducir el nombre del archivo y su extensión completa, ya que, de lo contrario, tu magnífico script podría no funcionar. Sin la extensión, Jeedom no podrá reconocer el lenguaje asociado a tu archivo. Es posible sortear este comportamiento especificando el intérprete en la línea shebang o colocando el intérprete en primera posición de la línea de comandos; este punto se detalla más adelante.
 
-  - El botón **Borrar** : permite eliminar un archivo de comando.
+  - El botón **Eliminar**: permite eliminar un archivo de comando.
 
-- El campo **Opciones** : Campo con opciones variables según la elección del tipo de script.
-- **Unidad** : unidad de datos (puede estar vacía).
-- **min / max** : límites de datos (pueden estar vacíos).
-- **Guardar historial** : permite historizar los datos.
-- **Mostrar** : permite mostrar los datos en el tablero.
-
-> **Importante**
->
-> . Los caracteres permitidos son : números, letras (mayúsculas o minúsculas))
+- El campo **Opciones**: campo con opciones variables en función del tipo de script seleccionado.
+- **unidad**: unidad de medida (puede estar vacía).
+- **mín./máx.**: límites del dato (pueden estar vacíos).
+- **registrar**: permite registrar los datos.
+- **Mostrar**: permite mostrar los datos en el panel de control.
 
 > **Importante**
 >
-> ::`, ejemplo `json::{"clef":"valeur"}`
-
-# 
-
-![exemple](../images/exemple.png)
-
-Se usa para llamar a una URL o recuperar el retorno de una URL.
-
-- una casilla de verificación "No marque SSL" : si está marcada, permite que Jeedom no envíe los campos "Usuario" y "Contraseña" cuando se le solicite. Jeedom no buscará identificarse con el sitio / máquina remota.
-- una casilla de verificación "Permitir respuesta en blanco" : si está marcado, permite a Jeedom no esperar una respuesta o ignorar cualquier respuesta a la trama transmitida. En general, verificamos si Jeedom devuelve un "error de curvatura" : Respuesta vacía del servidor".
-- una casilla de verificación "Nunca informar errores" : permite no generar una alerta en caso de error.
-- un campo de tiempo de espera" : sin ser ingresado, el tiempo de espera de la solicitud es por defecto 2 segundos, de lo contrario, vale el valor ingresado.
-- un campo "Pruebas máximas" : Máximo 4 pruebas por defecto.
-- un campo "Usuario"" : para ingresar un nombre de usuario.
-- un campo "Contraseña"" : para ingresar una contraseña.
-
-# La elección de HTML
-
-![Guión HTML](../images/script_html.png)
-
-Le permite pasar una página web (archivo HTML) para recuperar un valor anterior. La sintaxis es la misma que para jquery.
-
-El campo de opción tiene un campo "URL de archivo HTML"" : Por lo tanto, este campo contiene el enlace a la máquina que aloja el archivo HTML en cuestión.
-
-# La elección XML
-
-![Guión XML](../images/script_xml.png)
-
-Le permite recuperar xml y buscar específicamente un valor en él.
-
-El campo de opción tiene un campo "URL del archivo XML"" : este campo contiene el enlace a la máquina que aloja el archivo XML en cuestión.
+> Hay que evitar, en la medida de lo posible, los caracteres especiales en la ruta del script o en sus parámetros. Los caracteres permitidos son: números y letras (mayúsculas o minúsculas).
 
 > **Importante**
 >
-> Solo se pueden recuperar los valores, no se pueden recuperar los atributos.
+> En el campo de consulta (para http, json, xml), puedes introducir json; solo tienes que anteponerle `json::`, ejemplo `json::{"clef":"valeur"}`
 
-# La elección de JSON
+# La opción HTTP
 
-![Guión JSON](../images/script_json.png)
+![ejemplo](../images/exemple.png)
 
-Permite recuperar json y buscar específicamente un valor en él.
+Permite acceder a una URL u obtener la respuesta de una URL.
 
-El campo de opción tiene un campo "URL de archivo JSON"" : este campo, por lo tanto, contiene el enlace a la máquina que aloja el archivo JSON en cuestión.
+- una casilla de selección «No verificar SSL»: si se marca, permite que Jeedom no envíe los campos «Usuario» y «Contraseña» en la solicitud. Jeedom no intentará autenticarse en el sitio web o equipo remoto.
+- una casilla de selección «Permitir respuesta vacía»: si se marca, permite que Jeedom no espere una respuesta o que ignore cualquier respuesta a la trama enviada. Por lo general, se marca si Jeedom nos devuelve un «Error de Curl: respuesta vacía del servidor».
+- una casilla de selección «No notificar nunca los errores»: permite no enviar ninguna alerta en caso de error.
+- un campo «timeout»: si no se rellena, el tiempo de espera de la solicitud es, por defecto, de 2 segundos; en caso contrario, es el valor introducido.
+- un campo «Pruebas máximas»: 4 pruebas como máximo por defecto.
+- un campo «Usuario»: para introducir un nombre de usuario.
+- un campo «Contraseña»: para introducir una contraseña.
 
-# Exemples
+# La opción HTML
 
-## Http : Pilotando una Vera
+![script HTML](../images/script_html.png)
 
-El ejemplo se basa en una Vera y consiste en conducir una bombilla regulable. No me detendré en cómo controlar una Vera por solicitud http, el foro de TLD está lleno de respuestas. Además, el ejemplo corresponde a mi tipo de material y tendrá que adaptarse al suyo.
+Permite recorrer una página web (archivo HTML) para obtener un valor de la misma. La sintaxis es la misma que la de jQuery.
 
-> **Punta**
+El campo de opciones incluye un campo denominado «URL del archivo HTML»: este campo contiene, por tanto, el enlace al servidor que aloja el archivo HTML en cuestión.
+
+# La opción XML
+
+![script XML](../images/script_xml.png)
+
+Permite recuperar un archivo XML y buscar un valor concreto en él.
+
+El campo de opciones incluye un campo denominado «URL del archivo XML»: este campo contiene, por tanto, el enlace al servidor que aloja el archivo XML en cuestión.
+
+> **Importante**
 >
-> Un método para quienes buscan a tientas escribir solicitudes http, primero valide la sintaxis en su navegador y solo luego vaya a la configuración en Jeedom. Cuando una secuencia de comandos de Acción no funciona, cambiar a la secuencia de comandos Información / Otro le permite ver el error devuelto.
+> Solo es posible recuperar valores; los atributos no se pueden recuperar.
 
-Vamos a ir :
+# La opción JSON
 
-- Creamos equipos : por ejemplo COCINA LUM (creo que todos tenemos una cocina a mano)
-- Lo asociamos con un objeto padre : por ejemplo VERA, me permite centralizar todos los pedidos relacionados con VERA en un solo padre.
+![script JSON](../images/script_json.png)
+
+Permite recuperar datos JSON y buscar un valor concreto en ellos.
+
+El campo de opciones incluye un campo denominado «URL del archivo JSON»: este campo contiene, por tanto, el enlace al servidor que aloja el archivo JSON en cuestión.
+
+# Ejemplos
+
+## HTTP: Control de un Vera
+
+El ejemplo se basa en un dispositivo Vera y consiste en controlar una bombilla regulable. No voy a extenderme sobre cómo controlar un dispositivo Vera mediante una solicitud HTTP, ya que el foro de TLD está repleto de respuestas al respecto. Además, el ejemplo se ajusta a mi tipo de equipo y deberá adaptarse al tuyo.
+
+> **Consejo**
+>
+> Un consejo para quienes tienen dificultades a la hora de escribir solicitudes HTTP: comprueba primero la sintaxis en tu navegador y solo después pasa a la configuración en Jeedom. Cuando un script de acción no funciona, cambiar a un script de información u otro tipo permite ver el error devuelto.
+
+Vamos allá:
+
+- Creamos un dispositivo: por ejemplo, LUM COCINA (creo que todos tenemos una cocina a mano)
+- Se asocia a un objeto principal: por ejemplo, VERA; a mí me permite centralizar todos los controles relacionados con VERA en un único objeto principal.
 - Elige tu categoría.
-- Active su equipo, no marque visible, veremos un poco más tarde cómo asociarlo con uno virtual (más sexy, más WAF)
-- Para la actualización automática, no coloque nada, es un comando de impulso vinculado a presionar un botón o un escenario !
-- Agregar un comando de script
-- Recuerda guardar
+- Activa tu equipo, no marques la casilla «visible»; ya veremos más adelante cómo asociarlo a un dispositivo virtual (más atractivo, con mayor aceptación por parte de la pareja).
+- Para la actualización automática, no introduzcas nada, ¡se trata de un comando por impulsos vinculado a la pulsación de un botón o a un escenario!
+- Añadir un comando de script
+- No olvides hacer una copia de seguridad
 
-Explicaciones :
+Explicaciones:
 
-- Nombre : 100% porque prenderemos una luz a plena potencia
-- Tipo de script : http
-- Tipo : Acción (este es un comando)
-- Subtipo : Por defecto
-- Petición :
+- Nombre: 100 %, ya que vamos a encender una luz a plena potencia
+- Tipo de script: http
+- Tipo: Acción (es un comando)
+- Subtipo: por defecto
+- Consulta:
 
-`` ''url
+```url
 http://<IP_VERA>:3480/data_request?id=lu_action&output_format=json&DeviceNum=12&serviceId=urn:upnp-org:serviceId:Dimming1&action=SetLoadLevelTarget&newLoadlevelTarget=100
-`` ''
+```
 
-> **Punta**
+> **Consejo**
 >
-> el "100" al final de la solicitud corresponde al porcentaje de potencia que se asignará, por lo que poner "0" al final de la solicitud corresponde a apagar la bombilla.
+> El «100» al final de la consulta corresponde al porcentaje de potencia que se va a asignar, por lo que poner «0» al final de la consulta equivale a apagar la bombilla.
 
-El botón "probar" le permite probar su pedido !
+¡El botón «prueba» te permite probar tu pedido!
 
-Por lo tanto, puede multiplicar pedidos en el mismo equipo, por ejemplo, haciendo un pedido al 60% para luz tenue, creando un tercero al 30% para viajes nocturnos que se combinarán en un escenario, etc
+Así pues, puedes crear varios controles en el mismo dispositivo, por ejemplo, configurando uno al 60 % para una luz tenue, creando un tercero al 30 % para los desplazamientos nocturnos y combinándolos en un escenario, etc.
 
-También es posible crear un comando de tipo slider colocando la etiqueta `#slider#` en la consulta :
+También es posible crear un control de tipo deslizador añadiendo la etiqueta `#slider#` en la consulta:
 
-`` ''url
+```url
 http://<IP_VERA>:3480/data_request?id=lu_action&output_format=json&DeviceNum=12&serviceId=urn:upnp-org:serviceId:Dimming1&action=SetLoadLevelTarget&newLoadlevelTarget=#slider#
-`` ''
+```
 
-> **Punta**
+> **Consejo**
 >
-> Si tu comando es de tipo mensaje puedes usar las etiquetas `#message#` y `#title#`, lo mismo para un comando de tipo de color con la etiqueta `#color#`, o tipo de control deslizante con `#slider#` o lista con `#select#`
+> Si tu comando es de tipo mensaje, puedes utilizar las etiquetas `#message#` y `#title#`, lo mismo ocurre con un comando de tipo «color» con la etiqueta `#color#`, o de tipo deslizante con `#slider#` o lista con `#select#`
 
-## Http : Enviar notificación a XBMC
+## HTTP: Enviar una notificación a XBMC
 
-Objetivo : Enviar una notificación a XBMC al abrir una puerta principal.
+Objetivo: Enviar una notificación a XBMC cuando se abra la puerta de entrada.
 
-- Nombre : EMPUJE XBMC
-- Tipo de script : http
-- Tipo : Acción (este es un comando)
-- Sub-tipo : Por defecto
-- Petición :
+- Nombre: PUSH XBMC
+- Tipo de script: http
+- Tipo: Acción (es un comando)
+- Subtipo: fallo
+- Consulta:
 
-`` ''url
-http://IP_DE_XBMC:8080/jsonrpc?request={ %22jsonrpc%22:%222.0%22,%22method%22:%22GUI.ShowNotification%22,%22params%22:{ %22title%22:%22Mouvement% 20Détecté%22,%22message%22:%22Porte% 20Entrée%22},%22id%22:1}
-`` ''
+```url
+http://IP_DE_XBMC:8080/jsonrpc?request={ %22jsonrpc%22:%222.0%22,%22method%22:%22GUI.ShowNotification%22,%22params%22:{ %22title%22:%22Mouvement%20Détecté%22,%22message%22:%22Porte%20Entrée%22},%22id%22:1}
+```
 
-Depende de usted probar esto en un escenario, por ejemplo !
+¡Prueba esto en un escenario, por ejemplo!
 
-API XBMC [aquí](http://wiki.xbmc.org/index.php?title=JSON-RPC_API/v6) (solo los campos marcados como "obligatorios" son obligatorios)
+API de XBMC [aquí](http://wiki.xbmc.org/index.php?title=JSON-RPC_API/v6) (solo son obligatorios los campos marcados como «required»)
 
-Objetivo : Enviar una notificación a XBMC cuando la temperatura descienda por debajo de cierto umbral
+Objetivo: Enviar una notificación a XBMC cuando la temperatura descienda por debajo de un umbral determinado
 
-Toma el ejemplo de arriba :
+Fíjate en el ejemplo anterior:
 
-- reemplace 'Movimiento% 20 detectado' por 'Riesgo% 20 de% 20 congelado'
-- reemplace `Puerta%20Entrada` con `Temperatura%20exterior%20:% 20#[EXTERIEUR][EXTERIEUR][TEMPERATURE]#`
+- sustituir `Mouvement%20Détecté` por `Risque%20de%20gel`
+- sustituir `Porte%20Entrée` por `Température%20extérieur%20:%20#[EXTERIEUR][EXTERIEUR][TEMPERATURE]#`
 
-Prueba en un escenario `#[EXTERIEUR][EXTERIEUR][TEMPERATURE]# < 5` par exemple
+Pruébalo en un escenario `#[EXTERIEUR][EXTERIEUR][TEMPERATURE]# < 5` por ejemplo
 
-Acción : Inicie el script, a través de un equipo virtual, vinculado a su script !
+Acción: ¡Ejecuta el script a través de un dispositivo virtual vinculado a tu script!
 
-## SCRIPT
+## GUION
 
-El más bonito pero no el más fácil de explicar.
+Es lo más divertido, pero no lo más fácil de explicar.
 
-**Prerrequisitos : **
+**Requisitos previos: saber desarrollar un script**
 
->**Importante**
+>**IMPORTANTE**
 >
-> - ).
-> - .
-> - . .
+> - Si el script que aparece en primera posición en la línea de comandos contiene una línea shebang, el complemento script iniciará un shell que lo ejecutará siguiendo la directiva de la primera línea (shebang).
+> - Si el primer elemento de la línea de comandos es un ejecutable reconocido por el sistema, por ejemplo `/usr/bin/python3`, el complemento de script iniciará un shell que ejecutará esta línea de comando.
+> - Si el script que aparece en primera posición en la línea de comandos no contiene una línea shebang Y el primer elemento de la línea de comandos no es un ejecutable reconocido por el sistema, la extensión de tu script debe coincidir obligatoriamente con su tipo. De hecho, el complemento de script se basa entonces en la extensión del script para determinar el ejecutable que debe ejecutarse.
 
- .php .py . ..
+En este último caso, si el nombre de tu archivo no termina en .php, .py, .pl o .rb, el complemento de script iniciará un shell que lo ejecutará como en la línea de comandos.
 
- :
+Ejemplos de líneas shebang:
 
-`` ''
-#!/ bin / csh -f
-#!/ bin / ksh
-#!/ usr / bin / env python3
-#!/ usr / bin / env php
-#!/ usr / bin / env nodo
-`` ''
+```
+#!/bin/csh -f
+#!/bin/ksh
+#!/usr/bin/env python3
+#!/usr/bin/env php
+#!/usr/bin/env node
+```
 
-El script de monitoreo de temperatura de Raspberry servirá como un ejemplo para usar el tipo de script : Script
+El script de monitorización de la temperatura de la Raspberry servirá de ejemplo para el uso de este tipo de script: Script
 
-Después de descargar el script, el botón "Examinar" le permite seleccionar el archivo temp\_rasp.php.
+Una vez descargado el script, el botón «Examinar» te permite seleccionar el archivo temp\_rasp.php.
 
-Por curiosidad, puede ir y ver el contenido del archivo presionando el botón "Editar", debe obtener el siguiente código :
+Si tienes curiosidad, puedes ver el contenido del archivo pulsando el botón «Editar»; deberías obtener el siguiente código:
 
-Este es un script php que se puede reutilizar fuera de Jeedom !
+¡Este es un script PHP que se puede reutilizar perfectamente fuera de Jeedom!
 
-`` ''php
+```php
 <?php
 $temp = shell_exec("cat /sys/class/thermal/thermal_zone0/temp");
 $temp = $temp / 1000;
 $temp = round($temp,1);
 echo $temp;
 ?>
- `` ''
+ ```
 
-Nota : concretamente, es la función php "echo" la que le dará el valor a Jeedom
+Nota: en la práctica, es la función «echo» de PHP la que asignará el valor a Jeedom
 
 ### Los parámetros
 
-Obtenga la información de Jeedom para usarla en un script. La recuperación depende del tipo de script utilizado :
+Recuperar la información de Jeedom para utilizarla en un script. La recuperación depende del tipo de script que se utilice:
 
-- En la linea : `/var/www/html/plugins/script/data/my_script.php my_value`, el argumento `my_value` est une chaîne de caractères (fixe) récupérée dans le Guión php dans le tableau d'arguments `$argv` voir <https://www.php.net/manual/fr/reserved.variables.argv.php> para más detalles.
-- Vimos anteriormente que era posible recuperar valores dinámicos de Jeedom.
-- En la linea : `/var/www/html/plugins/script/datos/radio.py VOL #slider#`, el argumento `#slider#` se recupera de esta manera `$argv[2]`. Cuando Jeedom ejecuta el script, reemplazará automáticamente `#slider#` por el valor (numérico) del control deslizante. consulte Google para obtener detalles sobre la recuperación de parámetros en Python.
+- En la línea: `/var/www/html/plugins/script/data/my_script.php my_value`, el argumento `my_value` es una cadena de caracteres (fija) obtenida del script PHP en la matriz de argumentos `$argv` ver <https://www.php.net/manual/fr/reserved.variables.argv.php> para más información.
+- Ya hemos visto anteriormente que es posible recuperar valores dinámicos desde Jeedom.
+- En la línea: `/var/www/html/plugins/script/data/radio.py VOL #slider#`, el argumento `#slider#` se recupera de esta manera `$argv[2]`. Cuando Jeedom ejecute el script, sustituirá automáticamente `#slider#` mediante el valor (numérico) del control deslizante. Consulta Google para obtener más detalles sobre cómo recuperar parámetros en Python.
 
-- Más fuerte : Potencialmente, todas las variables accesibles por Jeedom pueden ser utilizadas por el complemento de script :
-  - Desea recuperar el valor de la temperatura de la cocina para almacenarla fuera de Jeedom ?
-  - Saltar `#[MAISON][CUISINE][Température]#` como parámetro del script y Jeedom lo reemplazará con el valor leído al enviar.
+- Más potente: en principio, todas las variables a las que puede acceder Jeedom pueden ser utilizadas por el complemento de script:
+  - ¿Quieres recuperar el valor de la temperatura de la cocina para guardarlo en un historial fuera de Jeedom?
+  - Siguiente `#[MAISON][CUISINE][Température]#` como parámetro del script y Jeedom lo sustituirá por el valor leído en el momento del envío.
 
-Recomendación para probar los parámetros en el script php :
+Recomendación para probar los parámetros en el script PHP:
 
-`` ''php
-si (isset($argv)) {
-    foreach ($argv como $arg) {
+```php
+if (isset($argv)) {
+    foreach ($argv as $arg) {
         $argList = explode('=', $arg);
-        si (isset($argList[0]) && isset($argList[1])) {
+        if (isset($argList[0]) && isset($argList[1])) {
             $_GET[$argList[0]] = $argList[1];
         }
     }
 }
-`` ''
+```
 
-## XSolo ML
+## XML sencillo
 
-Aquí está el formato del XML estándar :
+Este es el formato típico del XML:
 
-`` ''xml
+```xml
 <root>
     <led0>1</led0>
     <leds>
         <led1>toto</led1>
     </leds>
 </root>
-`` ''
+```
 
-Si desea el valor de led0 en la consulta, coloque led0. Si vous voulez la valeur de la led1 qui est le fils de leds vous mettez leds &gt; led1.
+Si quieres obtener el valor de led0 en la consulta, escribe led0. Si quieres obtener el valor de led1, que es un elemento de leds, escribe leds &gt; led1.
 
-Notez que l'élément racine &lt;root&gt; n'est pas à préciser dans le champ Petición.
+Ten en cuenta que no es necesario especificar el elemento raíz &lt;root&gt; en el campo de consulta.
 
 ## XML complejo
 
-`` ''xml
+```xml
 <root>
     <led0>1</led0>
     <leds>
@@ -287,15 +287,15 @@ Notez que l'élément racine &lt;root&gt; n'est pas à préciser dans le champ P
         <led1>tata</led1>
     </leds>
 </root>
- `` ''
+ ```
 
-La sintaxis es :
+La sintaxis es:
 
-`leds > 1 > led1` que da tata en respuesta, siendo 1 el número de fila de la matriz !
+`leds > 1 > led1` ¡que devuelve «tata» como respuesta, siendo 1 el número de índice de la matriz!
 
 ## XML más complejo
 
-`` ''xml
+```xml
 <AKT_Data ID="SMS-Liste" ZeitSt="01.05.2017 18:55">
     <MesPar DH="HBCHa" StrNr="2167" Typ="02" Var="02">
         <Name>Tresa - Ponte Tresa, Rocchetta</Name>
@@ -331,50 +331,50 @@ La sintaxis es :
         <Wert Typ="min24">500.64</Wert>
     </MesPar>
 </AKT_Data>
-`` ''
+```
 
-Para recuperar información del campo Wert del primer bloque:
+Para recuperar la información del campo «Wert» del primer bloque:
 
-`MesPar>0>Wert>0` que por lo tanto devuelve "268.56 "
+`MesPar>0>Wert>0` que, por lo tanto, devuelve «268,56»
 
-Para devolver el siguiente elemento en la "estructura" de Wert, solo tiene que indicar el número de pedido en la estructura. Lo que da para el elemento `<Wert Typ="delta24"> 0.051</Wert> ` el siguiente código :
+Para devolver el siguiente elemento de la «estructura» Wert, basta con indicar el número de orden en la estructura. Lo que da como resultado, para el elemento `<Wert Typ="delta24">0.051</Wert>` el siguiente código:
 
 `MesPar>1>Wert>2`
 
-Para pasar al siguiente bloque "MyPar", debe cambiar el índice en consecuencia : el 1 por 2, por ejemplo.
+Para pasar al siguiente bloque «MesPar», hay que cambiar el índice en consecuencia: el 1 por 2, por ejemplo.
 
-Atención : Si el orden cambia en el archivo XML, la solicitud ya no funciona. Será necesario reajustar la solicitud de acuerdo con el pedido devuelto.
+ATENCIÓN: Si en el archivo XML cambia el orden, la consulta deja de funcionar. Será necesario adaptar la consulta en función del orden devuelto.
 
 ## JSON
 
-Al igual que el tipo XML, es posible leer información de un retorno JSON.
+Al igual que con el formato XML, es posible leer información procedente de una respuesta JSON.
 
-Para explicarlo, me basaré en información JSON con la aplicación Sickbeard (bouh ... cpasbien) pero aquí solo la técnica es primordial, no la herramienta!
+Para explicarlo, me basaré en la información JSON de la aplicación Sickbeard (¡buuu… no está bien!), pero aquí lo que importa es solo la técnica, ¡no la herramienta!
 
-El acceso a este archivo es posible utilizando la siguiente URL :
+Se puede acceder a este archivo a través de la siguiente URL:
 
-`http://<IP_DELAMACHINEQUIEBERGESICKBEARD>:8083/api/XXXX/?cmd=historiallimit=3`
+`http://<IP_DELAMACHINEQUIEBERGESICKBEARD>:8083/api/XXXX/?cmd=history&limit=3`
 
-Nota : XXXX es el número de clave API específico de cada SICKBEARD.
+NOTA: XXXX es el número de clave API específico de cada SICKBEARD.
 
-En primer lugar, antes de iniciar la configuración del complemento de script JSON, se trata de identificar correctamente la información para recuperar., porque aquí vamos a integrar una noción de matriz en los retornos.
+En primer lugar, antes de empezar a configurar el plugin de script JSON, hay que identificar correctamente la información que se va a recuperar, ya que aquí vamos a incorporar el concepto de matriz en los resultados.
 
-Valide la visualización de información desde su navegador (prueba en Chrome).
+Comprueba que la información se muestra correctamente en tu navegador (probado en Chrome).
 
-Ejemplo de devolución :
+Ejemplo de respuesta:
 
-`` ''json
+```json
 {
     "data": [
         {
             "date": "2014-09-10 01:37",
             "episode": 4,
             "provider": "RNT",
-            "quality": "SD-TV",
+            "quality": "SD TV",
             "resource": "XXX",
-            "recurso_ruta": "XXXX",
+            "resource_path": "XXXX",
             "season": 2,
-            "mostrar nombre": "Totovaalaplage T2E4",
+            "show_name": "Totovaalaplage S2E4",
             "status": "Downloaded",
             "tvdbid": XXXXX
         },
@@ -382,11 +382,11 @@ Ejemplo de devolución :
             "date": "2014-09-10 01:36",
             "episode": 3,
             "provider": "RNT",
-            "quality": "SD-TV",
+            "quality": "SD TV",
             "resource": "XXXX",
-            "recurso_ruta": "XXX",
+            "resource_path": "XXX",
             "season": 2,
-            "mostrar nombre": "Totovaalaplage T2E3",
+            "show_name": "Totovaalaplage S2E3",
             "status": "Downloaded",
             "tvdbid": XXXXX
         },
@@ -394,11 +394,11 @@ Ejemplo de devolución :
             "date": "2014-09-10 01:21",
             "episode": 1,
             "provider": "Cpasbien",
-            "quality": "SD-TV",
+            "quality": "SD TV",
             "resource": "XXXX",
-            "recurso_ruta": "XXXX",
+            "resource_path": "XXXX",
             "season": 1,
-AQUÍ --> "mostrar_nombre": "Totovaplusauski pero Totovaalaplage S1E1",
+ICI -->     "show_name": "Totovaplusauski mais Totovaalaplage S1E1",
             "status": "Snatched",
             "tvdbid": XXXX
         }
@@ -406,43 +406,43 @@ AQUÍ --> "mostrar_nombre": "Totovaplusauski pero Totovaalaplage S1E1",
     "message": "",
     "result": "success"
 }
-`` ''
+```
 
-En la hipótesis en la que nos gustaría devolver el show\_name del tercer elemento en php (marcado AQUÍ), tendríamos que hacer : data> 2> show\_name, el índice de matriz de retorno que comienza en Cero.
+En el caso de que quisiéramos devolver el «show\_name» del tercer elemento en PHP (como se indica AQUÍ), habría que hacer lo siguiente: data > 2 > show\_name, ya que el índice del array de retorno empieza por cero.
 
-En este ejemplo, el botón "Prueba" devolverá "Totovaplusauski pero Totovaalaplage S1E1".
+En este ejemplo, al pulsar el botón «Probar» obtendremos como resultado «Totovaplusauski pero Totovaalaplage S1E1».
 
-Aclaraciones :
+Notas:
 
-Tenga en cuenta la sintaxis del comando Consulta, es de tipo element0> array index> element1
+Toma nota de la sintaxis del comando «Consulta»: es del tipo elemento0 > índice de la matriz > elemento1
 
-Desventajas :
+Inconvenientes:
 
-- este método solo permite recuperar un elemento a la vez.
-- Si desea devolver todos los valores de "show\_name", lamentablemente esto no es posible, tendrá que duplicar el script tantas veces como sea necesario.
+- Este método solo permite recuperar un elemento cada vez.
+- Si se desea mostrar todos los valores de «show\_name», lamentablemente no es posible; habrá que duplicar el script tantas veces como sea necesario.
 
 ## HTML
 
-Aquí intentaremos recuperar el último FML.
+Aquí vamos a intentar descargar la última versión de VDM.
 
-Primero necesitas configurar la url :
+En primer lugar, hay que configurar la URL:
 
 ``http://www.viedemerde.fr``
 
-Entonces tienes que encontrar el "camino" de la última FML. Para hacer esto, vaya al sitio, luego haga clic derecho en el elemento deseado y luego inspeccione el elemento, obtendrá :
+A continuación, hay que encontrar la «ruta» del último VDM. Para ello, hay que ir a la página web, hacer clic con el botón derecho del ratón sobre el elemento deseado e inspeccionar el elemento; se obtiene:
 
-![Exemple HTML 1](../images/exemple_HTML_1.png)
+![Ejemplo HTML 1](../images/exemple_HTML_1.png)
 
-Esta es la parte más compleja y requiere un pequeño análisis. Aquí mi texto está en una etiqueta "a" que está en un elemento de tipo p que es un artículo de publicación de clase div "". Así que tengo que seleccionar el primer elemento div de la clase "post" y "article", luego el primer elemento p y obtengo todo en las etiquetas "a" que contiene. Entonces tengo : "div.post.article:primero p:primero un".
+Esta es la parte más compleja y la que requiere un poco de análisis. Aquí mi texto está dentro de una etiqueta «a», que a su vez se encuentra dentro de un elemento de tipo «p», que es un «div» de clase «post article». Por lo tanto, tengo que seleccionar el primer elemento `div` con las clases «post» y «article», luego el primer elemento `p` y recuperar todo lo que haya dentro de las etiquetas «a» que contenga. Así que tengo: «div.post.article:first p:first a».
 
-Entonces obtenemos :
+Así pues, obtenemos:
 
-![Exemple HTML VDM](../images/exemple_HTML_VDM.png)
+![Ejemplo HTML VDM](../images/exemple_HTML_VDM.png)
 
-Para una actualización en tiempo real, es posible poner una actualización cron.
+Para una actualización en tiempo real, se puede configurar una tarea Cron de actualización.
 
-> **Punta**
+> **Consejo**
 >
-> Al instalar un cron de actualización, Jeedom marcará automáticamente la casilla Evento, esto es completamente normal.
+> Al configurar una tarea Cron de actualización, Jeedom marcará automáticamente la casilla «Evento»; esto es totalmente normal.
 
-Aquí puedes imaginar un escenario que te envía por SMS la última FML.
+Bueno, pues ya te puedes imaginar un escenario en el que te envíe por SMS el último vídeo de «VDM».

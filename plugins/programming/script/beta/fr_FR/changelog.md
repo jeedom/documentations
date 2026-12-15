@@ -4,15 +4,23 @@
 >
 >Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte
 
+# 11/12/2026
+
+- Utilisation de `python3` pour les scripts Python sans shebang (corrige `python: not found` sous Debian 13)
+
+# 28/05/2026
+
+- Corrections sur les conditions des commandes json
+
+# 15/04/2026
+
+- Correction de l'erreur d'affichage des options pour un type "HTTP" lors de la création d'une commande alors que le type "script" est sélectionné à ce moment.
+- Support de la directive shebang pour les commandes scripts
+- Mise à jour de la documentation
+
 # 26/11/2025
 
 - Support des images d'équipement personnalisées (Jeedom 4.5)
-
-# xx/07/2025
-
-- Correction de l'erreur d'affichage des options pour un type "HTTP" lors de la création d'une commande alors que le type "script" est sélectionné à ce moment.
-- Traitement différent pour les commandes de type Script : le forçage de l'interpréteur selon une règle propre au plugin et qui est incompatible avec certains systèmes (python3 sous Debian 11+) est conditionné afin que le script soit lancé comme s'il l'était dans un shell sauf si le forçage de l'interpréteur est nécessaire.
-- Mise à jour de la documentation et petites corrections de celle-ci
 
 # 01/07/2024
 
@@ -85,4 +93,3 @@
 # 13/03/2018
 
 - Correction de bugs sur le refresh automatique des commandes
-

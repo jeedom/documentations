@@ -1,46 +1,54 @@
 # Script de registro de cambios
 
->**Importante**
+>**IMPORTANTE**
 >
->Como recordatorio si no hay información sobre la actualización, significa que solo se refiere a la actualización de documentación, traducción o texto
+>Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
+
+# 11/12/2026
+
+- Uso de `python3` para scripts de Python sin shebang (corregido `python: not found` en Debian 13)
+
+# 28/05/2026
+
+- Correcciones en las condiciones de los pedidos JSON
+
+# 15/04/2026
+
+- Se ha corregido el error de visualización de las opciones para el tipo «HTTP» al crear un comando cuando en ese momento se ha seleccionado el tipo «script».
+- Compatibilidad con la directiva «shebang» para los comandos de scripts
+- Actualización de la documentación
 
 # 26/11/2025
 
-- Soporte para imágenes de equipos personalizados (Jeedom 4.5)
-
-# xx/07/2025
-
-- .
--  : .
-- 
+- Compatibilidad con imágenes personalizadas de los dispositivos (Jeedom 4.5)
 
 # 01/07/2024
 
-- Arreglo del fallo
-- Aislamiento del sistema de actualización de equipos en cron para hacerlo más confiable
+- Corrección de errores
+- Aislamiento del sistema de actualización de equipos mediante cron para aumentar su fiabilidad
 
 # 06/05/2024
 
-- Cambio interno para evitar efectos secundarios no deseados. La función "actualizar" de la clase *guion* pasó a llamarse "refreshAllInfo" y el de la clase *scriptCmd* pasó a llamarse "refreshInfo". Si utilizó estos métodos en sus escenarios de bloques de código, debe corregirlos.
+- Cambio interno para evitar efectos secundarios no deseados. La función «refresh» de la clase *script* ha pasado a llamarse «refreshAllInfo» y la de la clase *scriptCmd* ha pasado a llamarse «refreshInfo». Si utilizabas estos métodos en tus escenarios de bloques de código, debes corregirlos.
 
-# 01/11/2024
+# 11/01/2024
 
-- Se corrigió un error al actualizar los comandos de información durante una acción
+- Se ha corregido un error en la actualización de los comandos de información durante una acción
 
-# 01/10/2024
+# 10/01/2024
 
-- Se corrigió un error al obtener solicitudes de tipo http
+- Se ha corregido un error en las solicitudes HTTP de tipo GET
 
 # 08/01/2024
 
-- Preparándose para el apuro 4.4
-- Eliminación del editor de secuencias de comandos integrado para cambiar al principal
-- Soporte para etiquetas en URL de comandos de tipo xml, json y html como ya estaba en los comandos http
-- Mejor compatibilidad con json en acciones de tipo http, json y xml (lea atentamente la documentación para saber cómo hacerlo))
+- Preparación para Jeedom 4.4
+- Eliminación del editor de scripts integrado para pasar a utilizar el del núcleo
+- Compatibilidad con etiquetas en las URL de los pedidos de tipo XML, JSON y HTML, tal y como ya ocurría con los pedidos HTTP.
+- Mejor compatibilidad con JSON en las acciones de tipo http, json y xml (lee atentamente la documentación para saber cómo hacerlo)
 
 # 17/10/2022
 
-- Lista de comandos de actualización para Jeedom v4.3
+- Actualización de la lista de comandos para Jeedom v4.3
 
 # 24/06/2020
 
@@ -48,41 +56,40 @@
 
 # 14/05/2020
 
-- Corrección de un error en la actualización de los comandos de información después de una acción
-- Mover scripts de núcleo / recursos en los datos (una actualización importante que hacer y si no se hace podría causar la pérdida de todos los scripts en futuras actualizaciones de núcleo)
+- Se ha corregido un error en la actualización de los comandos de información tras una acción
+- Traslado de los scripts de «core/recursos» a «data» (actualización importante que hay que realizar y que, de no hacerse, podría provocar la pérdida de todos los scripts en futuras actualizaciones del núcleo)
 
 # 12/05/2020
 
-- Posibilidad de agregar un retraso para actualizar los comandos de información después de una acción
+- Posibilidad de añadir un retraso en la actualización de los comandos de información tras una acción
 
 # 31/03/2020
 
-- Correcciones de errores
+- Corrección de errores
 
 # 01/08/2019
 
-- Soporte para php 7.3
+- Compatibilidad con PHP 7.3
 
 # 05/06/2018
 
-- Seguridad mejorada del directorio de recursos
+- Mejora de la seguridad del directorio de recursos
 
-# 05/25/2018
+# 25/05/2018
 
-- Interfaz mejorada
-- Agregar un mensaje si el json no es válido o no es decodificable
-- Adición de un campo para configurar comandos de tipo de selección
+- Mejora de la interfaz
+- Añadir un mensaje si el JSON no es válido o no se puede descodificar
+- Se ha añadido un campo para configurar los controles de tipo «select»
 
 # 25/04/2018
 
-- Actualizando el documento
-- Guardar el script ya no cierra su ventana de edición
+- Actualización de la documentación
+- Al guardar el script, ya no se cierra la ventana de edición del mismo
 
-# 03/30/2018
+# 30/03/2018
 
-- Corrección de la pérdida del icono
+- Corrección de la desaparición del icono
 
-# 03/13/2018
+# 13/03/2018
 
-- Corrección de errores en la actualización automática de pedidos
-
+- Corrección de errores en la actualización automática de los comandos

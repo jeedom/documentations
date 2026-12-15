@@ -1,88 +1,95 @@
-# Changelog script
+# Changelog Script
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
+
+# 11/12/2026
+
+- Using `python3` for Python scripts without a shebang (corrected) `python: not found` on Debian 13)
+
+# 28/05/2026
+
+- Corrections to the JSON command conditions
+
+# 15/04/2026
+
+- Fixed an issue where options for the "HTTP" type were displayed when creating a command while the "script" type was selected at that time.
+- Support for the shebang directive in script commands
+- Documentation Update
 
 # 26/11/2025
 
-- Support for custom equipment images (Jeedom 4.5)
-
-# xx/07/2025
-
-- .
--  : .
-- 
+- Support for custom device images (Jeedom 4.5)
 
 # 01/07/2024
 
 - Bug fix
-- Isolation of the equipment update system on cron to make it more reliable
+- Isolating the cron-based equipment update system to improve its reliability
 
-# 05/06/2024
+# 06/05/2024
 
-- Internal change to avoid unwanted side effects. The "refresh" function of the class *script* was renamed "refreshAllInfo" and that of the class *scriptCmd* was renamed "refreshInfo". If you used these methods in your code block scenarios you need to correct them.
+- Internal change to avoid unintended side effects. The "refresh" method in the *script* class has been renamed "refreshAllInfo," and the "refresh" method in the *scriptCmd* class has been renamed "refreshInfo." If you were using these methods in your code block scenarios, you will need to update them.
 
-# 01/11/2024
+# 11/01/2024
 
-- Fixed a bug when updating info commands during an action
+- Fixed a bug related to updating info commands during an action
 
 # 10/01/2024
 
-- Fixed a bug on get http type requests
+- Fixed a bug related to GET requests of type HTTP
 
-# 01/08/2024
+# 08/01/2024
 
-- Preparing for jeedom 4.4
-- Removal of the integrated script editor to switch to the core one
-- Support for tags in URLs of xml, json & html type commands as it was already on http commands
-- Better json support in http, json and xml type actions (read the documentation carefully to know how to do this))
+- Preparing for Jeedom 4.4
+- Removal of the built-in script editor to switch to the one in the core
+- Support for tags in the URLs of commands of types XML, JSON, and HTML, as was already the case with HTTP commands
+- Improved JSON support for HTTP, JSON, and XML actions (be sure to read the documentation to learn how to use them)
 
-# 10/17/2022
+# 17/10/2022
 
-- Update command list for Jeedom v4.3
+- Updated list of commands for Jeedom v4.3
 
-# 6/24/2020
+# 24/06/2020
 
-- Correction of the interface
+- Interface fixes
 
-# 05/14/2020
+# 14/05/2020
 
-- Correction of a bug on the update of the info commands following an action
-- Moving core / resource scripts in data (important update to do and if not done could cause the loss of all scripts in future core updates)
+- Fixed a bug related to updating info commands following an action
+- Moving scripts from core/resources to data (this is an important update that must be performed; failure to do so may result in the loss of all scripts during future core updates)
 
-# 05/12/2020
+# 12/05/2020
 
-- Possibility of adding a delay to update information commands following an action
+- Option to add a delay to the refresh of information commands following an action
 
 # 31/03/2020
 
-- Bugfix
+- Bug fixes
 
-# 08/01/2019
+# 01/08/2019
 
-- Support for php 7.3
+- PHP 7.3 Support
 
-# 06/05/2018
+# 05/06/2018
 
-- Improved security of the resource directory
+- Improved security for the resource directory
 
-# 05/25/2018
+# 25/05/2018
 
-- Improved interface
-- Adding a message if the json is invalid or not decodable
-- Addition of a field to configure select type commands
+- Interface Improvements
+- Add a message if the JSON is invalid or cannot be parsed
+- Add a field to configure select-type commands
 
-# 04/25/2018
+# 25/04/2018
 
-- Updating the doc
-- Saving the script no longer closes its editing window
+- Documentation Update
+- Saving the script no longer closes the script editor window
 
-# 03/30/2018
+# 30/03/2018
 
-- Correction of the loss of the icon
+- Fixed the missing icon issue
 
-# 03/13/2018
+# 13/03/2018
 
-- Correction of bugs on the automatic refresh of orders
-
+- Bug fixes related to the automatic refresh of commands
