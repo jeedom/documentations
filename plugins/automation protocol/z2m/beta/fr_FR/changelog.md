@@ -4,6 +4,16 @@
 >
 >S'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte.
 
+- La commande **Rafraîchir** ne demande plus à Zigbee2MQTT les valeurs qui ne peuvent pas être lues à la demande (évite les erreurs "No converter available")
+- Correction de **Arrêter l'inclusion** qui rouvrait le réseau Zigbee pendant 180 s au lieu de le fermer (Zigbee2MQTT 2.x)
+- Correction d'un soucis du bouton de mise à jour du firmware qui n'était pas visible en mode ember
+- Ajout d'une option pour corriger le bootloader si la mise a jour du firmware sur luna a échoué
+
+# 11/04/2026
+
+- Aucun changement sur le plugin, cette mise à jour n'est la que pour tester un nouveau systeme de traduction et de gestion de documentation
+- Correction de bugs
+
 # 09/04/2026
 
 - Modification de la vérification de l’état du démon pour éviter les faux positifs
