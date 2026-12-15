@@ -1,67 +1,67 @@
-# Spotify Connect plugin
+# Spotify Connect Plugin
 
-This plugin allows you to retrieve the status of Spotify Connect players and to control them through Jeedom.
+This plugin allows you to retrieve the status of Spotify Connect players and control them through Jeedom.
 
-# Configuration
+# Setup
 
-## Plugin configuration
+## Plugin Configuration
 
-Like any Jeedom plugin, the plugin **Spotify Connect** must be activated after installation. Once activated you must link jeedom with your Spotify account to do this you must go to plugin -> plugin management -> Spotify then click on the button to link with a user account.
+Like any Jeedom plugin, the **Spotify Connect** plugin must be enabled after installation. Once enabled, you must link Jeedom to your Spotify account. To do this, go to Plugins > Plugin Management > Spotify, then click the button to link to a user account.
 
-### Discovery of readers
+### Readers' Picks
 
-Spotify Connect players are automatically discovered when in use. It is therefore sufficient to launch a media playback on the Spotify Connect equipment and to wait 30 seconds to see the player automatically appear in Jeedom.
+Spotify Connect players are automatically detected when they are in use. Simply start playing media on the Spotify Connect device and wait 30 seconds for the player to automatically appear in Jeedom.
 
-You can also click on the button **Synchronize the list of readers** to force this discovery.
+You can also click the **Synchronize Player List** button to force this discovery.
 
 ### Polling frequency
 
-In order to save a maximum of resources, the plugin uses 2 different refresh rates depending on the state of the Spotify Connect equipment :
+To conserve as many resources as possible, the plugin uses two different refresh rates depending on the status of the Spotify Connect devices:
 
-- **No equipment is playing** : the plugin will query the Spotify servers at the **Refresh rate** standard 20 seconds by default.
-- **At least one device is being read** : the plugin will then query the Spotify servers at a higher frequency (**Refresh rate during playback** set to 5 seconds by default).
-
->**IMPORTANT**
->
->We advise you not to modify these settings at the risk of seeing your Spotify account blocked for several tens of minutes due to a too high polling frequency..
-
-### Linking user accounts
-
-The plugin allows you to connect to 2 separate Spotify Connect accounts.
-
-To do so, all you have to do is check the box to activate the user and then save. Then click on the button **Link to Jeedom** on each user in order to establish the connection between Spotify and Jeedom.
-
-### Special case of Chromecast
-
-It is normally not possible to launch a playback on a Spotify Connect device from the plugin *(this is a limitation of Spotify)* except for equipment of type **Chromecast**.
-
-Spotify does not allow third-party applications to play on a Chromecast device, you must follow this procedure to retrieve the 2 necessary cookies *(with Google Chrome browser)* :
-
-- Appointment [at this address](https://open.spotify.com/) and log in if necessary,
-- Press the F12 key on the keyboard then head to the tab **Application** in the window that opened,
-- Check that you are in **Storage → Cookies → https://open.spotify.com** in the left menu,
-- Search via the field **Search / Filter** while typing ``sp_``,
-- Finally retrieve the cookie values ``sp_key`` and ``sp_dc`` and enter them in the fields provided for this purpose in the plugin configuration.
+- **No device is currently playing**: The plugin will query the Spotify servers at the standard **refresh rate** of 20 seconds by default.
+- **At least one device is currently playing**: the plugin will then query the Spotify servers more frequently (**Refresh rate during playback** set to 5 seconds by default).
 
 >**IMPORTANT**
 >
->This function is neither authorized by Spotify nor documented by Google, so it cannot be officially supported by Jeedom SAS. It works for less than 50% of users (depends on external parameter that we unfortunately cannot define).
+>We recommend that you do not change these settings, as doing so may cause your Spotify account to be blocked for several tens of minutes due to an excessively high query rate.
+
+### Linking User Accounts
+
+The plugin allows you to connect to two separate Spotify Connect accounts.
+
+To do this, simply check the box to activate the user and then save. Next, click the **Link to Jeedom** button for each user to establish the connection between Spotify and Jeedom.
+
+### Special Case: Chromecast
+
+It is normally not possible to start playback on a Spotify Connect device from the plugin *(this is a limitation of Spotify)* except for devices of the **Chromecast** type.
+
+Since Spotify does not allow third-party apps to start playback on a Chromecast device, you must follow these steps to retrieve the two required cookies *(using the Google Chrome browser)*:
+
+- Appointments [at this address](https://open.spotify.com/) and log in if necessary,
+- Press the F12 key on your keyboard, then go to the **Application** tab in the window that opened,
+- Make sure you're in **Storage → Cookies → https://open.spotify.com** in the left-hand menu,
+- Search using the **Search/Filter** field by typing ``sp_``,
+- Finally retrieve the cookie values ``sp_key`` and ``sp_dc`` and enter them in the fields provided for that purpose in the plugin's settings.
 
 >**IMPORTANT**
 >
->These cookies are specific to each user. It will therefore be necessary to repeat the operation for each of them by connecting each time to the Spotify account concerned.
-
-## Equipment configuration
-
-Equipments **Spotify Connect** do not have specific parameters except for equipment of the type **Chromecast** who, remember, are the only ones able to control the playback of a media.
-
-For this equipment, it will therefore be necessary to enter their IP address after making sure to have correctly entered the cookies expected in the configuration of the plugin (see paragraph **Special case of Chromecast**).
-
-The equipment has two controls for playing playlists : "play playlist "and" play URI" :
-
-- Play Playlist allows the equipment to play a playlist from your personal library. The order consists of two parts : the title of the desired plalist (place the exact name there without quotation marks) and option (only random is taken into account to play the songs randomly).
-- Play Playlist URI allows the equipment to play a playlist, an artist or a song available on Spotify thanks to its URI (a unique code linked to this element). To find it you must on the spotify web interface right click on the desired element (track, artist, playlist ...), select "share", hold ctrl (windows) or Alt (MAC) then "copy Spotify URI". Paste the line obtained in the URI box of the command.
+>This feature is neither authorized by Spotify nor documented by Google, so it cannot be officially supported by Jeedom SAS. It works for fewer than 50% of users (depending on an external parameter that we unfortunately cannot identify).
 
 >**IMPORTANT**
 >
->Chromecast equipment must be on the same local network as Jeedom.
+>These cookies are specific to each user. You will therefore need to repeat the process for each user, logging into the relevant Spotify account each time.
+
+## Device Setup
+
+**Spotify Connect** devices do not have any specific settings, except for **Chromecast**-type devices, which, as a reminder, are the only ones capable of controlling media playback.
+
+For these devices, you’ll need to enter their IP address after making sure you’ve correctly entered the required cookies in the plugin’s settings (see the section **Special Case: Chromecast**).
+
+The devices have two commands for playing playlists: "play playlist" and "play URI":
+
+- "Play Playlist" allows you to have the device play a playlist from your personal library. The command consists of two parts: the title of the desired playlist (enter the exact name without quotation marks) and an option (only "random" is supported to play tracks in random order).
+- "Play Playlist URI" allows you to have the device play a playlist, artist, or song available on Spotify using its URI (a unique code associated with that item). To find it, right-click on the desired item (track, artist, playlist, etc.) in the Spotify web interface, select “Share,” hold down Ctrl (Windows) or Alt (Mac), and then select “Copy Spotify URI.” Paste the resulting string into the URI field of the command.
+
+>**IMPORTANT**
+>
+>The Chromecast device must be on the same local network as Jeedom.

@@ -1,25 +1,25 @@
-# Changelog Spotify Connect
+# Spotify Connect Changelog
 
 >**IMPORTANT**
 >
->As a reminder, if there is no information on the update, it is because it only concerns the update of documentation, translation or text.
+>As a reminder, if there is no information about the update, it means that the update only involves changes to the documentation, translations, or text.
 
-# 01/08/2024
+# 08/01/2024
 
-- Preparing for jeedom 4.4
+- Preparing for Jeedom 4.4
 
-# 02/16/2023
+# 16/02/2023
 
-- Fixed bugs (including many on the playlist management part)
+- Bug fixes (including many related to playlist management)
 
-# 06/30/2021
+# 30/06/2021
 
-- Bugfix
+- Bug fixes
 
-# 06/04/2021
+# 04/06/2021
 
-- Bugfix
+- Bug fixes
 
 # 05/2021
 
-- Provision of the plugin
+- Plugin availability

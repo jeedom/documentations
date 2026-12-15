@@ -1,67 +1,67 @@
-# Complemento de Spotify Connect
+# Complemento Spotify Connect
 
-Este complemento le permite recuperar el estado de los reproductores de Spotify Connect y controlarlos a través de Jeedom.
+Este complemento permite obtener el estado de los reproductores de Spotify Connect y controlarlos a través de Jeedom.
 
-# Configuration
+# Configuración
 
 ## Configuración del complemento
 
-Como cualquier complemento de Jeedom, el complemento **Spotify Connect** debe activarse después de la instalación. Una vez activado debes vincular jeedom con tu cuenta de Spotify para hacer esto debes ir a complemento -> administración de complementos -> Spotify y luego hacer clic en el botón para vincular con una cuenta de usuario.
+Al igual que cualquier plugin de Jeedom, el plugin **Spotify Connect** debe activarse tras su instalación. Una vez activado, hay que vincular Jeedom con tu cuenta de Spotify; para ello, ve a Plugins -> Gestión de plugins -> Spotify y, a continuación, haz clic en el botón para vincularlo con una cuenta de usuario.
 
-### Descubrimiento de lectores
+### Descubre los lectores
 
-Los reproductores de Spotify Connect se descubren automáticamente cuando están en uso. Por lo tanto, es suficiente iniciar una reproducción multimedia en el equipo de Spotify Connect y esperar 30 segundos para ver que el reproductor aparece automáticamente en Jeedom.
+Los reproductores Spotify Connect se detectan automáticamente cuando se utilizan. Por lo tanto, basta con iniciar la reproducción de un contenido multimedia en el dispositivo Spotify Connect y esperar 30 segundos para que el reproductor aparezca automáticamente en Jeedom.
 
-También puede hacer clic en el botón **Sincronizar la lista de lectores** para forzar este descubrimiento.
+También tienes la opción de hacer clic en el botón **Sincronizar la lista de reproductores** para forzar esta detección.
 
-### Frecuencia de sondeo
+### Frecuencia de consulta
 
-Para ahorrar un máximo de recursos, el complemento utiliza 2 frecuencias de actualización diferentes según el estado del equipo de Spotify Connect :
+Para ahorrar el máximo de recursos, el complemento utiliza dos frecuencias de actualización diferentes en función del estado de los dispositivos Spotify Connect:
 
-- **No hay equipo jugando** : el complemento consultará los servidores de Spotify en el **Frecuencia de actualización** estándar 20 segundos por defecto.
-- **Se está leyendo al menos un dispositivo** : el complemento luego consultará los servidores de Spotify con una frecuencia más alta (**Frecuencia de actualización durante la reproducción** establecido en 5 segundos por defecto).
-
->**IMPORTANTE**
->
->Le recomendamos que no modifique esta configuración a riesgo de que su cuenta de Spotify se bloquee durante varias decenas de minutos debido a una frecuencia de sondeo demasiado alta..
-
-### Vincular cuentas de usuario
-
-El complemento le permite conectarse a 2 cuentas de Spotify Connect separadas.
-
-Para hacerlo, todo lo que tiene que hacer es marcar la casilla para activar el usuario y luego guardar. Luego haga clic en el botón **Enlace a Jeedom** en cada usuario para establecer la conexión entre Spotify y Jeedom.
-
-### Caso especial de Chromecast
-
-Normalmente no es posible iniciar una reproducción en un dispositivo Spotify Connect desde el complemento *(esta es una limitación de Spotify)* excepto para equipos de tipo **Chromecast**.
-
-Spotify no permite que las aplicaciones de terceros se reproduzcan en un dispositivo Chromecast, debe seguir este procedimiento para recuperar las 2 cookies necesarias *(con el navegador Google Chrome)* :
-
-- Cita [a esta dirección](https://open.spotify.com/) e inicie sesión si es necesario,
-- Presione la tecla F12 en el teclado y luego diríjase a la pestaña **Solicitud** en la ventana que se abrió,
-- Comprueba que estás en **Storage → Cookies → https://open.spotify.com** en el menú de la izquierda,
-- Buscar a través del campo **Filtro de búsqueda** mientras escribe ``sp_``,
-- Finalmente recupere los valores de las cookies ``sp_key`` y ``sp_dc`` e introdúzcalos en los campos previstos a tal efecto en la configuración del plugin.
+- **No hay ningún dispositivo en reproducción**: el complemento consultará los servidores de Spotify con la **frecuencia de actualización** estándar de 20 segundos por defecto.
+- **Al menos un dispositivo está reproduciendo**: en ese caso, el complemento consultará los servidores de Spotify con mayor frecuencia (**Frecuencia de actualización durante la reproducción**, establecida por defecto en 5 segundos).
 
 >**IMPORTANTE**
 >
->Esta función no está autorizada por Spotify ni documentada por Google, por lo que no puede ser admitida oficialmente por Jeedom SAS. Funciona para menos del 50% de los usuarios (depende de un parámetro externo que lamentablemente no podemos definir)).
+>Te recomendamos que no modifiques estos ajustes, ya que, de lo contrario, tu cuenta de Spotify podría quedar bloqueada durante varias decenas de minutos debido a una frecuencia de consulta demasiado elevada.
+
+### Vinculación de cuentas de usuario
+
+El complemento permite conectarse a dos cuentas distintas de Spotify Connect.
+
+Para ello, basta con marcar la casilla que permite activar el usuario y, a continuación, guardar. A continuación, haz clic en el botón **Vincular a Jeedom** en cada usuario para establecer la conexión entre Spotify y Jeedom.
+
+### El caso particular de los Chromecast
+
+Normalmente no es posible iniciar la reproducción en un dispositivo Spotify Connect desde el complemento *(se trata de una limitación de Spotify)*, salvo en el caso de los dispositivos de tipo **Chromecast**.
+
+Dado que Spotify no permite que aplicaciones de terceros inicien la reproducción en un dispositivo Chromecast, debes seguir este procedimiento para obtener las dos cookies necesarias *(con el navegador Google Chrome)*:
+
+- Cita [en esta dirección](https://open.spotify.com/) e inicia sesión si es necesario,
+- Pulsa la tecla F12 del teclado y, a continuación, ve a la pestaña **Aplicación** en la ventana que se ha abierto,
+- Comprueba que te encuentras en **Almacenamiento → Cookies → https://open.spotify.com** en el menú de la izquierda,
+- Realiza una búsqueda en el campo **Búsqueda/Filtro** escribiendo ``sp_``,
+- Por fin puedes recuperar los valores de las cookies ``sp_key`` y ``sp_dc`` e introdúcelas en los campos previstos para ello en la configuración del complemento.
 
 >**IMPORTANTE**
 >
->Estas cookies son específicas de cada usuario. Por tanto, será necesario repetir la operación para cada uno de ellos conectándose cada vez a la cuenta de Spotify correspondiente.
-
-## Configuración del equipo
-
-Los equipos **Spotify Connect** no tienen parámetros específicos excepto para equipos del tipo **Chromecast** que, recuerde, son los únicos capaces de controlar la reproducción de un medio.
-
-Para este equipo, por lo tanto, será necesario ingresar su dirección IP después de asegurarse de haber ingresado correctamente las cookies esperadas en la configuración del complemento (ver párrafo **Caso especial de Chromecast**).
-
-El equipo tiene dos controles para reproducir listas de reproducción : "reproducir lista de reproducción "y" reproducir URI" :
-
-- Play Playlist permite que el equipo reproduzca una lista de reproducción de su biblioteca personal. El pedido consta de dos partes : el título de la lista de reproducción deseada (coloque el nombre exacto allí sin comillas) y la opción (solo se tiene en cuenta el aleatorio para reproducir las canciones de forma aleatoria).
-- Play Playlist URI permite que el equipo reproduzca una lista de reproducción, un artista o una canción disponible en Spotify gracias a su URI (un código único vinculado a este elemento). Para encontrarlo debes en la interfaz web de Spotify hacer clic derecho en el elemento deseado (pista, artista, lista de reproducción ...), seleccionar "compartir", mantener presionada la tecla Ctrl (Windows) o Alt (MAC) y luego "Copiar URI de Spotify". Pegue la línea obtenida en el cuadro URI del comando.
+>Esta función no está autorizada por Spotify ni documentada por Google, por lo que Jeedom SAS no puede ofrecer soporte oficial para ella. Funciona en menos del 50 % de los usuarios (depende de un parámetro externo que, lamentablemente, no podemos definir).
 
 >**IMPORTANTE**
 >
->El equipo Chromecast debe estar en la misma red local que Jeedom.
+>Estas cookies son específicas de cada usuario. Por lo tanto, habrá que repetir el proceso para cada uno de ellos, iniciando sesión cada vez en la cuenta de Spotify correspondiente.
+
+## Configuración de los dispositivos
+
+Los dispositivos **Spotify Connect** no tienen ajustes específicos, salvo los dispositivos de tipo **Chromecast**, que, como ya se ha señalado, son los únicos capaces de controlar la reproducción de un archivo multimedia.
+
+Para estos dispositivos, habrá que introducir su dirección IP tras asegurarse de haber introducido correctamente las cookies necesarias en la configuración del complemento (véase el apartado **Caso particular de Chromecast**).
+
+Los dispositivos disponen de dos comandos para reproducir listas de reproducción: «reproducir lista de reproducción» y «reproducir URI»:
+
+- «Reproducir lista de reproducción» permite reproducir en el equipo una lista de reproducción de tu biblioteca personal. El comando consta de dos elementos: el título de la lista de reproducción deseada (introduce el nombre exacto sin comillas) y la opción (solo se tiene en cuenta «random» para reproducir las canciones de forma aleatoria).
+- La función «Reproducir URI de lista de reproducción» permite que el dispositivo reproduzca una lista de reproducción, un artista o una canción disponible en Spotify gracias a su URI (un código único asociado a ese elemento). Para obtenerlo, hay que hacer clic con el botón derecho del ratón en el elemento deseado (pista, artista, lista de reproducción...) en la interfaz web de Spotify, seleccionar «Compartir», mantener pulsada la tecla Ctrl (Windows) o Alt (Mac) y, a continuación, «Copiar URI de Spotify». Pega la línea obtenida en el campo «URI» del comando.
+
+>**IMPORTANTE**
+>
+>El dispositivo Chromecast debe estar necesariamente en la misma red local que Jeedom.

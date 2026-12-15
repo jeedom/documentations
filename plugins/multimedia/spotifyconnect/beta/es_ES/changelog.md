@@ -1,25 +1,25 @@
-# Registro de cambios Spotify Connect
+# Registro de cambios de Spotify Connect
 
 >**IMPORTANTE**
 >
->A modo de recordatorio, si no hay información sobre la actualización es porque solo se refiere a la actualización de documentación, traducción o texto.
+>A modo de recordatorio, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
 # 08/01/2024
 
-- Preparándose para el apuro 4.4
+- Preparación para Jeedom 4.4
 
 # 16/02/2023
 
-- Errores solucionados (incluidos muchos en la parte de administración de la lista de reproducción))
+- Corrección de errores (entre ellos, muchos relacionados con la gestión de listas de reproducción)
 
 # 30/06/2021
 
-- Arreglo del fallo
+- Corrección de errores
 
 # 04/06/2021
 
-- Arreglo del fallo
+- Corrección de errores
 
-# 20/0521
+# 05/2021
 
-- Suministro del complemento
+- Puesta a disposición del complemento

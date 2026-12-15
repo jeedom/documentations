@@ -2,21 +2,21 @@
 
 >**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, handelt es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text.
+>Zur Erinnerung: Wenn keine Informationen zum Update vorliegen, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 01.08.2024
+# 08/01/2024
 
 - Vorbereitung auf Jeedom 4.4
 
-# 16.02.2023
+# 16/02/2023
 
-- Fehler behoben (darunter viele im Playlist-Management-Teil)
+- Behebung von Fehlern (darunter zahlreiche im Bereich der Playlist-Verwaltung)
 
-# 30.06.2021
+# 30/06/2021
 
 - Fehlerbehebung
 
-# 06.04.2021
+# 04/06/2021
 
 - Fehlerbehebung
 
