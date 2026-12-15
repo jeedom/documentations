@@ -1,28 +1,32 @@
-# Changelog IFTTT
+# IFTTT Changelog
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
-# 02/03/2022
+# 15/12/2026
+
+- Fixed accents in interactions received from IFTTT (the text was re-encoded and no longer matched any interaction); also removes the deprecation warning for `utf8_encode` in PHP 8.2+
+
+# 03/02/2022
 
 - Fix for Jeedom 4.2
 
-# 11/18/2020
+# 18/11/2020
 
 - New presentation of the list of objects
-- Addition of the tag "V4 compatibility"
+- Added the "V4 Compatibility" tag
 - Update plugin icon
 
-# 08/28/2019
+# 28/08/2019
 
 - Documentation update
 - Configuration interface update
 
-# 08/13/2019
+# 13/08/2019
 
 - Support for PHP 7.3
 
-# 04/15/2019
+# 15/04/2019
 
 - Correction of a bug on the icon

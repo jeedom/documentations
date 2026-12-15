@@ -1,210 +1,210 @@
 # IFTTT plugin
 
-This plugin allows to send an event to IFTTT.
+This plugin allows you to send an event to IFTTT.
 
 # Plugin configuration
 
-After downloading the plugin you just need to activate it, it does not require any other configuration.
+After downloading the plugin, all you need to do is activate it; it requires no further configuration.
 
 ![ifttt7](../images/ifttt7.PNG)
 
 # Equipment configuration
 
-The configuration of IFTTT equipment is accessible from the plugins menu :
+You can configure IFTTT devices from the plugins menu:
 
 ![ifttt8](../images/ifttt8.PNG)
 
-This is what the IFTTT plugin page looks like (*already with 1 equipment*) :
+Here's what the IFTTT plugin page looks like (*with one device already added*):
 
 ![ifttt9](../images/ifttt9.PNG)
 
-Once you click on one of them, you get :
+Once you click on one of them, you'll see:
 
 ![ifttt10](../images/ifttt10.PNG)
 
-Here you find all the configuration of your equipment :
+Here you'll find all the settings for your equipment:
 
--   **Name of equipment** : name of your IFTTT equipment.
--   **Activate** : makes your equipment active.
--   **Visible** : makes it visible on the dashboard.
--   **Key** : IFTTT key that you will find in the configuration of the Webhooks service (which replaces channel maker).
+-   **Device Name**: the name of your IFTTT device.
+-   **Activate**: Turns your device active.
+-   **Visible**: Makes it visible on the dashboard.
+-   **Key**: IFTTT key, which you'll find in the Webhooks service settings (which replaces Channel Maker).
 
-Below you will find the configuration of the commands :
+Below you will find the command settings:
 
--   **Name** : Name of the order.
--   **Type** : Type of order.
--   **Event** : event name configured in IFTTT.
--   **Value** : value to send to IFTTT. 3 possible distinctions according to the subtype, you can use the tags : ``#color#, #slider#, #message#, #title#``.
--   **Advanced configuration** *(small notched wheels)* : used to display the advanced configuration of the command (logging method, widget, etc).
--   **Test** : Used to test the command.
--   **Delete** *(sign -)* : allows to delete the command.
+-   **Name**: Name of the command.
+-   **Type**: Command type.
+-   **Event**: Name of the event configured in IFTTT.
+-   **Value**: value to be sent to IFTTT. There are three possible distinctions depending on the subtype; you can use the following tags: ``#color#, #slider#, #message#, #title#``.
+-   **Advanced Settings** *(small gear icons)*: displays the command’s advanced settings (logging method, widget, etc.).
+-   **Test**: Allows you to test the command.
+-   **Delete** *(minus sign)*: Deletes the command.
 
-# Creation of an IFTTT account
+# Creating an IFTTT account
 
-Create an IFTTT account if you have not already done so, by going to [IFTTT](https://ifttt.com) :
+Create an account on IFTTT if you haven't already, by going to [IFTTT](https://ifttt.com) :
 
 ![ifttt1](../images/ifttt1.png)
 
-Enter your email address then your username and have it created :
+Enter your email address and username, then click "Create":
 
 ![ifttt2](../images/ifttt2.PNG)
 
-A short guide will explain the possibilities, once it is finished, click at the top right on **Search** :
+A short guide will explain the options available. Once you've finished reading it, click **Search** in the upper-right corner:
 
 ![ifttt3](../images/ifttt3.PNG)
 
-Then in the search box type webhooks and click on webhooks :
+Then, in the search field, type "webhooks" and click on "webhooks":
 
 ![ifttt4](../images/ifttt4.PNG)
 
-Then on **Connect** :
+Then, on **Connect**:
 
 ![ifttt5](../images/ifttt5.png)
 
-On this poop you have to get your key :
+On this page, you'll need to retrieve your key:
 
 ![ifttt6](../images/ifttt6.png)
 
-This key is to be copied into the field **Key** of your equipment under Jeedom :
+Copy this key into the **Key** field for your device in Jeedom:
 
 ![ifttt11](../images/ifttt11.PNG)
 
-# Creation of your first "Applet"
+# Creating Your First "Applet"
 
-Nothing could be simpler, in IFTTT click on **My applets** Then on **New applet** :
+It couldn't be easier: in IFTTT, click **My applets**, then **New applet**:
 
 ![ifttt12](../images/ifttt12.png)
 
-Then click on **Create a Recipe** :
+Then click **Create a Recipe**:
 
 ![ifttt13](../images/ifttt13.PNG)
 
-Click on **+ this**  :
+Click **+this**:
 
 ![ifttt14](../images/ifttt14.png)
 
-Then search for "Webhooks" and click on it :
+Then search for "Webhooks" and click on it:
 
 ![ifttt15](../images/ifttt15.png)
 
-Click on **Make a web request** :
+Click **Make a web request**:
 
 ![ifttt16](../images/ifttt16.png)
 
-Give a name to your "Event". Please note that this must correspond to the name of the event in the Jeedom command, so it must be memorized.    
-Confirm by clicking on **Create trigger** :
+Give your "Event" a name. Please note that this name must match the name of the event in the Jeedom command, so be sure to remember it.
+Confirm by clicking **Create trigger**:
 
 ![ifttt17](../images/ifttt17.png)
 
-Then click on **+ that** :
+Then click **+that**:
 
 ![ifttt18](../images/ifttt18.png)
 
-Then it's up to you to see, for the example I'll send a notification to my phone (you must first have installed the IFTTT application on it), so I click on **Notifications** :
+Then it’s up to you. For this example, I’m going to send a notification to my phone (you’ll need to have the IFTTT app installed on it first), so I’ll click on **Notifications**:
 
 ![ifttt19](../images/ifttt19.png)
 
-Confirm by clicking on **Send a notification** (may be different depending on the channels) :
+Confirm by clicking **Send a notification** (may vary depending on the channel):
 
 ![ifttt20](../images/ifttt20.png)
 
-Then you have to write the message of the notification, there are possible tags (ingredients) :
+Next, you need to write the notification message. Here are some possible tags (ingredients):
 
--   **EventName** : name of the event, here weather.
--   **Value1** : value 1 sent in the channel, this is configured on the command in Jeedom.
--   **Value2** : value 2 sent in the channel, this is configured on the command in Jeedom.
--   **Value3** : value 3 sent in the channel, this is configured on the command in Jeedom.
--   **OccurredAt** : date of occurrence.
+-   **EventName**: name of the event; in this case, "weather."
+-   **Value1**: Value 1 sent to the channel; this is configured via the command in Jeedom.
+-   **Value2**: Value 2 sent to the channel; this is configured via the command in Jeedom.
+-   **Value3**: Value 3 sent to the channel; this is configured via the command in Jeedom.
+-   **OccurredAt**: date of the occurrence.
 
-Here is what it gives here (I want to receive the notification of the current weather at home), validate by clicking on **Create Action** :
+Here's what it looks like (I want to receive notifications about the current weather at my home); confirm by clicking **Create Action**:
 
 ![ifttt21](../images/ifttt21.png)
 
-Give a name to your applet (recipe) and validate by clicking on **Create Recipe** :
+Give your applet (recipe) a name and confirm by clicking **Create Recipe**:
 
 ![ifttt22](../images/ifttt22.PNG)
 
-Here you have created your "applet" on the IFTTT side :
+There you go—you've created your IFTTT "applet":
 
 ![ifttt23](../images/ifttt23.PNG)
 
-It remains more than to create the order on the Jeedom side, it's quite simple :
+All that's left is to create the command on the Jeedom side—it's pretty simple:
 
 ![ifttt24](../images/ifttt24.PNG)
 
-Nothing special, you have to put the name of the IFTTT event back in Jeedom and then put the values to pass to IFTTT. In our example the weather conditions in the ingredient ``value1``.
+Nothing special—you just need to enter the name of the IFTTT event in Jeedom and then set the values to be sent to IFTTT. In our example, the weather conditions in the ingredient ``value1``.
 
-> **TRICK**
+> **TIP**
 >
-> On the Jeedom side you can, if you place a message subtype command for example, put the tag ``#message#`` in one or more "Value" fields". So, in your scenario the value of the message will be passed to IFTTT. The same is possible with ``#title#``, ``#color#`` or ``#slider#``.
+> On the Jeedom side, if you send a command of the "message" type, for example, you can set the tag ``#message#`` in one or more "Value" fields. This way, in your scenario, the message's value will be sent to IFTTT. The same thing is possible with ``#title#``, ``#color#`` or ``#slider#``.
 
 # Sending information from IFTTT to Jeedom
 
-It is also possible to do it in the other direction, i.e. sending information from IFTTT to Jeedom.      
-Here's how to, for example, send information when the phone enters a given area. First thing to do, create a new applet :
+It’s also possible to do the opposite—that is, send information from IFTTT to Jeedom.
+Here's how to, for example, send a notification when the phone enters a specific zone. The first thing to do is create a new applet:
 
 ![ifttt25](../images/ifttt25.png)
 
-Then click on the **+ this** :
+Then click on **+this**:
 
 ![ifttt26](../images/ifttt26.png)
 
-Select **Rental** :
+Select **Location**:
 
 ![ifttt27](../images/ifttt27.png)
 
-Choose your trigger (here I will take when entering a zone) :
+Choose your trigger (here I'll use "when entering a zone"):
 
 ![ifttt28](../images/ifttt28.png)
 
-Mark your zone then do **Create trigger** :
+Select your zone, then click **Create Trigger**:
 
 ![ifttt29](../images/ifttt29.png)
 
-Click on **+ that** :
+Click **+that**:
 
 ![ifttt30](../images/ifttt30.png)
 
-Look for "Webhooks" and click on it :
+Search for "Webhooks" and click on it:
 
 ![ifttt31](../images/ifttt31.png)
 
-Click on **Make a web request** :
+Click **Make a web request**:
 
 ![ifttt32](../images/ifttt32.png)
 
-Jeedom side, on your IFTTT equipment, create an info / other type command (or binary if you just want to know if you are in the area), like this :
+On the Jeedom side, in your IFTTT setup, create an "info/other" command (or a binary command if you just want to know whether you're in the zone), like this:
 
 ![ifttt33](../images/ifttt33.PNG)
 
-Very important : retrieve the order id (here ``5369``).
+Very important: retrieve the command ID (here ``5369``).
 
-We then return to IFTTT and in our webhooks we will give it the url to call. This is the most complicated step, finding your external access url :
+Next, go back to IFTTT and, in your webhooks, enter the URL to be called. This is the trickiest step: finding your external access URL:
 
--   You are using jeedom DNS so this is : ``https://XXXXX.dns.jeedom.com/core/api/jeeApi.php?apikey=\#APIKEY\#&type=ifttt&id=\#IDCMD\#&value=\#VALEUR\#``.   
-Attention if you have an address in / jeedom you must remember to add it before the / core.
--   You have your own DNS then the url is of the form ``http://\#VOTRE\_DNS\#/core/api/jeeApi.php?apikey=\#APIKEY\#&type=ifttt&id=\#IDCMD\#&value=\#VALEUR\#``.   
+-   If you're using the Jeedom DNS, then it's: ``https://XXXXX.dns.jeedom.com/core/api/jeeApi.php?apikey=\#APIKEY\#&type=ifttt&id=\#IDCMD\#&value=\#VALEUR\#``.
+Please note: if your address ends in /jeedom, be sure to add it before /core.
+-   If you have your own DNS, then the URL is in the form ``http://\#VOTRE\_DNS\#/core/api/jeeApi.php?apikey=\#APIKEY\#&type=ifttt&id=\#IDCMD\#&value=\#VALEUR\#``.
 Attention if you have an address in / jeedom you must remember to add it before the / core
 
-Remember to replace :
+Be sure to replace:
 
--   ``#APIKEY#`` : by your JEEDOM API key (it can be found in Settings → System → Configuration → API).
--   ``#IDCMD#`` : by the id of your previously created order.
--   ``#VALEUR#`` : by the value you want to give to your order. Be careful here, spaces must be replaced by% 20 (and it is better to avoid special characters - example : ``Hors%20zone``).
+-   ``#APIKEY#`` : using your JEEDOM API key (located in Settings → System → Configuration → API).
+-   ``#IDCMD#`` : using the ID of your previously created command.
+-   ``#VALEUR#`` : by the value you want to assign to your command. Note that spaces must be replaced with %20 (and it’s best to avoid special characters—for example: ``Hors%20zone``).
 
-This is what it gives :
+Here's what it looks like:
 
 ![ifttt34](../images/ifttt34.png)
 
-Remember to put method on Get, then click on **Create Action**.
+Be sure to set the method to "Get," then click **Create Action**.
 
-Give your applet a title then click on **Create Action**. And there you go, as soon as you enter the area, Jeedom will be warned.
+Give your applet a title, then click **Create action**. And that's it—as soon as you enter the zone, Jeedom will be notified.
 
-> **Important**
+> **IMPORTANT**
 >
 > You also need to make a recipe for leaving the area, otherwise Jeedom does not
-> will not be warned when leaving the area.
+> will not be notified when leaving the zone.
 
 > **NOTE**
 >
-> To retrieve the webhook url on ifttt you have to go [here](https://ifttt.com/maker_webhooks) then click on documentation
+> To retrieve the webhook URL on IFTTT, go to [here](https://ifttt.com/maker_webhooks) then click on "Documentation"
