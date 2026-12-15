@@ -4,6 +4,12 @@
 >
 >Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
+# 15/12/2026
+
+- Actualización de la biblioteca JWT (parche de seguridad)
+- Compatibilidad con la nueva API de Market para la configuración de Google Home
+- Autenticación segura en la nube de Jeedom a través de la sesión del Core
+
 # 24/08/2026
 
 - Actualización de las traducciones

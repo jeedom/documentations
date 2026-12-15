@@ -4,6 +4,12 @@
 >
 >As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
+# 15/12/2026
+
+- JWT library update (security fix)
+- Compatibility with the new Market API for Google Home setup
+- Secure authentication with the Jeedom Cloud via the Core session
+
 # 24/08/2026
 
 - Translation Update
