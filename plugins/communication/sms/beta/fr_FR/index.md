@@ -67,7 +67,7 @@ De plus, vous pouvez créer autant d'autres commandes actions que souhaité corr
 
 - **Nom**: le nom de la commande;
 - **Utilisateur**: utilisateur correspondant dans Jeedom (permet de restreindre certaines interactions à certains utilisateurs);
-- **Numéro**: numéro de téléphone à qui envoyer les messages. Vous pouvez mettre plusieurs numéros en les séparant avec des `;` (exemple: `+33612345678;+33698765432`). *IMPORTANT* : il faut mettre les numéros au format international (+33 pour la France par exemple).
+- **Numéro**: numéro de téléphone à qui envoyer les messages. Vous pouvez mettre plusieurs numéros en les séparant avec des `;` (exemple: `+33612345678;+33698765432`). *IMPORTANT* : il faut mettre les numéros au format international (+33 pour la France par exemple). Le numéro de l'expéditeur doit correspondre exactement à l'un des numéros configurés (les espaces, `00` à la place de `+` et le format national `06…` sont acceptés).
 
 > **IMPORTANT**
 >

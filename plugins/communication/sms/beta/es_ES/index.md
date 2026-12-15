@@ -1,208 +1,208 @@
 # Complemento de SMS
 
-El complemento de SMS le permite interactuar con Jeedom a través de SMS. También permite a Jeedom enviarte un SMS en caso de alerta (complemento de alarma, escenario, etc).
+El complemento SMS permite comunicarse con Jeedom a través de mensajes SMS. También permite que Jeedom te envíe un SMS en caso de alerta (complemento de alarma, escenario, etc.).
 
-> **Importante**
+> **IMPORTANTE**
 >
-> Para interactuar con Jeedom, debes tener interacciones configuradas.
+> Para comunicarse con Jeedom, es necesario haber configurado las interacciones.
 
-# Configuración del plugin
+# Configuración del complemento
 
-Después de descargar el complemento, simplemente actívelo y configure el puerto. Después de salvar al demonio debería lanzar.
-El complemento ya está configurado de forma predeterminada, por lo que no tiene que hacer nada más. Sin embargo, puede modificar esta configuración, aquí está el detalle :
+Una vez descargado el complemento, solo hay que activarlo y configurar el puerto. Tras guardar los cambios, el servicio debería iniciarse.
+El complemento ya viene configurado por defecto, así que no tienes que hacer nada más. No obstante, puedes modificar esta configuración; a continuación te ofrecemos los detalles:
 
-- **Puerto de SMS** : el puerto USB en el que está conectada su llave GSM (por ejemplo, puede ser /dev/ttyUSB0, para verlo simplemente ejecute `dmesg` y luego conecte el módem).
+- **Puerto SMS**: el puerto USB al que está conectada tu llave GSM (por ejemplo, puede ser /dev/ttyUSB0; para verlo, basta con ejecutar `dmesg` y, a continuación, conectar el módem).
 
 > **CONSEJO**
 >
-> Si no sabe qué puerto USB se utiliza, simplemente puede indicar "Auto". Tenga en cuenta que el modo automático solo funciona con las teclas Huawei E220.
+> Si no sabes qué puerto USB se utiliza, puedes seleccionar simplemente «Auto». Ten en cuenta que el modo automático solo funciona con los módems Huawei E220.
 
-> **Importante**
+> **IMPORTANTE**
 >
-> Tenga en cuenta que algunas teclas 3G están en modo módem por defecto y no GSM. Debe, utilizando el software del fabricante de su clave, cambiar el modo de la clave a GSM (o texto, o serial).
+> Atención: algunas llaves 3G están configuradas por defecto en modo módem y no en GSM. Es necesario, mediante el software del fabricante de la llave, cambiar el modo de la llave a GSM (o texto, o serie).
 
-- **Velocidad de comunicación** : teclas recientes funcionan a 115200 baudios. Tiene la opción de cambiar a 9600 baudios en caso de que su equipo lo requiera.
-- **Código PIN** : Le permite indicar el código PIN de la tarjeta SIM, dejar en blanco si no tiene una.
-- **Modo de texto** : Modo de compatibilidad extendida, para usar solo si enviar y / o recibir mensajes no funciona.
-- **Cortar mensajes por paquete de caracteres** : Indica el número máximo de caracteres por mensaje de texto.
-- **SMS / SMS Gateway (modificar en caso de error : CMS 330 Número SMSC no establecido)** : Solo cámbielo si tiene el error `CMS 330 SMSC number not set`, en este caso debe indicar el número de puerta de enlace SMS de su operador telefónico.
-- **Fuerza de la señal** : Intensidad de la señal de su clave GSM.
-- **Red** : Red telefónica de su clave GSM (puede ser "Ninguna" si Jeedom no puede recuperarla)).
-- **Puerto de enchufe interno (modificación peligrosa)** : permite modificar el puerto de comunicación interna del demonio.
-- **Ciclo (s))** : ciclo de escaneo de demonios para enviar y recibir SMS. Un número demasiado bajo puede provocar inestabilidad.
+- **Velocidad de comunicación**: las llaves más recientes funcionan a 115 200 baudios. Tienes la posibilidad de cambiar a 9 600 baudios en caso de que tu equipo lo requiera.
+- **Código PIN**: Permite introducir el código PIN de la tarjeta SIM; déjalo en blanco si no lo tienes.
+- **Modo de texto**: Modo de compatibilidad ampliado, que solo debe utilizarse si no funciona el envío y/o la recepción de mensajes.
+- **Dividir los mensajes en bloques de caracteres**: Indica el número máximo de caracteres por mensaje de texto.
+- **Pasarela SMS / SMS Gateway (modificar en caso de error: CMS 330, número SMSC no configurado)**: No lo cambies a menos que te aparezca el error. `CMS 330 SMSC number not set`; en este caso, hay que indicar el número de la pasarela SMS de su operador de telefonía.
+- **Intensidad de la señal**: Intensidad de recepción de la señal de tu llave GSM.
+- **Red**: Red telefónica de tu llave GSM (puede aparecer como «None» si Jeedom no consigue recuperarla).
+- **Puerto interno (modificación peligrosa)**: permite modificar el puerto de comunicación interno del demonio.
+- **Ciclo(s)**: ciclo de sondeo del demonio para el envío y la recepción de SMS. Un valor demasiado bajo puede provocar cierta inestabilidad.
 
-# Configuración del equipo
+# Configuración de los dispositivos
 
-La configuración de dispositivos SMS es accesible desde el menú Complementos → Comunicación.
+Se puede acceder a la configuración de los dispositivos SMS desde el menú Plugins → Comunicación.
 
-Aquí encontrarás toda la configuración de tu equipo :
+Aquí encontrarás toda la configuración de tu equipo:
 
-- **Nombre del equipo** : nombre de su equipo de SMS.
-- **Objeto padre** : indica el objeto padre al que pertenece el equipo.
-- **Activar** : activa su equipo.
-- **Visible** : hace que su equipo sea visible en el tablero.
+- **Nombre del dispositivo**: nombre de tu dispositivo SMS.
+- **Objeto principal**: indica el objeto principal al que pertenece el equipo.
+- **Activar**: permite poner en funcionamiento tu equipo.
+- **Visible**: hace que tu equipo aparezca en el panel de control.
 
-A continuación encontrará algunos parámetros específicos:
+A continuación encontrarás algunos parámetros específicos:
 
-- **Deshabilitar interacciones**: te permite prohibir interacciones para todos los números de este equipo (si quieres prohibir interacciones para ciertos números y no para otros, puedes crear varios equipos)
-- **Permitir mensajes de números desconocidos**: Le permite aceptar mensajes de números desconocidos. El mensaje recibido así como el número del remitente estarán disponibles a través de los comandos como para cualquier otro mensaje. Las interacciones siempre están deshabilitadas para estos números
-- **Añadir números desconocidos**: le permite agregar automáticamente el número a la lista de pedidos (por lo tanto, para crear un nuevo pedido) cuando recibe un mensaje de un número desconocido
+- **Desactivar las interacciones**: permite desactivar las interacciones para todos los números de este dispositivo (si desea desactivar las interacciones para algunos números y no para otros, puede crear varios dispositivos)
+- **Permitir mensajes de números desconocidos**: permite aceptar mensajes procedentes de números desconocidos. El mensaje recibido, así como el número del remitente, estarán disponibles a través de los comandos, al igual que con cualquier otro mensaje. Las interacciones siguen desactivadas para estos números.
+- **Añadir números desconocidos**: permite añadir automáticamente el número a la lista de órdenes (es decir, crear una nueva orden) al recibir un mensaje de un número desconocido
 
 > **ATENCIÓN**
 >
-> Esta opción puede ser peligrosa de usar porque agregará automáticamente un comando correspondiente al número cuando reciba un mensaje de un número desconocido.
-> Si en el mismo equipo activa interacciones, esto significa que cualquiera puede comenzar a interactuar con su Jeedom.
-> Active esta opción solo si está seguro de aceptar este riesgo.
+> Esta opción puede resultar peligrosa, ya que añadirá automáticamente un comando correspondiente al número al recibir un mensaje procedente de un número desconocido.
+> Si activas las interacciones en el mismo dispositivo, eso significa que cualquiera podrá empezar a interactuar con tu Jeedom.
+> Activa esta opción solo si estás seguro de que aceptas este riesgo.
 
-## Las órdenes
+## Los mandos
 
-Cada dispositivo tiene los siguientes comandos:
+Cada equipo dispone de los siguientes controles:
 
-- **Señal**: da fuerza de la señal;
-- **Mensaje**: contiene el último mensaje sms recibido;
-- **Remitente**: contiene el nombre del último remitente si se conoce, el número de lo contrario;
-- **Enviar mensaje a**: un comando de acción para enviar un mensaje para enviar un sms a un número personalizado sin tener que crear el comando de contacto. Esto le permite enviar un sms a un número obtenido a través de un comando de información desde otro dispositivo bajo Jeedom, por ejemplo. Atención, no se realiza ninguna verificación del número, debe proporcionar los números en formato internacional.
+- **Señal**: indica la intensidad de la señal;
+- **Mensaje**: contiene el último mensaje SMS recibido;
+- **Remitente**: contiene el nombre del último remitente, si se conoce; en caso contrario, el número;
+- **Enviar mensaje a**: un comando de acción que permite enviar un mensaje o un SMS a un número personalizado sin necesidad de crear el comando del contacto. Esto permite enviar un SMS a un número obtenido, por ejemplo, a través de un comando de información de otro dispositivo en Jeedom. Atención: no se realiza ninguna verificación del número, por lo que hay que introducir los números en formato internacional.
 
-Además, puede crear tantos otros comandos de acción como desee correspondientes a sus contactos, para cada uno de ellos deberá ingresar:
+Además, puedes crear tantos comandos de acción como desees asociados a tus contactos; para cada uno de ellos, deberás indicar:
 
 - **Nombre**: el nombre del comando;
-- **Usuario**: usuario correspondiente en Jeedom (le permite restringir ciertas interacciones a ciertos usuarios);
-- **Número**: número de teléfono al que enviar mensajes. Puedes poner varios números separándolos con `;` (ejemplo: `+33612345678;+33698765432`). *Importante* : es necesario poner los números en formato internacional (+33 para Francia por ejemplo).
+- **Usuario**: usuario correspondiente en Jeedom (permite restringir determinadas interacciones a determinados usuarios);
+- **Número**: número de teléfono al que enviar los mensajes. Puedes introducir varios números separándolos con `;` (ejemplo: `+33612345678;+33698765432`). *IMPORTANTE*: hay que introducir los números en formato internacional (+33 para Francia, por ejemplo). El número del remitente debe coincidir exactamente con uno de los números configurados (los espacios, `00` en lugar de `+` y el formato nacional `06…` se aceptan).
 
-> **Importante**
+> **IMPORTANTE**
 >
-> Solo los números de teléfono declarados en un dispositivo podrán utilizar las interacciones porque solo ellos estarán autorizados.
+> Solo los números de teléfono registrados en un dispositivo podrán utilizar las interacciones, ya que solo ellos estarán autorizados.
 
-# Usando el complemento
+# Uso del complemento
 
-Este es bastante estándar en su funcionamiento, por lo que debe agregar nuevos equipos y luego configurar:
+Este dispositivo funciona de forma bastante estándar, por lo que hay que añadir un nuevo equipo y, a continuación, configurarlo:
 
-- El nombre,
-- Si está activo o no,
+- El nombre de este,
+- Tanto si está activo como si no,
 
-Luego debe agregar los comandos que estarán compuestos por un nombre y un número, solo los números enumerados en la lista de comandos pueden recibir una respuesta de Jeedom (esto hace posible asegurar, al tiempo que evita establecer una contraseña para cada inicio de un SMS enviado a Jeedom). También puede indicar qué usuario está vinculado a este número (para la gestión de derechos a nivel de interacción).
+A continuación, hay que añadir los comandos, que constarán de un nombre y un número; solo los números que figuran en la lista de comandos pueden recibir una respuesta de Jeedom (esto permite garantizar la seguridad, al tiempo que se evita tener que introducir una contraseña cada vez que se envía un SMS a Jeedom). También puedes indicar qué usuario está vinculado a ese número (para la gestión de derechos en las interacciones).
 
-Para comunicarse con Jeedom, será suficiente enviarle un mensaje desde un número autorizado, todas las interacciones provienen del sistema de interacción.
+Para comunicarse con Jeedom, bastará con enviarle un mensaje desde un número autorizado; todas las interacciones procederán del sistema de interacciones.
 
->**EJEMPLO DE INTERACCION** :
+>**EJEMPLO DE INTERACCIÓN**:
 >
-> - Pregunta : *"¿Cuál es la temperatura de la habitación? ?"*
-> - Respuesta : *"16,3 ° C"*
+> - Pregunta: *«¿A qué temperatura está la habitación?»*
+> - Respuesta: *«16,3 °C»*
 
-# Lista de claves compatibles
+# Lista de llaves compatibles
 
 - HUAWEI E220
-- Alcatel one touch X220L
-- HSDPA 7.2MBPS 3G inalámbrico
+- Alcatel One Touch X220L
+- HSDPA 7,2 Mbps, 3G inalámbrico
 - HUAWEI E3372
 - USB SIM800C (velocidad 9600)
 
-# FAQ
+# Preguntas frecuentes
 
-> **No consigo nada con una llave huwaei e160.**
+> **No recibo nada con una llave Huawei E160.**
 >
->Tienes que instalar minicom (`sudo apt-get install -y minicom`), ejecutarlo y conectarte al módem, luego haz :
+>Hay que instalar minicom (`sudo apt-get install -y minicom`), ejecútalo y conéctate al módem; a continuación, haz lo siguiente:
 >
->`` `{.bash}
->AT ^ CURC = 0
->AT ^ u2diag = 0
->`` ''
+>``` {.bash}
+>AT^CURC=0
+>AT^U2DIAG=0
+>```
 >
->Y en el complemento hacer :
+>Y en el complemento, haz lo siguiente:
 >
->- Elija el primer puerto USB y no el segundo
->- Velocidad : 9600
+>- Selecciona el primer puerto USB y no el segundo
+>- Velocidad: 9600
 >- Modo de texto desactivado
 
-> **No puedo ver el puerto USB en mi llave**
+> **No veo el puerto USB de mi memoria USB**
 >
->Asegúrate de no tener brltty instalado (`sudo apt-get remove brltty` para eliminarlo).
+>Comprueba que no tengas instalado brltty (`sudo apt-get remove brltty` para eliminarlo).
 
-> **Después de unas pocas horas / días ya no recibo un SMS y ya no puedo enviar uno, un recordatorio del demonio corrige**
+> **Al cabo de unas horas o días, dejo de recibir SMS y ya no puedo enviarlos; reiniciar el servicio soluciona el problema**
 >
->Verifique su cable USB (un cable USB defectuoso a menudo causa este tipo de problema, tampoco debería ser demasiado largo), también verifique su fuente de alimentación, se recomienda encarecidamente un concentrador USB.
+>Comprueba tu cable USB (un cable USB defectuoso suele provocar este tipo de problemas; además, no debe ser demasiado largo) y comprueba también la fuente de alimentación; se recomienda encarecidamente utilizar un concentrador USB.
 
-> **Tengo un error de CME XX**
+> **Me aparece el error CME XX**
 >
->Puedes encontrar [aquí](https://support.micromedia-int.com/hc/fr/articles/360010426299-Modem-GSM-CME-ERRORS-Erreurs-GSM-li%C3%A9es-%C3%A0-l-%C3%A9quipement-) descripción de los diferentes errores de CME.
+>Puedes encontrar [aquí](https://support.micromedia-int.com/hc/fr/articles/360010426299-Modem-GSM-CME-ERRORS-Erreurs-GSM-li%C3%A9es-%C3%A0-l-%C3%A9quipement-) Descripción de los distintos errores CME.
 
-> **Configuración de la tecla Alcatel one touch X220L**
+> **Configuración del dispositivo Alcatel One Touch X220L**
 >
->Cuando insertamos la clave, tenemos esto :
+>Al introducir la llave, aparece lo siguiente:
 >
->`` ''`
->root @ jeedom:# lsusb
->Bus 002 Dispositivo 003: ID 1bbb:Teléfonos móviles f000 T&A
->`` ''`
+>````
+>root@jeedom:# lsusb
+>Bus 002 Dispositivo 003: ID 1bbb:f000 T & A Mobile Phones
+>````
 >
->Ten cuidado si no tienes ``1bbb:f000`` sobre todo, no siga esta documentación, agregue las siguientes líneas al final del archivo ``/etc/usb\_modeswitch.conf`` :
+>Atención: si no tienes ``1bbb:f000`` No hay que seguir con esta documentación; hay que añadir las siguientes líneas al final del archivo ``/etc/usb\_modeswitch.conf`` :
 >
->`` ''`
+>````
 >########################################################
 ># Alcatel X220L
->DefaultVendor = 0x1bbb
->DefaultProduct = 0xf000
->MessageContent = "55534243123456788000000080000606f50402527000000000000000000000"
+>DefaultVendor= 0x1bbb
+>DefaultProduct= 0xf000
+>MessageContent="55534243123456788000000080000606f50402527000000000000000000000"
 >########################################################
->`` ''`
+>````
 >
->Luego ejecute el siguiente comando para probar :
+>A continuación, ejecuta el siguiente comando para probarlo:
 >
->`` ''`
->/ usr / sbin / usb_modeswitch -c
+>````
+>/usr/sbin/usb_modeswitch -c
 >/etc/usb_modeswitch.conf
->`` ''`
+>````
 >
->Entendemos esto :
+>El resultado es el siguiente:
 >
->`` ''`
->root @ jeedom:~ # lsusb
->Bus 002 Dispositivo 003: ID 1bbb:0017 T & A Teléfonos móviles
->`` ''`
+>````
+>root@jeedom:~# lsusb
+>Bus 002 Dispositivo 003: ID 1bbb:0017 T & A Mobile Phones
+>````
 >
->y se agregan los enlaces bajo / dev :
+>y los enlaces en /dev ya están añadidos:
 >
->`` ''`
->root @ jeedom:~ # ls / dev / ttyUSB*
->/ dev / ttyUSB0 / dev / ttyUSB1 / dev / ttyUSB2 / dev / ttyUSB3 / dev / ttyUSB4
->`` ''`
+>````
+>root@jeedom:~# ls /dev/ttyUSB*
+>/dev/ttyUSB0 /dev/ttyUSB1 /dev/ttyUSB2 /dev/ttyUSB3 /dev/ttyUSB4
+>````
 >
->Ahora tiene que automatizar el lanzamiento del comando anterior a través de udev :
+>Ahora hay que automatizar la ejecución del comando anterior mediante udev:
 >
->`` ''`
->root @ jeedom:# vi /etc/udev/rules.d99-usb_modeswitch.rules
->SUBSISTEMA == "usb", ATTRS {idVendor} == "1bbb", ATTRS {idProduct} == "f000", RUN + = "/ usr / sbin / usb_modeswitch -c /etc/usb_modeswitch.conf"
->`` ''`
+>````
+>root@jeedom:# vi /etc/udev/rules.d99-usb_modeswitch.rules
+>SUBSYSTEM=="usb", ATTRS{idVendor}=="1bbb", ATTRS{idProduct}=="f000", RUN+="/usr/sbin/usb_modeswitch -c /etc/usb_modeswitch.conf"
+>````
 >
->Bajo libertad en el complemento de SMS, debe (en mi caso) utilizar el siguiente "puerto de SMS" : ``/dev/ttyUSB3``. Básicamente tienes que probar cada puerto para encontrar el correcto
+>En Jeedom, en el complemento de SMS, hay que utilizar (en mi caso) el siguiente «puerto SMS»: ``/dev/ttyUSB3``. En resumen, hay que probar cada puerto hasta dar con el correcto…
 
-> **El daemon de SMS se inicia, pero no recibe ningún SMS**
+> **El servicio de SMS se ha iniciado correctamente, pero no recibes ningún SMS**
 >
->Una de las causas probables es la configuración de red incorrecta. En "Configuración" → "Sistema" → "Configuración" → "Redes", verifique el contenido del campo "URL o dirección IP"". Este último no debe ser localhost o 127.0.0.1 pero la dirección IP de su Jeedom o su nombre DNS.
+>Una de las causas probables es una configuración de red incorrecta. En «Ajustes» → «Sistema» → «Configuración» → «Redes», comprueba el contenido del campo «Dirección URL o IP». Este no debe ser «localhost» ni «127.0.0.1», sino la dirección IP de tu Jeedom o su nombre DNS.
 
-> **En modo de depuración tengo el error "timeout" que aparece**
+> **En modo depuración me aparece el error «timeout»**
 >
->Este error ocurre cuando la clave no responde dentro de los 10 segundos de una solicitud. Las causas conocidas pueden ser :
+>Este error se produce cuando la llave no responde en los 10 segundos siguientes a una solicitud. Las causas conocidas pueden ser:
 >
->- incompatibilidad de la clave GSM,
->- problema con la versión de firmware del stick.
+>- incompatibilidad de la llave GSM,
+>- Problema con la versión del firmware del dispositivo.
 
-> **Al comenzar en modo de depuración tengo : "zócalo ya en uso"**
+> **Al iniciar en modo depuración, me aparece: «socket already in use»**
 >
->Esto significa que el demonio se inicia pero que Jeedom no puede detenerlo. Puede reiniciar todo el sistema o en SSH hacer ``killall -9 refxcmd.py``.
+>Esto significa que el demonio se ha iniciado, pero que Jeedom no consigue detenerlo. Puedes reiniciar todo el sistema o, a través de SSH, ejecutar ``killall -9 refxcmd.py``.
 
-> **El demonio se niega a comenzar**
+> **El demonio no arranca**
 >
->Intenta iniciarlo en modo de depuración para ver el error.
+>Intenta ejecutarlo en modo de depuración para ver el error.
 
-> **Tengo varios puertos USB para mi llave GSM mientras que solo tengo uno**
+> **Tengo varios puertos USB para mi llave GSM, aunque solo tengo una**
 >
->Esto es normal, por alguna razón desconocida, las claves GSM crean 2 *(ver más)* puertos USB de nivel de sistema. Solo elige uno, no importa cuál.
+>Es normal, por alguna razón desconocida, las llaves GSM crean 2 *(o incluso más)* puertos USB a nivel del sistema. Basta con elegir uno, da igual cuál.
 
 > **Jeedom ya no envía ni recibe SMS**
 >
->Esto suele suceder si la clave GSM ya no puede conectarse a la red. Intente moverlo para ver si vuelve después de unos minutos.
+>Esto suele ocurrir cuando la llave GSM ya no consigue conectarse a la red. Intenta cambiarla de sitio para ver si se restablece la conexión al cabo de unos minutos.
 
->**Tengo problemas de recepción que funcionan durante unas horas y luego nada**
+>**Tengo problemas de recepción: funciona unas horas y luego deja de funcionar**
 >
->Coloque la tarjeta SIM en un teléfono móvil y vacíe todos los mensajes de texto de la tarjeta (enviados y recibidos).
+>Inserta la tarjeta SIM en un móvil y borra todos los mensajes de texto de la tarjeta (enviados y recibidos).

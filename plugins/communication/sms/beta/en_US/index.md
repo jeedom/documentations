@@ -1,208 +1,208 @@
-# SMS plugin
+# SMS Plugin
 
-The SMS plugin allows you to interact with Jeedom via SMS. It also allows Jeedom to send you an SMS in the event of an alert (alarm plugin, scenario, etc).
+The SMS plugin allows you to communicate with Jeedom via text messages. It also allows Jeedom to send you a text message in the event of an alert (alarm plugin, scenario, etc.).
 
-> **Important**
+> **IMPORTANT**
 >
 > To interact with Jeedom, you must have configured interactions.
 
-# Plugin configuration
+# Plugin Configuration
 
-After downloading the plugin, just activate it and configure the port. After saving the demon should launch.
-The plugin is already configured by default, so you don't have to do anything more. However you can modify this configuration, here is the detail :
+After downloading the plugin, simply activate it and configure the port. Once you save the settings, the daemon should start.
+The plugin is already configured by default, so you don't need to do anything else. However, you can change this configuration; here are the details:
 
-- **SMS port** : the USB port on which your GSM key is connected (for example it can be /dev/ttyUSB0, to see it just run `dmesg` then plug in the modem).
+- **SMS Port**: the USB port to which your GSM dongle is connected (for example, it might be /dev/ttyUSB0; to see it, simply run `dmesg` and then plug in the modem).
 
-> **TRICK**
+> **TIP**
 >
-> If you do not know which USB port is used, you can simply indicate "Auto". Please note that the auto mode only works with Huawei E220 keys.
+> If you don't know which USB port is being used, you can simply select "Auto." Please note that auto mode only works with Huawei E220 modems.
 
-> **Important**
+> **IMPORTANT**
 >
-> Please note that some 3G keys are in modem mode by default and not GSM. You must, using the software of your key manufacturer, change the mode of the key to GSM (or text, or serial).
+> Please note that some 3G dongles are set to modem mode by default, not GSM. You’ll need to use the software provided by your dongle manufacturer to change the dongle’s mode to GSM (or text, or serial).
 
-- **Communication speed** : recent keys work at 115200 baud. You have the option of switching to 9600 baud in case your equipment requires it.
-- **Pin code** : Allows you to indicate the pin code of the SIM card, to leave empty if you do not have one.
-- **Text mode** : Extended compatibility mode, to be used only if sending and / or receiving messages does not work.
-- **Cut messages by character packet** : Indicates the maximum number of characters per text message.
-- **SMS / SMS Gateway (modify in case of error : CMS 330 SMSC number not set)** : Only change if you have the error `CMS 330 SMSC number not set`, in this case you must indicate the SMS gateway number of your telephone operator.
-- **Signal strength** : Signal strength of your GSM key.
-- **Network** : Telephone network of your GSM key (can be "None" if Jeedom cannot recover it).
-- **Internal socket port (dangerous modification)** : allows to modify the internal communication port of the daemon.
-- **Cycle (s)** : daemon scan cycle for sending and receiving SMS. Too low a number can lead to instability.
+- **Communication speed**: Recent dongles operate at 115,200 baud. You can switch to 9,600 baud if your hardware requires it.
+- **PIN**: Enter the SIM card's PIN here; leave this field blank if you don't have one.
+- **Mode text**: Extended compatibility mode; use only if sending and/or receiving messages is not working.
+- **Split messages into character blocks**: Specifies the maximum number of characters per text message.
+- **SMS Gateway (change if you see the error: CMS 330 SMSC number not set)**: Change this only if you see the error `CMS 330 SMSC number not set`; in this case, you must enter the SMS gateway number provided by your phone carrier.
+- **Signal Strength**: The reception strength of your GSM dongle's signal.
+- **Network**: The phone network for your GSM dongle (may be set to "None" if Jeedom cannot detect it).
+- **Internal port (dangerous modification)**: allows you to change the daemon's internal communication port.
+- **Cycle(s)**: The daemon's polling cycle for sending and receiving text messages. Setting this value too low may cause instability.
 
-# Equipment configuration
+# Device Setup
 
-The configuration of SMS devices is accessible from the Plugins → Communication menu.
+You can configure SMS devices from the Plugins → Communication menu.
 
-Here you find all the configuration of your equipment :
+Here you'll find all the settings for your equipment:
 
-- **Equipment name** : name of your SMS equipment.
-- **Parent object** : indicates the parent object to which the equipment belongs.
-- **Activate** : makes your equipment active.
-- **Visible** : makes your equipment visible on the dashboard.
+- **Device Name**: Name of your SMS device.
+- **Parent object**: Specifies the parent object to which the device belongs.
+- **Activate**: Turns your device active.
+- **Visible**: Makes your device visible on the dashboard.
 
-Below you find some specific parameters:
+Below are a few specific settings:
 
-- **Disable interactions**: allows you to prohibit interactions for all the numbers of this equipment (if you want to prohibit interactions for certain numbers and not for others, you can create several equipment)
-- **Allow messages from unknown numbers**: Allows you to accept messages from unknown numbers. The message received as well as the number of the sender will be available via the commands as for any other message. Interactions are always disabled for these numbers
-- **Add unknown numbers**: allows you to automatically add the number to the list of orders (therefore to create a new order) when receiving a message from an unknown number
+- **Disable interactions**: Disables interactions for all numbers associated with this device (if you want to disable interactions for some numbers but not others, you can create multiple devices)
+- **Allow messages from unknown numbers**: Enables you to accept messages from unknown numbers. The received message and the sender's number will be available via commands, just like any other message. Interactions are always disabled for these numbers.
+- **Add Unknown Numbers**: Automatically adds the number to the list of commands (thus creating a new command) when a message is received from an unknown number
 
 > **WARNING**
 >
-> This option can be dangerous to use because it will automatically add a corresponding command to the number when receiving a message from an unknown number.
-> If on the same equipment you activate interactions, this means that anyone can start interacting with your Jeedom.
-> Activate this option only if you are certain to accept this risk.
+> This option can be dangerous to use because it will automatically add a command corresponding to the number when a message is received from an unknown number.
+> If you enable interactions on the same device, this means that anyone will be able to start interacting with your Jeedom.
+> Enable this option only if you are certain you are willing to accept this risk.
 
-## The orders
+## Commands
 
 Each device has the following commands:
 
-- **Signal**: gives signal strength;
-- **Message**: contains the last sms message received;
-- **Sender**: contains the name of the last sender if known, the number otherwise;
-- **Send message to**: an action command to send a message to send an sms to a personalized number without having to create the contact command. This allows you to send an sms to a number obtained via an info command from another device under Jeedom for example. Attention, no verification of the number is carried out, you must provide the numbers in international format.
+- **Signal**: indicates signal strength;
+- **Message**: contains the last SMS message received;
+- **Sender**: contains the name of the last sender if known; otherwise, it contains the number;
+- **Send Message To**: An action command that allows you to send a text message to a custom number without having to create a contact. This allows you to send a text message to a number obtained via an info command from another device on Jeedom, for example. Please note: the number is not verified; you must provide numbers in international format.
 
-In addition, you can create as many other action commands as desired corresponding to your contacts, for each of them you will have to enter:
+In addition, you can create as many other action commands as you like that correspond to your contacts; for each one, you’ll need to enter:
 
 - **Name**: the name of the command;
-- **User**: corresponding user in Jeedom (allows you to restrict certain interactions to certain users);
-- **Number**: phone number to send messages to. You can put several numbers by separating them with `;` (example: `+33612345678;+33698765432`). *Important* : it is necessary to put the numbers in the international format (+33 for France for example).
+- **User**: corresponding user in Jeedom (allows you to restrict certain interactions to specific users);
+- **Number**: the phone number to which messages should be sent. You can enter multiple numbers by separating them with `;` (example: `+33612345678;+33698765432`). *IMPORTANT*: Numbers must be entered in international format (+33 for France, for example). The sender's number must match exactly one of the configured numbers (including spaces, `00` instead of `+` and the national standard `06…` (are accepted).
 
-> **Important**
+> **IMPORTANT**
 >
-> Only the telephone numbers declared in a device will be able to use the interactions because only they will be authorized.
+> Only phone numbers registered in a device will be able to use the interactions, as only those numbers will be authorized.
 
 # Using the plugin
 
-This one is pretty standard in how it works, so you have to add new equipment and then configure:
+This one works pretty much as you'd expect, so you just need to add a new device and then configure it:
 
-- The name of it,
-- If it is active or not,
+- The name of this one,
+- Whether it is active or not,
 
-Then you have to add the commands which will be composed of a name and a number, only the numbers listed in the list of commands can receive a response from Jeedom (this makes it possible to secure, while avoiding setting a password to each start of an SMS sent to Jeedom). You can also indicate which user is linked to this number (for rights management at interaction level).
+Next, you need to add commands, which will consist of a name and a number. Only the numbers listed in the command list can receive a response from Jeedom (this provides security while avoiding the need to include a password at the beginning of every text message sent to Jeedom). You can also specify which user is associated with that number (for managing permissions regarding interactions).
 
-To communicate with Jeedom, it will then suffice to send him a message from an authorized number, all interactions coming from the interaction system.
+To communicate with Jeedom, simply send it a message from an authorized number; all interactions will come from the interaction system.
 
->**EXAMPLE OF INTERACTION** :
+>**EXAMPLE OF INTERACTION**:
 >
-> - Question : *"What is the temperature of the room ?"*
-> - Reply : *"16.3 ° C"*
+> - Question: *"What is the temperature in the bedroom?"*
+> - Answer: *"16.3°C"*
 
 # List of compatible keys
 
 - HUAWEI E220
-- Alcatel one touch X220L
-- HSDPA 7.2MBPS 3G Wireless
+- Alcatel One Touch X220L
+- HSDPA 7.2 Mbps 3G Wireless
 - HUAWEI E3372
-- USB SIM800C (speed 9600)
+- USB SIM800C (9600 baud rate)
 
 # FAQ
 
-> **I don't get anything with a huwaei e160 key.**
+> **I can't receive anything with a Huawei E160 dongle.**
 >
->You have to install minicom (`sudo apt-get install -y minicom`), run it and connect to the modem, then do :
+>You need to install minicom (`sudo apt-get install -y minicom`), launch it and connect to the modem, then do the following:
 >
->`` `{.bash}
->AT ^ CURC = 0
->AT ^ u2diag = 0
->`` ''
+>``` {.bash}
+>AT^CURC=0
+>AT^U2DIAG=0
+>```
 >
->And on the plugin do :
+>And in the plugin, do the following:
 >
->- Choose first USB port and not the second
->- Speed : 9600
->- Text mode off
+>- Select the first USB port, not the second
+>- Speed: 9600
+>- Text mode disabled
 
-> **I can't see the USB port on my key**
+> **I can't see the USB port for my flash drive**
 >
->Make sure you don't have brltty installed (`sudo apt-get remove brltty` to remove it).
+>Make sure you don't have brltty installed (`sudo apt-get remove brltty` (to delete it).
 
-> **After a few hours / days I no longer receive an SMS and can no longer send one, a reminder from the demon corrects**
+> **After a few hours or days, I stop receiving and sending text messages; restarting the daemon fixes the issue**
 >
->Check your USB cable (a bad USB cable often causes this kind of problem, it should not be too long either), also check your power supply, a USB hub is strongly recommended.
+>Check your USB cable (a faulty USB cable often causes this kind of problem; it shouldn't be too long either), and also check your power supply; a USB hub is highly recommended.
 
-> **I have a CME error XX**
+> **I'm getting a CME XX error**
 >
->You can find [here](https://support.micromedia-int.com/hc/fr/articles/360010426299-Modem-GSM-CME-ERRORS-Erreurs-GSM-li%C3%A9es-%C3%A0-l-%C3%A9quipement-) description of the different CME errors.
+>You can find [here](https://support.micromedia-int.com/hc/fr/articles/360010426299-Modem-GSM-CME-ERRORS-Erreurs-GSM-li%C3%A9es-%C3%A0-l-%C3%A9quipement-) A description of the various CME errors.
 
-> **Configuration of the Alcatel one touch X220L key**
+> **Setting Up the Alcatel One Touch X220L**
 >
->When we insert the key, we have this :
+>When you insert the key, you see this:
 >
->`` ''`
->root @ jeedom:# lsusb
+>````
+>root@jeedom:# lsusb
 >Bus 002 Device 003: ID 1bbb:f000 T & A Mobile Phones
->`` ''`
+>````
 >
->Be careful if you don't have ``1bbb:f000`` above all, do not follow this documentation, add the following lines to the end of the file ``/etc/usb\_modeswitch.conf`` :
+>Please note: if you don't have ``1bbb:f000`` Under no circumstances should you continue with the rest of this documentation; you must add the following lines to the end of the file ``/etc/usb\_modeswitch.conf`` :
 >
->`` ''`
+>````
 >########################################################
 ># Alcatel X220L
->DefaultVendor = 0x1bbb
->DefaultProduct = 0xf000
->MessageContent = "55534243123456788000000080000606f50402527000000000000000000000"
+>DefaultVendor= 0x1bbb
+>DefaultProduct= 0xf000
+>MessageContent="55534243123456788000000080000606f50402527000000000000000000000"
 >########################################################
->`` ''`
+>````
 >
->Then run the following command to test :
+>Then run the following command to test:
 >
->`` ''`
->/ usr / sbin / usb_modeswitch -c
+>````
+>/usr/sbin/usb_modeswitch -c
 >/etc/usb_modeswitch.conf
->`` ''`
+>````
 >
->We get this :
+>This is the result:
 >
->`` ''`
->root @ jeedom:~ # lsusb
+>````
+>root@jeedom:~# lsusb
 >Bus 002 Device 003: ID 1bbb:0017 T & A Mobile Phones
->`` ''`
+>````
 >
->and the links under / dev are added :
+>and the links under /dev have been successfully added:
 >
->`` ''`
->root @ jeedom:~ # ls / dev / ttyUSB*
->/ dev / ttyUSB0 / dev / ttyUSB1 / dev / ttyUSB2 / dev / ttyUSB3 / dev / ttyUSB4
->`` ''`
+>````
+>root@jeedom:~# ls /dev/ttyUSB*
+>/dev/ttyUSB0 /dev/ttyUSB1 /dev/ttyUSB2 /dev/ttyUSB3 /dev/ttyUSB4
+>````
 >
->Now you have to automate the launch of the previous command via udev :
+>Now we need to automate the execution of the previous command via udev:
 >
->`` ''`
->root @ jeedom:# vi /etc/udev/rules.d99-usb_modeswitch.rules
->SUBSYSTEM == "usb", ATTRS {idVendor} == "1bbb", ATTRS {idProduct} == "f000", RUN + = "/ usr / sbin / usb_modeswitch -c /etc/usb_modeswitch.conf"
->`` ''`
+>````
+>root@jeedom:# vi /etc/udev/rules.d99-usb_modeswitch.rules
+>SUBSYSTEM=="usb", ATTRS{idVendor}=="1bbb", ATTRS{idProduct}=="f000", RUN+="/usr/sbin/usb_modeswitch -c /etc/usb_modeswitch.conf"
+>````
 >
->Under jeedom in the SMS plugin, you must (in my case) use the following "SMS port" : ``/dev/ttyUSB3``. Basically you have to try each port to find the right one…
+>In Jeedom, within the SMS plugin, you need (in my case) to use the following "SMS port": ``/dev/ttyUSB3``. Basically, you have to try each port to find the right one…
 
-> **The SMS daemon is started, but you do not receive any SMS**
+> **The SMS daemon has started successfully, but you are not receiving any text messages**
 >
->One of the probable causes is the wrong network configuration. In "Settings" → "System" → "Configuration" → "Networks", check the content of the "URL or IP address" field". The latter must not be localhost or 127.0.0.1 but the IP address of your Jeedom or its DNS name.
+>One likely cause is an incorrect network configuration. In "Settings" → "System" → "Configuration" → "Networks," check the value in the "URL or IP Address" field. This field should not be set to "localhost" or "127.0.0.1," but rather to your Jeedom's IP address or its DNS name.
 
-> **In debug mode I have the error "timeout" which appears**
+> **In debug mode, I get a "timeout" error**
 >
->This error occurs when the key does not respond within 10 seconds of a request. Known causes may be :
+>This error occurs when the key does not respond within 10 seconds of a request. Known causes may include:
 >
->- incompatibility of the GSM key,
->- problem with the firmware version of the stick.
+>- GSM dongle incompatibility,
+>- Problem with the dongle's firmware version.
 
-> **When starting in debug mode I have : "socket already in use"**
+> **When I start up in debug mode, I get: "socket already in use"**
 >
->This means that the demon is started but that Jeedom cannot stop it. You can either restart the whole system or in SSH do ``killall -9 refxcmd.py``.
+>This means that the daemon is running but Jeedom is unable to stop it. You can either restart the entire system or use SSH to ``killall -9 refxcmd.py``.
 
-> **The demon refuses to start**
+> **The daemon refuses to start**
 >
->Try to start it in debug mode to see the error.
+>Try running it in debug mode to see the error.
 
-> **I have several USB ports for my GSM key while I only have one**
+> **I have several USB ports for my GSM dongle, even though I only have one**
 >
->This is normal, for some unknown reason the GSM keys create 2 *(see more)* system level USB ports. Just choose one, no matter which one.
+>That's normal; for some unknown reason, GSM dongles create 2 (or even more) USB ports at the system level. Just choose one—it doesn't matter which one.
 
-> **Jeedom does not send or receive SMS anymore**
+> **Jeedom is no longer sending or receiving text messages**
 >
->This usually happens if the GSM key can no longer connect to the network. Try moving it around to see if it comes back after a few minutes.
+>This usually happens if the GSM key can no longer connect to the network. Try moving it to see if the connection is restored after a few minutes.
 
->**I have reception concerns that work for a few hours then nothing**
+>**I'm having reception issues—it works for a few hours, then stops working**
 >
->Put the SIM card on a mobile phone and empty all text messages from the card (sent and received).
+>Insert the SIM card into a cell phone and delete all text messages from the card (both sent and received).
