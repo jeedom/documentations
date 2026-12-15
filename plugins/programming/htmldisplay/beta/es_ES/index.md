@@ -1,16 +1,16 @@
-# Complemento de visualización HTML
+# Complemento HTML Display
 
-Complemento muy simple que le permite poner el código HTML / Javascript / CSS que desee en el mosaico de su equipo.
+Un complemento muy sencillo que te permite insertar el código HTML, JavaScript o CSS que desees en el mosaico del dispositivo.
 
->**Importante**
+>**IMPORTANTE**
 >
->El complemento requiere saber cómo codificar en HTML, Javascript y CSS, el equipo de Jeedom no brindará soporte en el código de su widget.
+>El complemento requiere conocimientos de programación en HTML, JavaScript y CSS; el equipo de Jeedom no ofrecerá asistencia técnica alguna en relación con el código de tu widget.
 
-Los casos de uso pueden ser :
+Algunos ejemplos de uso pueden ser:
 
-- menú único para diseños
-- inclusión de información fuera de Jeedom
+- menú único para los diseños
+- Incorporación de información externa a Jeedom
 
->**Importante**
+>**IMPORTANTE**
 >
->Como recordatorio, los diseños SIEMPRE usan la versión del código del tablero (ya sea que esté en un dispositivo móvil o de escritorio)
+>Recuerda que los diseños SIEMPRE utilizan la versión del código para el panel de control (tanto si utilizas un móvil como un ordenador).

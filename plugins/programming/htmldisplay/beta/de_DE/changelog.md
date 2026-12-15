@@ -1,29 +1,29 @@
-# Changelog HTML-Anzeige
+# Änderungsprotokoll (HTML-Anzeige)
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
 # 25/05/2025
 
-- Séparation de l'option "Afficher le titre" en "Afficher le titre en version Dashboard" et "Afficher le titre en version Mobile"
+- Aufteilung der Option „Titel anzeigen“ in „Titel in der Dashboard-Version anzeigen“ und „Titel in der mobilen Version anzeigen“
 
-# 01.08.2024
+# 08/01/2024
 
 - Vorbereitung auf Jeedom 4.4
 
-# 21.09.2021
+# 21/09/2021
 
-- Anzeigeproblem mit eingeschränkten Benutzern behoben
+- Behebung eines Anzeigefehlers bei Benutzern mit eingeschränkten Rechten
 
-# 19.11.2020
+# 19/11/2020
 
-- Neue Darstellung der Objektliste
+- Neue Darstellung der Liste der Objekte
 
-# 13.07.2020
+# 13/07/2020
 
-- Fehlerbehebungen mit Iframes
+- Behebung von Fehlern bei iframes
 
-# 2019.11.14
+# 14/11/2019
 
-- Erstveröffentlichung
+- Erstversion

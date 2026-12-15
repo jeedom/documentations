@@ -1,29 +1,29 @@
 # Changelog HTML Display
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
 # 25/05/2025
 
-- Séparation de l'option "Afficher le titre" en "Afficher le titre en version Dashboard" et "Afficher le titre en version Mobile"
+- Split the "Show Title" option into "Show Title in Dashboard View" and "Show Title in Mobile View"
 
-# 01/08/2024
+# 08/01/2024
 
-- Preparing for jeedom 4.4
+- Preparing for Jeedom 4.4
 
-# 09/21/2021
+# 21/09/2021
 
-- Fixed display issue with limited users
+- Fixed a display issue with restricted users
 
-# 11/19/2020
+# 19/11/2020
 
-- New presentation of the list of objects
+- New layout for the list of objects
 
-# 07/13/2020
+# 13/07/2020
 
-- Bug fixes with iframes
+- Bug fixes related to iframes
 
-# 11/14/2019
+# 14/11/2019
 
 - Initial version

@@ -1,16 +1,16 @@
-# HTML Display plugin
+# HTML Display Plugin
 
-Very simple plugin allowing you to put the HTML / Javascript / CSS code you want on its equipment tile.
+A very simple plugin that lets you add any HTML, JavaScript, or CSS code you want to its device tile.
 
->**Important**
+>**IMPORTANT**
 >
->The plugin requires knowing how to code in HTML, Javascript and CSS, no support will be provided by the Jeedom team on the code of your widget.
+>The plugin requires knowledge of HTML, JavaScript, and CSS; the Jeedom team will not provide any support regarding your widget's code.
 
-Use cases can be :
+Use cases may include:
 
-- unique menu for designs
-- inclusion of information outside Jeedom
+- single menu for designs
+- Incorporating external information into Jeedom
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder, designs ALWAYS use the dashboard version of the code (whether you are on mobile or desktop)
+>As a reminder, designs ALWAYS use the dashboard version of the code (whether you're on mobile or desktop)

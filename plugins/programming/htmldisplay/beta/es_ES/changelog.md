@@ -1,29 +1,29 @@
-# Registro de cambios HTML Display
+# Registro de cambios: visualización en HTML
 
->**Importante**
+>**IMPORTANTE**
 >
->Como recordatorio si no hay información sobre la actualización, significa que solo se refiere a la actualización de documentación, traducción o texto
+>Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
 # 25/05/2025
 
-- Séparation de l'option "Afficher le titre" en "Afficher le titre en version Dashboard" et "Afficher le titre en version Mobile"
+- Separación de la opción «Mostrar el título» en «Mostrar el título en la versión del panel de control» y «Mostrar el título en la versión móvil»
 
 # 08/01/2024
 
-- Preparándose para el apuro 4.4
+- Preparación para Jeedom 4.4
 
 # 21/09/2021
 
-- Problema de visualización fijo con usuarios limitados
+- Se ha corregido un problema de visualización con los usuarios con acceso limitado
 
 # 19/11/2020
 
-- Nueva presentación de la lista de objetos
+- Nuevo diseño de la lista de objetos
 
 # 13/07/2020
 
-- Corrección de errores con iframes
+- Corrección de errores con los iframes
 
-# 11/14/2019
+# 14/11/2019
 
-- Lanzamiento inicial
+- Versión inicial

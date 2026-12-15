@@ -1,16 +1,16 @@
-# HTML Display Plugin
+# HTML-Anzeige-Plugin
 
-Sehr einfaches Plugin, mit dem Sie den gewünschten HTML- / Javascript- / CSS-Code auf die Gerätekachel setzen können.
+Ein sehr einfaches Plugin, mit dem Sie beliebigen HTML-/JavaScript-/CSS-Code auf die Kachel des Geräts einfügen können.
 
->**Wichtig**
+>**WICHTIG**
 >
->Das Plugin setzt Kenntnisse in HTML, Javascript und CSS voraus. Das Jeedom-Team unterstützt den Code Ihres Widgets nicht.
+>Für das Plugin sind Kenntnisse in HTML, JavaScript und CSS erforderlich. Das Jeedom-Team bietet keinen Support für den Code Ihres Widgets an.
 
-Anwendungsfälle können sein :
+Mögliche Anwendungsfälle sind:
 
-- einzigartiges Menü für Designs
-- Aufnahme von Informationen außerhalb von Jeedom
+- Einheitliches Menü für die Designs
+- Einbindung von Informationen außerhalb von Jeedom
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Entwürfe verwenden IMMER die Dashboard-Version des Codes (unabhängig davon, ob Sie sich auf dem Handy oder auf dem Desktop befinden)
+>Zur Erinnerung: Die Designs verwenden IMMER die Dashboard-Version des Codes (unabhängig davon, ob Sie auf einem Mobilgerät oder einem Desktop-Computer arbeiten).
