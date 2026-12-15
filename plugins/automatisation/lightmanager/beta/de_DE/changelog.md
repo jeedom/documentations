@@ -1,20 +1,20 @@
-# Änderungsprotokoll Lichtmanagement
+# Änderungsprotokoll „Lichtsteuerung“
 
-# Changelog Lichtmanager)
+# Änderungsprotokoll Light Manager (Lichtsteuerung)
 
 >**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zur Aktualisierung vorliegen, liegt dies daran, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 
+# 27/02/2026
 
-- Unterstützung für eine Variable für die Verzögerung vor dem Aussterben
+- Unterstützung einer Variablen für die Verzögerung bis zum Ausschalten
 
-# 01.08.2024
+# 08/01/2024
 
 - Vorbereitung auf Jeedom 4.4
-- Möglichkeit, Bewegungssensoren umzukehren
+- Möglichkeit, die Bewegungsmelder umzukehren
 
-# 15.02.2023
+# 15/02/2023
 
-- Bug-Fix
+- Fehlerbehebung

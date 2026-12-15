@@ -1,20 +1,20 @@
-# Changelog Lighting Management
+# Lighting Management Changelog
 
-# Changelog Light Manager)
+# Light Manager Changelog
 
 >**IMPORTANT**
 >
->As a reminder, if there is no information on the update, it is because it concerns only the update of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves changes to documentation, translations, or text.
 
-# 
+# 27/02/2026
 
-- Support for a variable for the delay before extinction
+- Support for a variable to set the delay before the lights turn off
 
-# 01/08/2024
+# 08/01/2024
 
-- Preparing for jeedom 4.4
-- Ability to reverse motion sensors
+- Preparing for Jeedom 4.4
+- Option to reverse the motion sensors
 
-# 02/15/2023
+# 15/02/2023
 
-- Bugfix
+- Bug fixes

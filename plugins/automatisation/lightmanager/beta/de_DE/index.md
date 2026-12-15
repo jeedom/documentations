@@ -1,41 +1,41 @@
-# Lichtmanager)
+# Light Manager (Lichtsteuerung)
 
-## Description
+## Beschreibung
 
-. Es ist in der Lage, die Verzögerung nach der Abwesenheit von Bewegung zu verwalten. .
+Mit diesem Plugin können Sie das Licht je nach Anwesenheit einer Person und der Außenhelligkeit ein- oder ausschalten. Es kann die Verzögerungszeit nach dem Ausbleiben von Bewegung steuern. Außerdem verfügt es über eine Ausschaltverzögerung, damit das Licht nicht zu früh ausgeschaltet wird, wenn Sie es manuell eingeschaltet haben und keine Bewegung festgestellt wird.
 
-## Configuration
+## Konfiguration
 
-Das Plugin hat keine spezifische Konfiguration. 
+Das Plugin erfordert keine spezielle Konfiguration.
 
-## Equipement
+## Ausstattung
 
-### Allgemein
+### Allgemeines
 
-...
+Hier legen Sie den Namen des Geräts fest, ob es aktiv ist oder nicht, die Sichtbarkeit...
 
-### Hell
+### Beleuchtung
 
-Hier müssen Sie den Befehl geben, das Licht ein- und auszuschalten und den Status zu kennen. ).
+Hier muss der Befehl zum Einschalten, Ausschalten und Abfragen des Status der Leuchte eingegeben werden. Dieses Plugin funktioniert nur mit Leuchten, die eine binäre Statusrückmeldung (ein oder aus) liefern.
 
-### Mouvement
+### Bewegung
 
-Dort definieren Sie Ihre Bewegungsmelder, Sie können so viele haben, wie Sie möchten.
+Hier richten Sie Ihre Bewegungsmelder ein – Sie können so viele davon einrichten, wie Sie möchten.
 
-### Luminosité
+### Helligkeit
 
-Sie setzen Ihren Lichtsensor und die Schwelle, um das Licht einzuschalten. Es ist möglich, mehrere zu setzen. In diesem Fall wird das Licht während der Bewegung eingeschaltet, wenn einer der Melder den Schwellenwert unterschreitet.
+Sie stellen Ihren Helligkeitssensor sowie den Schwellenwert für das Einschalten des Lichts ein. Es können mehrere Sensoren verwendet werden. In diesem Fall schaltet sich das Licht bei einer Bewegung ein, sobald einer der Sensoren den Schwellenwert unterschreitet.
 
 >**HINWEIS**
 >
->.
+>Sie können das Plugin auch so einstellen, dass es stattdessen den niedrigsten Helligkeitswert der letzten X Minuten abruft. Beachten Sie jedoch, dass in diesem Fall die Helligkeitssteuerung unbedingt protokolliert werden muss.
 
-### Temporisation
+### Verzögerung
 
-Hier kannst du :
+Hier können Sie:
 
-- Stellen Sie die Ausschaltverzögerung ein, wenn keine Bewegung mehr erfolgt, 
-- Aktivieren oder deaktivieren Sie die Ausschaltung, wenn das Licht nicht im erwarteten Zustand ist (jemand hat es eingeschaltet)),
-- Die Zeit bevor das Plugin das Lichtmanagement übernimmt. 
+- Die Zeit bis zum Ausschalten festlegen, wenn keine Bewegung mehr festgestellt wird,
+- Entkoppeln aktivieren oder nicht, wenn sich das Licht nicht im erwarteten Zustand befindet (jemand hat es eingeschaltet),
+- Die Zeitspanne, bis das Plugin die Steuerung der Beleuchtung wieder übernimmt.
 
-Bei den letzten 2 Parametern ist der Fall ganz einfach : . Bei der Deaktivierung tut das Plugin nichts und wartet 5 Minuten, bevor es die automatische Verwaltung wieder aufnimmt und das Licht ausschaltet. </p>
+Bei den letzten beiden Parametern ist der Fall recht einfach: Jemand schaltet das Licht ein, geht am Sensor vorbei und geht dann weg; nach XX Sekunden meldet der Sensor, dass niemand mehr anwesend ist, und nach einer Minute (in diesem Beispiel) sollte das Plugin das Licht ausschalten. Bei der Deaktivierung unternimmt das Plugin nichts und wartet 5 Minuten, bevor es wieder in den automatischen Modus wechselt und das Licht ausschaltet.</p>
