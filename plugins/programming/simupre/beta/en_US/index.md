@@ -1,53 +1,53 @@
-# Presence simulation plugin
+# Presence Simulation Plugin
 
-This plugin allows you to easily simulate a presence in the house when you are absent in a credible way (time and random duration of events)
+This plugin makes it easy to simulate a credible presence in the home when you're away (with random times and durations for events)
 
-You can find [here](https://blog.jeedom.com/4266-simulation-de-presence/) an article showing an example configuration of the plugin
+You can find [here](https://blog.jeedom.com/4266-simulation-de-presence/) an article showing an example of how to configure the plugin
 
-# Plugins configuration
+# Plugin Configuration
 
-Nothing special here just to install and activate the plugin
+Nothing special here—just install and activate the plugin
 
-# Configuration of simulations
+# Configuring Simulations
 
-You will find in the first tab all the configuration of your equipment :
+In the first tab, you'll find all the settings for your equipment:
 
-- Name of equipment : name of your Simulation equipment,
-- Parent object : indicates the parent object to which the equipment belongs,
-- Activate : makes your equipment active,
-- Visible : makes your equipment visible on the dashboard.
+- Device name: Name of your Simulation device,
+- Parent object: specifies the parent object to which the device belongs,
+- Activate: turns your device active,
+- Visible: Makes your device visible on the dashboard.
 
-Then you have two other parameters to configure :
+Next, there are two other settings you need to configure:
 
-- Latitude and longitude of your house, which allows the plugin to locally calculate the sunrise and sunset times
+- The latitude and longitude of your home, which allows the plugin to calculate sunrise and sunset times locally
 
-In the second tab you will find the configuration of the simulations :
+In the second tab, you'll find the simulation settings:
 
-- they have a name (to find them more easily)
-- a launch condition, if the condition is false then the simulation will not be done (if you do not put anything then the configuration will necessarily launch). This condition is evaluated at the time of launching the simulation (and not at the time of programming)
-- input actions : are done when launching the simulation
-- output actions (optional) : are done at the end of the simulation
-- start times and durations :
-  - the start time can be fixed between 2 terminals (between 18:30 and 19:30 for example, the plugin will choose a random time between the two terminals each day)
-  - the start time can be relative to sunrise (for example from -20, for 20 minutes before to 30, for 30 minutes after, or 6:00 and 30min to have something that starts between 6h00 and 30min after sunrise)
-  - the start time can be relative to sunset (for example from -10, for 10 minutes before to 15, for 15 minutes after)
-- a duration or an end hour
-  - if it is a duration you just have to put 20 in minimum and 40 in maximum for a random duration between 20 and 40 min
-  - for a fixed end time between 7:05 p.m. and 7:35 p.m. you must set 19:05 in min and 19:35 max
-- Repetition : allows you to repeat X times the start / end action over the period (note that the period must be greater than 2 min, you cannot do 5 repetitions on a simulation of duration 5 min for example). Important it is recommended not to put more than 5 in repetion, beyond the system may not execute them
-
->**NOTE**
->
-> The format for the hours is as follows hh:mm, for 12:30 p.m. so put 12:30
+- They have names (to make them easier to find)
+- a launch condition; if the condition is false, the simulation will not run (if you leave this blank, the configuration will run automatically). This condition is evaluated when the simulation is launched (not at the time of programming)
+- Input actions: occur when the simulation is launched
+- Output actions (optional): are performed at the end of the simulation
+- start times and durations:
+  - The start time can be set within a range (for example, between 6:30 p.m. and 7:30 p.m.; the plugin will select a random time each day within that range)
+  - The start time can be based on sunrise (for example, from -20, for 20 minutes before, to 30, for 30 minutes after, or 6:00 and 30 min to have something start between 6:00 and 30 minutes after sunrise)
+  - The start time can be based on sunset (for example, from -10, meaning 10 minutes before, to 15, meaning 15 minutes after)
+- a duration or an end time
+  - If it's a duration, simply set the minimum to 20 and the maximum to 40 for a random duration between 20 and 40 minutes.
+  - For a fixed end time between 7:05 p.m. and 7:35 p.m., set 7:05 p.m. as the minimum and 7:35 p.m. as the maximum.
+- Repetition: Allows you to repeat the start/end action X times over the period (note that the period must be longer than 2 minutes; for example, you cannot set 5 repetitions for a 5-minute simulation). Important: It is recommended that you do not set more than 5 repetitions; beyond that, the system may not execute them.
 
 >**NOTE**
 >
-> You must fill in all the fields correctly otherwise the plugin will not be able to calculate your simulation and will do anything.
+> The time format is hh:mm; for 12:30 p.m., enter 12:30
 
->**Important**
+>**NOTE**
 >
-> The plugin displays the forecast hours of the simulation for the next period (if you have several you will not see as the following)
+> You must fill in all the fields; otherwise, the plugin won't be able to calculate your simulation and will produce inaccurate results.
 
->**Important**
+>**IMPORTANT**
 >
-> The plugin works on 24 hour cycles from 00:00 to 23:59, programming cannot take place in the current cycle. In summary, all programming will begin the next day.
+> The plugin displays the estimated times from the simulation for the next period (if you have multiple periods, you'll only see the next one)
+
+>**IMPORTANT**
+>
+> The plugin operates on 24-hour cycles from 12:00 a.m. to 11:59 p.m.; scheduling cannot take place during the current cycle. In short, any scheduling will therefore begin the next day.

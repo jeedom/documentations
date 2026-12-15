@@ -1,79 +1,79 @@
-# Changelog Simulation Präsenz
+# Änderungsprotokoll: Anwesenheitssimulation
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 
+# 04/03/2026
 
-- 
+- Behebung eines Fehlers, der den Start von Abschlussaktionen verhinderte
 
-# 08.02.2026
+# 08/02/2026
 
-- Korrektur eines Fehlers in PHP 8
+- Behebung eines Fehlers unter PHP 8
 
-# 12.01.2026
+# 12/01/2026
 
-- Unterstützung für benutzerdefinierte Gerätebilder (Jeedom 4.5)
-- Verbesserte Debian 12-Unterstützung
+- Unterstützung benutzerdefinierter Gerätebilder (Jeedom 4.5)
+- Verbesserung des Supports für Debian 12
 
-# 07.04.2024
+# 04/07/2024
 
-- Entfernung der Abhängigkeit von einer Drittanbieter-Bibliothek, um mit PHP 12 kompatibel zu sein
+- Beseitigung der Abhängigkeit von einer Drittanbieter-Bibliothek, um mit PHP 12 kompatibel zu sein
 
-# 11.06.2024
+# 11/06/2024
 
-- Es wurde ein Fehler bei Endaktionen behoben, die nicht ausgeführt werden konnten
+- Behebung eines Fehlers bei den Abschlussaktionen, die unter Umständen nicht ausgeführt wurden
 
-# 16.05.2024
+# 16/05/2024
 
-- Fix für Jeedom 4.4
-- Fehlerbehebungen
-- Es wurde ein Problem mit der Neuplanung nach einer Wiederherstellung behoben, die 24 Stunden dauern konnte
+- Korrektur für Jeedom 4.4
+- Fehlerbehebung
+- Behebung eines Problems bei der Neuplanung nach einer Wiederherstellung, das bis zu 24 Stunden dauern konnte
 
-# 07/10/2020
+# 10/07/2020
 
 - Behebung eines Fehlers bei der Verwaltung von Wiederholungen
-- Möglichkeit, eine feste Zeit für das Min / Max-Terminal für Sonnenaufgang / Sonnenuntergang einzustellen
+- Möglichkeit, feste Zeiten für die Min-/Max-Werte von Sonnenaufgang und Sonnenuntergang festzulegen
 
-# 2019.11.14
+# 14/11/2019
+
+- Fehlerbehebung
+
+# 05/11/2019
+
+- Fehlerbehebung
+
+# 03/11/2019
+
+- Behebung von Warnmeldungen
+- Behebung eines Fehlers beim Duplizieren
+
+# 16/09/2019
+
+- Fehlerbehebung
+
+# 05/09/2019
+
+- Behebung eines Fehlers bei der Neuprogrammierung, wenn die Simulation keine Endzeit hat
+
+# 26/08/2019
 
 - Fehlerbehebungen
+- Hinzufügen der geplanten Startdaten/-zeiten durch Simulation
 
-# 11/05/2019
-
-- Fehlerbehebungen
-
-# 2019.03.11
-
-- Korrektur von Warnungen
-- Korrektur eines Fehlers während der Vervielfältigung
-
-# 16.09.2019
-
-- Fehlerbehebungen
-
-# 09/05/2019
-
-- Korrektur eines Neuprogrammierungsfehlers, wenn die Simulation keine Endzeit hat
-
-# 26.08.2019
-
-- Fehlerbehebungen
-- Hinzufügen von Startdaten / -zeiten, die durch Simulation geplant wurden
-
-# 16.08.2019
+# 16/08/2019
 
 - Möglichkeit, eine Simulation zu wiederholen
-- Fehlerbehebungen
+- Fehlerbehebung
 
-# 08/11/2019
+# 11/08/2019
 
-- Unterstützung für eine Endstunde über einen bestimmten Zeitraum
-- Möglichkeit, Aktionen in einer Simulation neu zu organisieren
-- Hinzufügung eines Befehls für die Sonnenaufgangs- und Sonnenuntergangszeit
-- Aktualisieren des Dokuments
+- Angabe einer Endzeit anstelle einer Dauer
+- Möglichkeit, die Aktionen in einer Simulation neu zu ordnen
+- Hinzufügen einer Steuerung für Sonnenauf- und -untergangszeiten
+- Aktualisierung der Dokumentation
 
-# 07/12/2019
+# 12/07/2019
 
-- Korrektur eines Fehlers für Versionen von PHP <7.0
+- Behebung eines Fehlers bei PHP-Versionen unter 7.0

@@ -1,53 +1,53 @@
 # Complemento de simulación de presencia
 
-Este complemento le permite simular fácilmente una presencia en la casa cuando está ausente de una manera creíble (tiempo y duración aleatoria de los eventos)
+Este complemento permite simular fácilmente y de forma creíble que hay alguien en casa cuando no estás (hora y duración aleatorias de los eventos).
 
 Puedes encontrar [aquí](https://blog.jeedom.com/4266-simulation-de-presence/) un artículo que muestra un ejemplo de configuración del complemento
 
-# Configuración de complementos
+# Configuración de los complementos
 
-Nada especial aquí solo para instalar y activar el complemento
+Aquí no hay nada especial, solo hay que instalar y activar el complemento
 
-# Configuración de simulaciones
+# Configuración de las simulaciones
 
-Encontrarás en la primera pestaña toda la configuración de tu equipo :
+En la primera pestaña encontrarás toda la configuración de tu equipo:
 
-- Nombre del equipo : nombre de su equipo de simulación,
-- Objeto padre : indica el objeto padre al que pertenece el equipo,
-- Activar : activa su equipo,
-- Visible : hace que su equipo sea visible en el tablero.
+- Nombre del dispositivo: nombre de tu dispositivo de simulación,
+- Objeto principal: indica el objeto principal al que pertenece el equipo,
+- Activar: permite poner en marcha tu equipo,
+- Visible: hace que tu equipo aparezca en el panel de control.
 
-Entonces tienes otros dos parámetros para configurar :
+A continuación, hay otros dos parámetros que debes configurar:
 
-- Latitud y longitud de su casa, lo que permite que el complemento calcule localmente las horas de salida y puesta del sol
+- Latitud y longitud de tu casa, lo que permite al complemento calcular localmente las horas de salida y puesta del sol
 
-En la segunda pestaña encontrarás la configuración de las simulaciones :
+En la segunda pestaña encontrarás la configuración de las simulaciones:
 
-- tienen un nombre (para encontrarlos más fácilmente)
-- una condición de inicio, si la condición es falsa, entonces la simulación no se realizará (si no pone nada, entonces la configuración se iniciará necesariamente). Esta condición se evalúa en el momento de lanzar la simulación (y no en el momento de la programación))
-- acciones de entrada : se realizan al iniciar la simulación
-- acciones de salida (opcional) : se hacen al final de la simulación
-- tiempos de inicio y duraciones :
-  - el tiempo de inicio se puede fijar entre 2 terminales (entre 18:30 y 19:30 por ejemplo, el complemento elegirá un tiempo aleatorio entre las dos terminales cada día)
-  - la hora de inicio puede ser relativa al amanecer (por ejemplo, desde -20, durante 20 minutos antes hasta 30, durante 30 minutos después, o 6:00 y 30 minutos para tener algo que comienza entre las 6:00 y los 30 minutos después del amanecer)
-  - la hora de inicio puede ser relativa a la puesta del sol (por ejemplo, desde -10, durante 10 minutos antes hasta 15, durante 15 minutos después)
+- tienen un nombre (para encontrarlas más fácilmente)
+- una condición de inicio; si la condición es falsa, la simulación no se llevará a cabo (si no se introduce nada, la configuración se iniciará en cualquier caso). Esta condición se evalúa en el momento del inicio de la simulación (y no en el momento de la programación).
+- Acciones de entrada: se realizan al iniciar la simulación
+- Acciones de salida (opcionales): se realizan al finalizar la simulación
+- horas de inicio y duraciones:
+  - La hora de inicio se puede fijar dentro de un intervalo (por ejemplo, entre las 18:30 y las 19:30; el complemento elegirá cada día una hora aleatoria dentro de ese intervalo).
+  - la hora de inicio puede estar relacionada con la salida del sol (por ejemplo, de -20, para 20 minutos antes, a 30, para 30 minutos después, o de 6:00 y 30 min para que algo comience entre las 6:00 y 30 minutos después de la salida del sol)
+  - la hora de inicio puede estar relacionada con la puesta de sol (por ejemplo, desde -10, que significa 10 minutos antes, hasta 15, que significa 15 minutos después)
 - una duración o una hora de finalización
-  - si es una duración, solo tiene que poner 20 en mínimo y 40 en máximo para una duración aleatoria entre 20 y 40 minutos
-  - para una hora de finalización fija entre las 7:05 p.m. y las 7:35 p.m., debe establecer 19:05 en min y 19:35 máx
-- Ensayo : le permite repetir X veces la acción de inicio / finalización durante el período (tenga en cuenta que el período debe ser superior a 2 minutos, no puede hacer 5 repeticiones en una simulación de 5 minutos de duración, por ejemplo). Importante, se recomienda no poner más de 5 en repetición, más allá del sistema puede no ejecutarlos
+  - si se trata de una duración, basta con introducir 20 como mínimo y 40 como máximo para obtener una duración aleatoria entre 20 y 40 minutos
+  - Para una hora de finalización fija entre las 19:05 y las 19:35, hay que introducir 19:05 como mínimo y 19:35 como máximo.
+- Repetición: permite repetir X veces la acción de inicio/fin durante el periodo (atención: el periodo debe ser superior a 2 minutos; por ejemplo, no se pueden realizar 5 repeticiones en una simulación de 5 minutos de duración). Es importante tener en cuenta que se recomienda no establecer más de 5 repeticiones, ya que, de lo contrario, es posible que el sistema no las ejecute.
 
->**Nota**
+>**NOTA**
 >
-> El formato de las horas es el siguiente hh:mm, para las 12:30 p.m., así que pon 12:30
+> El formato para las horas es hh:mm, por lo que para las 12:30 hay que poner 12:30
 
->**Nota**
+>**NOTA**
 >
-> Debes completar todos los campos correctamente, de lo contrario el complemento no podrá calcular tu simulación y hará cualquier cosa.
+> Es necesario rellenar todos los campos; de lo contrario, el complemento no podrá calcular tu simulación y dará resultados erróneos.
 
->**Importante**
+>**IMPORTANTE**
 >
-> El complemento muestra las horas de pronóstico de la simulación para el próximo período (si tiene varias, no verá lo siguiente)
+> El complemento te muestra las horas previstas de la simulación para el próximo periodo (si tienes varios, solo verás el siguiente).
 
->**Importante**
+>**IMPORTANTE**
 >
-> El complemento funciona en ciclos de 24 horas de 00:00 a 23:59, la programación no puede realizarse en el ciclo actual. En resumen, toda la programación comenzará al día siguiente.
+> El complemento funciona en ciclos de 24 horas, de las 00:00 a las 23:59; no se puede programar nada dentro del ciclo actual. En resumen, cualquier programación comenzará al día siguiente.
