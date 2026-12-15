@@ -1,96 +1,96 @@
-# Änderungsalarm
+# Änderungsprotokoll „Alarm“
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 
+# 08/12/2025
 
-- Änderung des Tags #trigger# von #alarm_trigger# 
+- Änderung des Tags #trigger# in #alarm_trigger#, um es mit Jeedom 4.5 kompatibel zu machen
 
->**Wichtig**
+>**WICHTIG**
 >
-> Seien Sie vorsichtig, Sie müssen Ihre Szenarien und die Aktionen in Ihren Alarmen aktualisieren. Diese Änderung ist auf einen Konflikt zwischen den Szenario-Tags und den Alarm-Tags zurückzuführen, die denselben Namen hatten und daher abstürzten
+> Achtung: Sie müssen Ihre Szenarien und die Aktionen in Ihren Alarmen aktualisieren. Diese Änderung ist auf einen Konflikt zwischen den Tags der Szenarien und den Tags des Alarms zurückzuführen, die denselben Namen hatten und sich daher gegenseitig überschrieben haben.
 
-# 01.03.2024
+# 03/01/2024
 
 - Vorbereitung auf Jeedom 4.4
-- Es wurde ein Problem mit der Option "Separate Zonen" beim Ändern des Modus behoben
-- Schnittstellenverbesserung
+- Behebung eines Problems mit der Option „Zonen trennen“ beim Wechsel des Modus
+- Verbesserung der Benutzeroberfläche
 
-# 22.01.2020
+# 22/01/2020
 
-- Verbesserte Protokolle bei mehreren Alarmen
+- Verbesserung der Protokolle bei mehreren Alarmen
 
-# 21.10.2019
+# 21/10/2019
 
-- Behebung eines Fehlers bei der Erstellung der Ausrüstung
+- Behebung eines Fehlers beim Anlegen von Geräten
 
-# 2019.10.14
+# 14/10/2019
 
-- Ein Fehler beim Umbenennen eines Modus wurde behoben
+- Behebung eines Fehlers beim Umbenennen eines Modus
 
-# 2019.04.28
+# 28/04/2019
 
-- Fehlerbehebungen
+- Fehlerbehebung
 
-# 23.04.2019
+# 23/04/2019
 
-- Fehlerbehebungen
+- Fehlerbehebung
 
-# 17.01.2019
+# 17/01/2019
 
-- Möglichkeit der Verwendung von Variablen oder Berechnungen für die Halte-, Aktivierungs- und Triggerzeiten
-- Aktualisieren des Dokuments
+- Möglichkeit, Variablen oder Berechnungen für die Haltezeit (s), die Aktivierungszeit und die Auslösezeit zu verwenden
+- Aktualisierung der Dokumentation
 
-# 18.07.2008
+# 18/07/2018
 
-- Aktualisieren des Dokuments
+- Aktualisierung der Dokumentation
 - Fehlerbehebung beim Umbenennen von Modi
-- Wenn der Alarm bereits aktiv ist, wird er durch die Scharfschaltung nicht wieder aktiviert
-- Hinzufügen einer Option für eine Mehrzonenauslösung (wenn eine andere Zone in Alarmbereitschaft versetzt wird, wird der Alarm ausgelöst)
-- Hinzufügung von Maßnahmen bei Wiederaufnahme der Überwachung eines Sensors
-- Tag hinzufügen #zone#
-- Fügen Sie eine Schaltfläche hinzu, um einen Alarm zu duplizieren
+- Ist der Alarm bereits aktiviert, wird er durch das Scharfschalten nicht erneut aktiviert
+- Hinzufügen einer Option für eine Mehrzonen-Auslösung (wenn in einer anderen Zone ein Alarm ausgelöst wird, wird der Alarm aktiviert)
+- Hinzufügen einer Aktion bei der Wiederaufnahme der Überwachung eines Sensors
+- Hinzufügen des Tags #zone#
+- Hinzufügen einer Schaltfläche zum Duplizieren eines Alarms
 
-# 03/06/2018
+# 06/03/2018
 
-- Hinzufügen von Orphan Order Management
-- Wenn die Sensoren deaktiviert sind, werden keine Aktivierungsaktionen mehr ausgelöst
-- Fehlerbehebungen
-- Detektoren mit Aktivierungsverzögerungen, die nach dieser Verzögerung noch aktiv sind, lösen den Alarm nicht mehr aus, sondern leiten die KO-Aktivierung ein, wobei dieser ausgeschlossene Detektor bis zur Rückkehr zum Normalzustand überwacht wird
+- Verwaltung von verwaisten Befehlen hinzugefügt
+- Wenn Sensoren deaktiviert sind, werden die entsprechenden Aktivierungsaktionen nicht mehr ausgelöst
+- Fehlerbehebung
+- Sensoren, die über Aktivierungsverzögerungen verfügen und nach Ablauf dieser Verzögerung weiterhin aktiv sind, lösen keinen Alarm mehr aus, sondern lösen eine KO-Aktivierung aus, wobei dieser Sensor bis zur Wiederherstellung des Normalzustands überwacht wird
 
-# 2018.02.12
+# 12/02/2018
 
-- Ein Fehler beim Verschieben von Aktionen im Trigger wurde behoben
+- Behebung eines Fehlers beim Verschieben von Aktionen in Auslösern
 
-- Möglichkeit, eine Halteverzögerung für einen Trigger hinzuzufügen, bevor der Alarm aktiviert wird
+- Möglichkeit, eine Haltezeit für einen Auslöser vor der Alarmauslösung hinzuzufügen
 
-# 01.12.2017
+# 01/12/2017
 
--   Korrektur eines Fehlers bei Deaktivierung von Detektoren
+-   Behebung eines Fehlers beim Deaktivieren der Sensoren
 
--   Verwaltung von Sekunden für die Aktivierungsverzögerung (JEED-63)
+-   Verwaltung der Sekunden bei der Aktivierungsverzögerung (JEED-63)
 
--   Rückverfolgung der Nichteinleitung von Sofortmaßnahmen, wenn
-    Die Aktivierungsverzögerung ist leer oder Null
+-   Rückblick auf die Nicht-Auslösung von Sofortmaßnahmen, wenn
+Die Aktivierungsfrist ist leer oder null
 
--   Wenn während der Aktivierung ein Sensor in Alarmbereitschaft ist und keine Verzögerung hat
-    Bei Aktivierung wird der Alarm trotzdem aktiviert, indem dieser Sensor ignoriert wird
-    (es sei denn, er kommt zurück, um sich auszuruhen)
+-   Wenn bei der Aktivierung ein Sensor einen Alarm auslöst und keine Verzögerungszeit eingestellt ist
+Aktivierung, dann wird der Alarm trotzdem geschaltet, wobei dieser Sensor ignoriert wird
+(es sei denn, er kehrt in den Ruhezustand zurück)
 
--   Hinzufügen einer globalen Triggeraktion (nicht mehr nach Zone gefiltert, es
-    wird empfohlen, dies anstelle der Aktionen von zu verwenden
-    Zonenauslöser)
+-   Hinzufügen einer globalen Auslöseaktion (nicht mehr nach Zone gefiltert, es
+Es wird empfohlen, diese anstelle der Aktionen von
+Zonenauslösung)
 
--   Codeoptimierung
+-   Code-Optimierung
 
--   Achtung : Der Alarm führt keine Sofortaktionen mehr aus, wenn keine vorhanden sind
-    keine Triggerverzögerung !!!!!! ⇒ Abgebrochen
+-   ACHTUNG: Der Alarm führt die Sofortmaßnahmen nicht mehr aus, wenn
+Es gibt keine Auslöseverzögerung!!!!!! ⇒ Abgebrochen
 
--   Fähigkeit, die Leistung von Aktionen in Bezug auf zu filtern
-    Alarmmodus
+-   Möglichkeit, die Ausführung von Aktionen in Bezug auf das
+Alarmmodus
 
--   Befehl Pause / Fortsetzen hinzufügen
+-   Befehl „Pause/Fortsetzen“ hinzugefügt
 
 -   Verbesserung der Konfigurationsoberfläche

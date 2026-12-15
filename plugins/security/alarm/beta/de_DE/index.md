@@ -1,134 +1,134 @@
-# Alarm Plugin
+# Alarm-Plugin
 
-Mit dem Alarm-Plugin verfügt Jeedom über ein echtes Alarmsystem für die Heimautomation, das sehr einfach zu bedienen und zu konfigurieren ist.
+Das Plugin „Alarm“ ermöglicht es Jeedom, ein echtes Alarmsystem für die Hausautomation zu nutzen, das sehr einfach zu bedienen und zu konfigurieren ist.
 
-## Plugin Konfiguration
+## Einrichtung des Plugins
 
-Nach dem Herunterladen des Plugins müssen Sie es nur noch aktivieren. Auf dieser Ebene gibt es keine zusätzliche Konfiguration.
+Nachdem Sie das Plugin heruntergeladen haben, müssen Sie es lediglich aktivieren – es sind keine weiteren Einstellungen erforderlich.
 
-## Sofortiges Konzept
+## Unmittelbarer Begriff
 
-Dies ist ein sehr wichtiger Begriff des Alarm-Plugins und es ist sehr wichtig, ihn gut zu verstehen. Zur Vereinfachung ist es so, als hätten Sie zwei Alarme, den ersten : der sofortige Alarm, der die Auslösezeiten nicht berücksichtigt (beachten Sie, dass die Aktivierungszeiten berücksichtigt werden) und ein zweiter Alarm, der die Auslösezeiten berücksichtigt.
+Dies ist ein sehr wichtiger Aspekt des Plugins „Alarm“, und es ist äußerst wichtig, ihn genau zu verstehen. Vereinfacht ausgedrückt ist es so, als hätten Sie zwei Alarme: den ersten – den Sofortalarm, der die Auslöseverzögerungen nicht berücksichtigt (Achtung: Er berücksichtigt jedoch die Aktivierungsverzögerungen) – und einen zweiten Alarm, der die Auslöseverzögerungen berücksichtigt.
 
-**Warum diese unmittelbare Vorstellung ?**
+**Warum dieser unmittelbare Begriff?**
 
-Diese unmittelbare Vorstellung ermöglicht es, sehr spezifische Aktionen auszulösen. Zum Beispiel : Wenn Sie nach Hause gehen und den Alarm nicht deaktiviert haben, kann es sinnvoll sein, vor dem Aktivieren der Sirene eine Nachricht zu senden, die Sie daran erinnert, den Alarm zu deaktivieren. Wenn dies nicht 1 Minute später erfolgt (Verzögerung d '' Aktivierung von 1 Minute), um die Sirene zu aktivieren.
+Mit diesem sofortigen Konzept lassen sich ganz bestimmte Aktionen auslösen. Ein Beispiel: Sie kommen nach Hause und haben die Alarmanlage nicht deaktiviert. Bevor die Sirene ausgelöst wird, kann es sinnvoll sein, eine Ansage abzuspielen, die daran erinnert, die Alarmanlage zu deaktivieren. Wenn dies nicht innerhalb einer Minute geschieht (die Aktivierungsverzögerung beträgt also 1 Minute), wird die Sirene ausgelöst.
 
-Dieser Begriff findet sich in verschiedenen Arten von Aktionen, jedes Mal, wenn sein Prinzip detailliert beschrieben wird.
+Dieser Begriff taucht in verschiedenen Arten von Aktionen auf; jeweils wird das Prinzip näher erläutert.
 
-## Equipements
+## Ausstattung
 
-Die Konfiguration der Alarmausrüstung ist über das Menü Plugin => Sicherheit zugänglich.
+Die Konfiguration der Alarmgeräte ist über das Menü „Plugin => Sicherheit“ zugänglich.
 
-Sobald ein Alarm hinzugefügt wurde, erhalten Sie :
+Sobald Sie einen Alarm hinzugefügt haben, erhalten Sie Folgendes:
 
--   **Name der Alarmausrüstung** : Name Ihres Alarms,
--   **Übergeordnetes Objekt** : Gibt das übergeordnete Objekt an, zu dem das Gerät gehört,
--   **Kategorie** : die Kategorie der Ausrüstung (Sicherheit im Allgemeinen für einen Alarm),
--   **Aktivieren** : macht Ihre Ausrüstung aktiv,
--   **Sichtbar** : macht Ihre Ausrüstung auf dem Armaturenbrett sichtbar,
--   **Immer aktiv** : zeigt an, dass der Alarm permanent aktiv ist (z. B. für einen Branderkennungsalarm),
--   **Sichtbare Waffen** : Ermöglicht es, den Alarmaktivierungsbefehl im Widget sichtbar zu machen oder nicht,
--   **Sofort sichtbarer Status** : Mit dieser Option können Sie den sofortigen Status des Alarms sichtbar machen (Erläuterungen siehe unten)),
--   **Alarmstatus und -status protokollieren** : Ermöglicht das Protokollieren oder Nicht-Protokollieren des Status und des Status des Alarms.
--   **Separate Zonen** : macht die Zonen in Bezug auf Warnungen unabhängig. Normalerweise ignoriert das Plugin die anderen Zonen, wenn eine Zone in Alarmbereitschaft ist. Durch Trennen der Zonen werden die Aktionen für die anderen Zonen wiederholt, die in Alarmbereitschaft eintreten würden
--   **Automatischer Reset** : Beim Auslösen wird der vollständige Alarm erneut aktiviert, um nachfolgende Auslöser zu verhindern (in normalen Zeiten wird er erst dann wieder aktiviert, wenn ein Szenario / eine menschliche Aktion dazu durchgeführt wurde)
--   **Ergreifen Sie keine sofortigen Maßnahmen, wenn der Sensor keine Verzögerung aufweist** : Weist den Alarm an, keine sofortigen Maßnahmen zu ergreifen, wenn der Sensor keine Auslöseverzögerung hat. Der Alarm führt daher nur die Aktionen aus
+-   **Name des Alarmgeräts**: Name Ihres Alarmgeräts,
+-   **Übergeordnetes Objekt**: Gibt das übergeordnete Objekt an, zu dem das Gerät gehört,
+-   **Kategorie**: Die Kategorie des Geräts (allgemeine Sicherheit bei einer Alarmanlage),
+-   **Aktivieren**: Damit können Sie Ihre Geräte aktivieren,
+-   **Sichtbar**: Macht Ihre Geräte auf dem Dashboard sichtbar,
+-   **Ständig aktiv**: Gibt an, dass der Alarm ständig aktiv ist (z. B. bei einem Brandmelder),
+-   **Sichtbare Aktivierung**: Hiermit können Sie festlegen, ob die Aktivierungssteuerung der Alarmanlage auf dem Widget sichtbar sein soll oder nicht,
+-   **Aktueller Status sichtbar**: Ermöglicht es, den aktuellen Status des Alarms anzuzeigen (Erläuterung siehe unten),
+-   **Alarmzustand und -status protokollieren**: Legt fest, ob der Alarmzustand und der Alarmstatus protokolliert werden sollen oder nicht.
+-   **Zonen trennen**: Damit können die Zonen hinsichtlich der Alarmierung voneinander unabhängig gemacht werden. Normalerweise ignoriert das Plugin die anderen Zonen, wenn eine Zone einen Alarm auslöst. Durch die Trennung der Zonen werden die Aktionen für die anderen Zonen wiederholt, die einen Alarm auslösen.
+-   **Automatische Rückstellung**: Bei einer Auslösung wird die gesamte Alarmanlage zurückgesetzt, um nachfolgende Auslösungen zu verhindern (normalerweise erfolgt keine Rückstellung, solange keine Szenario- oder manuelle Aktion dazu erfolgt ist).
+-   **Sofortmaßnahmen nicht ausführen, wenn der Sensor keine Verzögerungszeit hat**: Weist den Alarm an, die Sofortmaßnahmen nicht auszuführen, wenn der Sensor keine Auslöseverzögerung hat; der Alarm führt daher nur die Maßnahmen aus
 
-> **Spitze**
+> **Tipp**
 >
-> Für jede Aktion kann der Modus angegeben werden, in dem sie ausgeführt werden soll, oder in allen Modi
+> Für jede Aktion kann festgelegt werden, in welchem Modus sie ausgeführt werden soll oder ob sie in allen Modi ausgeführt werden soll
 
-## Zones
+## Zonen
 
-Hauptteil des Alarms. Hier konfigurieren Sie die verschiedenen Zonen und die Aktionen (sofort und verzögert nach Zone, beachten Sie, dass es auch möglich ist, sie global zu konfigurieren), die im Falle einer Auslösung ausgeführt werden sollen. Ein Bereich kann entweder volumetrisch (zum Beispiel für den Tag) oder perimeter (für die Nacht) oder auch Bereiche des Hauses (Garage, Schlafzimmer, Nebengebäude…) sein.).
+Hauptteil der Alarmanlage. Hier konfigurieren Sie die verschiedenen Zonen und die Maßnahmen (sofortige und zeitverzögerte pro Zone; beachten Sie, dass es auch möglich ist, diese global zu konfigurieren), die im Falle einer Auslösung ergriffen werden sollen. Ein Bereich kann sowohl volumetrisch (z. B. für den Tag) als auch perimetrisch (für die Nacht) sein oder auch bestimmte Bereiche des Hauses umfassen (Garage, Schlafzimmer, Nebengebäude …​).
 
 Über eine Schaltfläche oben rechts können Sie so viele hinzufügen, wie Sie möchten.
 
-> **Spitze**
+> **Tipp**
 >
-> Sie können den Namen des Bereichs bearbeiten, indem Sie auf den Namen des Bereichs klicken (gegenüber der Bezeichnung "Bereichsname")").
+> Sie können den Namen des Bereichs bearbeiten, indem Sie auf dessen Namen klicken (neben der Beschriftung „Name des Bereichs“).
 
-Ein Bereich besteht aus verschiedenen Elementen : - auslösen, - sofortige Aktion, - Aktion.
+Eine Zone besteht aus verschiedenen Elementen: - Auslöser, - Sofortaktion, - Aktion.
 
 ## Auslöser
 
-Ein Trigger ist ein binärer Befehl, der bei Einstellung auf 1 den Alarm auslöst. Es ist möglich, den Auslöser umzukehren, so dass es der Zustand 0 des Sensors ist, der den Alarm auslöst, indem "Rückwärts" auf JA gesetzt wird. Nachdem Sie Ihren Auslöser ausgewählt haben, können Sie eine Aktivierungsverzögerung in Minuten festlegen (es ist nicht möglich, unter die Minute abzusinken). Diese Verzögerung ermöglicht es beispielsweise, wenn Sie den Alarm aktivieren, bevor Sie Ihr Zuhause verlassen, den Alarm eine Minute lang nicht auszulösen (die Zeit, um Sie ausgehen zu lassen). In anderen Fällen bleiben einige Bewegungsmelder für eine bestimmte Zeit im ausgelösten Modus (Wert 1), auch wenn keine Erkennung erfolgt, z. B. 4 Minuten. Daher ist es sinnvoll, die Aktivierung dieser Sensoren um 4 oder 5 zu verzögern min, damit der Alarm nicht sofort nach der Aktivierung ausgelöst wird. Dann haben Sie die Auslöseverzögerung, im Gegensatz zu der Aktivierungsverzögerung, die nur einmal auftritt, wenn der Alarm aktiviert wird, wird sie nach jedem Auslöser eines Sensors eingerichtet. Die Kinematik ist wie folgt, wenn der Sensor ausgelöst wird (Türöffnung, Anwesenheitserkennung). Wenn die Aktivierungszeiten abgelaufen sind, löst der Alarm die sofortigen Aktionen aus, wartet jedoch, bis die Auslösezeit abgelaufen ist, bevor er ausgelöst wird die Taten. Schließlich haben Sie die Schaltfläche "Umkehren", mit der Sie den Auslösezustand des Sensors umkehren können (0 statt 1)).
+Ein Auslöser ist ein binärer Befehl, der bei einem Wert von 1 den Alarm auslöst. Es ist möglich, den Auslöser umzukehren, sodass der Zustand 0 des Sensors den Alarm auslöst, indem Sie „Umkehren“ auf „JA“ setzen. Sobald Sie Ihren Auslöser ausgewählt haben, können Sie eine Aktivierungsverzögerung in Minuten festlegen (es ist nicht möglich, einen Wert unter einer Minute einzustellen). Diese Verzögerung ermöglicht es beispielsweise, wenn Sie den Alarm vor dem Verlassen Ihres Hauses aktivieren, dass der Alarm erst nach einer Minute ausgelöst wird (damit Sie Zeit haben, das Haus zu verlassen). Ein weiterer Fall: Bestimmte Bewegungsmelder bleiben für eine gewisse Zeit im ausgelösten Modus (Wert 1), auch wenn keine Bewegung erkannt wird, beispielsweise 4 Minuten. Daher ist es ratsam, die Aktivierung dieser Sensoren um 4 oder 5 Minuten zu verzögern, damit der Alarm nicht unmittelbar nach der Aktivierung ausgelöst wird. Dann gibt es noch die Auslöseverzögerung: Im Gegensatz zur Aktivierungsverzögerung, die nur einmal bei der Aktivierung des Alarms zum Tragen kommt, wird diese nach jeder Auslösung eines Sensors angewendet. Der Ablauf ist wie folgt: Bei Auslösung des Sensors (Türöffnung, Anwesenheitserkennung) löst der Alarm, sofern die Aktivierungsverzögerungen bereits abgelaufen sind, die Sofortmaßnahmen aus, wartet jedoch, bis die Auslöseverzögerung abgelaufen ist, bevor er die Maßnahmen auslöst. Schließlich gibt es die Schaltfläche „Umkehren“, mit der Sie den Auslösezustand des Sensors umkehren können (0 statt 1).
 
-Sie haben auch einen Parameter **Pflegt** Hier können Sie eine Trigger-Haltezeit festlegen, bevor Sie den Alarm auslösen. Wenn Sie beispielsweise einen Rauchmelder haben, der manchmal Fehlalarme auslöst, können Sie eine Verzögerung von 2 Sekunden angeben. Wenn der Alarm ausgelöst wird, wartet Jeedom 2 Sekunden und überprüft, ob der Rauchmelder immer noch in Alarmbereitschaft ist, wenn dies nicht der Fall ist, löst er den Alarm nicht aus.  
+Es gibt außerdem die Einstellung **Haltezeit**, mit der Sie eine Haltezeit für den Auslöser festlegen können, bevor der Alarm ausgelöst wird. Beispiel: Wenn Sie einen Rauchmelder haben, der gelegentlich Fehlalarme auslöst, können Sie eine Verzögerung von 2 Sekunden festlegen. Bei Auslösung des Alarms wartet Jeedom 2 Sekunden ab und überprüft, ob der Rauchmelder weiterhin Alarm auslöst; ist dies nicht der Fall, wird der Alarm nicht ausgelöst.
 
-Kleines Beispiel zu verstehen : beim ersten Auslöser (*\ [Salon \] \ [Auge \] \ [Präsenz \]*) Ich habe hier eine Aktivierungszeit von 5 Minuten und eine Auslösezeit von 1 Minute. Das heißt, wenn ich den Alarm aktiviere, kann in den ersten 5 Minuten aufgrund dieses Sensors kein Alarm ausgelöst werden. Wenn nach dieser Verzögerung von 5 Minuten eine Bewegung vom Sensor erkannt wird, wartet der Alarm 1 Minute (die Zeit, in der ich den Alarm deaktivieren kann), bevor die Aktionen ausgelöst werden. Wenn ich sofortige Aktionen gehabt hätte, wären diese sofort ausgelöst worden, ohne auf das Ende des Aktivierungszeitraums zu warten. Die nicht sofortigen Aktionen hätten danach (1 Minute nach den sofortigen Aktionen) stattgefunden).
+Ein kleines Beispiel zum besseren Verständnis: Beim ersten Auslöser (*\[Wohnzimmer\]\[Auge\]\[Anwesenheit\]*) habe ich hier eine Aktivierungsverzögerung von 5 Minuten und eine Auslöseverzögerung von 1 Minute. Das bedeutet, dass, wenn ich den Alarm aktiviere, in den ersten 5 Minuten aufgrund dieses Sensors keine Auslösung des Alarms stattfinden kann. Nach Ablauf dieser 5 Minuten wartet der Alarm, falls der Sensor eine Bewegung erkennt, 1 Minute (damit ich Zeit habe, den Alarm zu deaktivieren), bevor die Aktionen ausgelöst werden. Hätte ich sofortige Aktionen festgelegt, wären diese sofort ausgelöst worden, ohne das Ende der Aktivierungsverzögerung abzuwarten; die nicht sofortigen Aktionen hätten danach stattgefunden (1 Minute nach den sofortigen Aktionen).
 
-### Sofortige Aktion
+### Sofortmaßnahmen
 
-Wie oben beschrieben, sind dies Aktionen, die beim Auslösen ausgelöst werden, ohne die Auslöseverzögerung zu berücksichtigen (aber immer noch die Aktivierungsverzögerung zu berücksichtigen). Sie müssen nur den gewünschten Aktionsbefehl auswählen und dann die Ausführungsparameter entsprechend ausfüllen.
+Wie oben beschrieben, handelt es sich hierbei um Aktionen, die sofort nach dem Auslösen gestartet werden, ohne die Auslöseverzögerung zu berücksichtigen (wobei die Aktivierungsverzögerung jedoch berücksichtigt wird). Sie müssen lediglich den gewünschten Aktionsbefehl auswählen und anschließend entsprechend diesem die Ausführungsparameter eingeben.
 
-> **Notiz**
+> **Hinweis**
 >
-> Wenn mehrere Zonen nacheinander ausgelöst werden, werden nur die unmittelbaren Aktionen der ausgelösten 1. Zone ausgeführt.
+> Wenn mehrere Zonen nacheinander ausgelöst werden, werden nur die Sofortmaßnahmen der zuerst ausgelösten Zone ausgeführt.
 
-## Modes
+## Modi
 
-Die Modi sind recht einfach zu konfigurieren, Sie müssen nur die aktiven Zonen entsprechend dem Modus angeben.
+Die Modi lassen sich recht einfach konfigurieren; man muss lediglich die aktiven Zonen je nach Modus angeben.
 
-> **Spitze**
+> **Tipp**
 >
-> Sie können den Modus umbenennen, indem Sie auf seinen Namen klicken (gegenüber der Bezeichnung "Modusname")"). Achtung beim Umbenennen eines Modus ist es unbedingt erforderlich, die Szenarien / Geräte zu überprüfen, die den alten Namen verwenden, um sie an den neuen weiterzugeben
+> Sie können den Modus umbenennen, indem Sie auf dessen Namen klicken (neben der Beschriftung „Modusname“). Bitte beachten Sie: Wenn Sie einen Modus umbenennen, müssen Sie unbedingt die Szenarien und Geräte überprüfen, die den alten Namen verwenden, und diese auf den neuen Namen umstellen.
 
-> **Notiz**
+> **Hinweis**
 >
-> Wenn Sie einen Modus umbenennen, müssen Sie auf das Alarm-Widget des betreffenden Modus klicken, um eine vollständige Überlegung zu erhalten (andernfalls bleibt Jeedom im alten Modus)
+> Wenn Sie einen Modus umbenennen, müssen Sie im Alarm-Widget erneut auf den betreffenden Modus klicken, damit die Änderung vollständig übernommen wird (ansonsten bleibt Jeedom im alten Modus).
 
 > **Wichtig**
 >
-> Es ist unbedingt erforderlich, mindestens einen Modus zu erstellen und ihm Zonen zuzuweisen, da sonst Ihr Alarm nicht funktioniert.
+> Sie müssen unbedingt mindestens einen Modus erstellen und ihm Zonen zuweisen, sonst funktioniert Ihre Alarmanlage nicht.
 
 ## Aktivierung OK
 
-Dieser Teil definiert die Aktionen, die nach einer Aktivierung des Alarms ausgeführt werden sollen. Auch hier finden Sie den unmittelbaren Begriff, der die Aktionen darstellt, die unmittelbar nach dem Aktivieren des Alarms ausgeführt werden sollen, und anschließend die Aktivierungsaktionen, die nach den Auslösezeiten ausgeführt werden.
+In diesem Abschnitt können Sie die Maßnahmen festlegen, die nach Auslösen des Alarms zu ergreifen sind. Auch hier finden Sie den Begriff „sofort“, der die Maßnahmen bezeichnet, die unmittelbar nach dem Scharfschalten des Alarms zu ergreifen sind; danach folgen die Auslösemaßnahmen, die nach Ablauf der Auslösefristen ausgeführt werden.
 
-Im Beispiel schalte ich hier zum Beispiel eine rote Lampe ein, um zu signalisieren, dass die Scharfschaltung berücksichtigt wurde, und schalte sie aus, sobald die Scharfschaltung abgeschlossen ist (da normalerweise niemand in der Scharfschaltung ist Umfang des Alarms, sonst wird er ausgelöst).
+Im vorliegenden Beispiel schalte ich beispielsweise eine Lampe rot ein, um anzuzeigen, dass die Aktivierung erfolgreich war, und schalte sie wieder aus, sobald die Aktivierung abgeschlossen ist (da sich normalerweise niemand mehr im Alarmbereich befindet – andernfalls würde der Alarm ausgelöst werden).
 
 > **Wichtig**
 >
-> Aktivierungsaktionen OK berücksichtigen die Aktivierungszeiten nicht. Wenn die Aktivierung eines Öffnungssensors verzögert ist, werden die Aktivierungsaktionen ausgeführt, auch wenn Ihre Tür geöffnet ist.
+> OK-Aktivierungsaktionen berücksichtigen keine Aktivierungsverzögerungen. Wenn für die Aktivierung eines Öffnungssensors eine Verzögerung eingestellt ist, werden die Aktivierungsaktionen auch dann ausgeführt, wenn Ihre Tür bereits geöffnet ist.
 
-## KO-Aktivierung
+## Aktivierung deaktiviert
 
-Diese Aktionen werden ausgeführt, wenn ein Sensor nach der Aktivierung des Alarms ausgelöst wird oder nach der Aktivierungsverzögerung eines Sensors, wenn dieser in Alarmbereitschaft ist
+Diese Aktionen werden ausgeführt, wenn ein Sensor nach Auslösung des Alarms oder nach Ablauf der Aktivierungszeit eines Sensors ausgelöst wird, sofern sich dieser im Alarmzustand befindet
 
-Hier können Sie auch Aktionen hinzufügen, wenn Sie die Überwachung eines Sensors fortsetzen
+Hier können Sie auch Aktionen hinzufügen, die bei der Wiederaufnahme der Überwachung eines Sensors ausgeführt werden sollen
 
-## Veröffentlichung
+## Auslösung
 
-Hier können Sie die globalen Aktionen konfigurieren, die ausgeführt werden sollen, wenn ein Alarm ausgelöst wird. Sie müssen keine weiteren hinzufügen, wenn Sie bestimmte Aktionen nach Zone konfiguriert haben.
+Hier können Sie die allgemeinen Aktionen konfigurieren, die bei Auslösung eines Alarms ausgeführt werden sollen. Sie müssen keine hinzufügen, wenn Sie bereits zonenbezogene Aktionen konfiguriert haben.
 
 ## Deaktivierung OK
 
-Diese Aktionen werden ausgeführt, wenn der Alarm deaktiviert und nicht ausgelöst wird. Beispiel: Wenn Sie nach Hause gehen und die Tür öffnen, wird der Alarm ausgelöst. Sie haben jedoch eine Auslöseverzögerung am Sensor eingestellt und den Alarm vor dem Ende der Verzögerung unterbrochen. Die Deaktivierungsaktionen OK werden ausgeführt. Wenn Sie andererseits den Alarm nach dem Ende der Auslöseverzögerung gestoppt hätten, wäre dies nicht der Fall gewesen.
+Diese Aktionen werden ausgeführt, wenn die Alarmanlage deaktiviert ist und kein Alarm ausgelöst wurde. Beispiel: Sie kommen nach Hause, beim Öffnen der Tür wird der Alarm ausgelöst, aber Sie haben für den Sensor eine Auslöseverzögerung eingestellt und schalten den Alarm vor Ablauf dieser Verzögerung aus – dann werden die Deaktivierungsaktionen „OK“ ausgeführt. Hätten Sie den Alarm hingegen erst nach Ablauf der Auslöseverzögerung ausgeschaltet, wäre dies nicht der Fall gewesen.
 
 ## Zurücksetzen
 
-In diesem Teil können Sie die Aktionen definieren, die ausgeführt werden sollen, wenn der Alarm ausgelöst und dann deaktiviert wird. Auch hier gibt es sofortige und zurückgestellte Maßnahmen. Hier ist ein Beispiel : Wenn Sie nach Hause gehen, sind die Aktivierungszeiten abgelaufen, aber das Öffnen der Tür löst den Alarm aus. Wenn Sie es deaktivieren (vor den Auslösezeiten), werden sofortige Rücksetzaktionen ausgeführt, jedoch keine normalen Rücksetzaktionen. Wenn Sie es nach den Auslösezeiten deaktivieren, werden die sofortigen und normalen Rücksetzaktionen ausgeführt.
+In diesem Abschnitt können Sie festlegen, welche Aktionen ausgeführt werden sollen, wenn der Alarm ausgelöst und anschließend deaktiviert wird. Auch hier gibt es sofortige und verzögerte Aktionen. Hier ein Beispiel: Sie kommen nach Hause, die Aktivierungsfristen sind bereits abgelaufen, doch beim Öffnen der Tür wird der Alarm ausgelöst. Wenn Sie den Alarm deaktivieren (vor Ablauf der Auslösefristen), werden die sofortigen Rücksetzaktionen ausgeführt, nicht jedoch die normalen Rücksetzaktionen. Wenn Sie den Alarm nach Ablauf der Auslösefristen deaktivieren, werden sowohl die sofortigen als auch die normalen Rücksetzaktionen ausgeführt.
 
-## FAQ
+## Häufig gestellte Fragen
 
->**Was sind die möglichen Tags ?**
+>**Welche Tags sind möglich?**
 >
-> Mögliche Tags sind :
+> Mögliche Tags sind:
 >
-> - #mode# : Name des aktuellen Modus
-> - #alarm_trigger# : Name des Befehls, der die Warnung ausgelöst hat
-> - #zone# : Name des Bereichs des Befehls, der die Warnung ausgelöst hat
+> - #Modus#: Name des aktuellen Modus
+> - #alarm_trigger#: Name des Befehls, der den Alarm ausgelöst hat
+> - #zone#: Name des Bereichs, aus dem der Befehl stammt, der den Alarm ausgelöst hat
 
->**So setzen Sie einen permanenten Alarm zurück ?**
+>**Wie setzt man eine Daueralarmanlage zurück?**
 >
->Klicken Sie einfach auf einen der Alarmmodi (auch den aktiven)).
+>Klicken Sie einfach auf einen der Alarmmodi (auch auf den aktiven).
 
->**Können wir die Verzögerungen in Sekunden setzen? ?**
+>**Kann man die Verzögerungszeiten in Sekunden angeben?**
 >
->Es ist möglich für die "Trigger Delay" (Sie müssen Dezimalzahlen eingeben, z : 0.5 für 30 Sekunden), jedoch nicht für die "Aktivierungsverzögerung" (verwenden Sie für diesen Parameter keine Dezimalstellen).
+>Dies ist bei der „Auslöseverzögerung“ möglich (hier müssen Dezimalzahlen eingegeben werden, z. B. 0,5 für 30 Sekunden), nicht jedoch bei der „Aktivierungsverzögerung“ (bei diesem Parameter dürfen keine Dezimalzahlen eingegeben werden).
 
->**Ich verstehe nicht, dass mein Alarm nichts bewirkt**
+>**Ich verstehe das nicht, meine Alarmanlage funktioniert nicht**
 >
->Überprüfen Sie, ob der Alarm aktiv ist
+>Stellen Sie sicher, dass der Alarm über einen Aktivmodus verfügt
