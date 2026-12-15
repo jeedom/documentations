@@ -1,143 +1,147 @@
-# Änderungsprotokoll MQTT-Manager
+# Änderungsprotokoll MQTT Manager
 
 >**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zur Aktualisierung vorliegen, bedeutet dies, dass es sich nur um die Aktualisierung der Dokumentation, Übersetzung oder des Textes handelt.
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-- Ajout configuration pour Shelly 1PM Gen4
-- 
+- Konfiguration für Shelly 1PM Gen4 hinzufügen
+- Verbesserte Verwaltung der MQTT-Authentifizierung beim Speichern #55
+- Behebung des Problems, dass Nachrichten verloren gingen, wenn während eines Zyklus mehrere Payloads kurz nacheinander bei einem Thema eintrafen (die in der Warteschlange befindlichen Nachrichten werden nun gesendet, bevor sie überschrieben werden). Behebt insbesondere das Problem bei den Sensoren vom Typ „Shelly Wave Door/Window“ (Door state / Door state (simple)) in der zwavejs-ui-Schnittstelle.
+- Behebung eines Fehlers bei der Initialisierung der Passwörter, der bei der Erstinstallation ein Aktualisieren der Seite erforderlich machte
+- Fehlerbehebung
+- Code- und Leistungsoptimierung
 
 # 01/12/2025
 
-- Correction pour la remonté des batterie en mode mqtt link
+- Korrektur für die Anzeige des Zustands der Batterie im MQTT-Link-Modus
 
 # 16/05/2025
 
-- Ajout du template She - Carte MIO MQTT
+- Hinzufügen der Vorlage „She“ – MIO MQTT-Karte
 
-# 25.11.2024
+# 25/11/2024
 
-- Plugin kompatibel mit Debian 11 und höher
+- Plugin, kompatibel mit Debian 11 und höher
 
-# 10.07.2024
+# 07/10/2024
 
-- Es wurde ein Problem behoben, bei dem bestimmte Nachrichten zweimal verarbeitet werden konnten
+- Behebung eines Problems, durch das bestimmte Nachrichten möglicherweise doppelt verarbeitet wurden
 
-# 10.01.2024
+# 01/10/2024
 
-- Ein Fehler beim Anwenden bestimmter Vorlagen wurde behoben
+- Behebung eines Fehlers bei der Anwendung bestimmter Vorlagen
 
-# 22.09.2024
+# 22/09/2024
 
-- Eine Warnung beim Starten des Daemons wurde behoben
-- Ein Fehler mit Node wurde behoben.ds 20
-- Wenn ein Befehl vom binären oder numerischen Typ ist und jeedom ein Array oder Objekt empfängt, wird der Wert ignoriert (behebt ein Problem mit Shelly 2.5)
-- Ein Fehler bei der Verwaltung der zwischen Jeedom verbundenen Gerätebatterien wurde behoben
+- Behebung einer Warnmeldung beim Start des Daemons
+- Behebung eines Fehlers mit Node.js 20
+- Wenn es sich bei einem Befehl um einen binären oder numerischen Befehl handelt und Jeedom ein Array oder Objekt empfängt, wird der Wert ignoriert (behebt ein Problem mit den Shelly 2.5).
+- Behebung eines Fehlers bei der Verwaltung der Batterien von Geräten, die mit Jeedom verbunden sind
 
-# 09.09.2024
+# 09/09/2024
 
-- Implementierung einer Optimierung der Verwaltung der mit Jeedom 4.5 übertragenen Geräte
-- Es wurde Sicherheit hinzugefügt, um zu verhindern, dass ein von einem Plugin verwendetes Thema als Stammthema festgelegt wird
-- Es wurde ein Assistent hinzugefügt, um Mosquitto einfach von zwei Jeedoms aus zu verknüpfen
-- Es wurde die Möglichkeit hinzugefügt, Informationen an die Jeedom-Cloud zu senden, um zwischen zwei Jeedoms über das Internet zu kommunizieren (derzeit für Benutzer nicht verfügbar))
-- Standardmäßige Aktivierung der automatischen Erkennung (kann über Plugin -> Programmierung -> Mqtt-Manager deaktiviert werden))
-- Es wurde ein Fehler beim Erstellen des Befehls behoben, der den Status eines Remote-Jeedoms anzeigt (über die Jeedom-Überwachungsausrüstung des virtuellen Plugins))
-- Hinzufügung des SYS-Themas (um interne MQTT-Informationen zu erhalten))
-- Hinzufügen einer Mosquito-Vorlage.sys, das den Abruf von Informationen aus dem Brocker ermöglicht (Gesamt empfangene/gesendete Nachrichten/1 Min./5 Min./15 Min., Speicherauslastung)...)
-- Überprüfung des Listeners bei jedem Start des Daemons
+- Implementierung von Optimierungsmaßnahmen für die Verwaltung der mit Jeedom 4.5 verbundenen Geräte
+- Hinzufügen einer Sicherheitsmaßnahme, um zu verhindern, dass ein von einem Plugin verwendetes Thema in den Stammordner verschoben wird
+- Hinzufügen eines Assistenten, um zwei Jeedom-Geräte einfach mit Mosquitto zu verbinden
+- Es wurde die Möglichkeit hinzugefügt, Informationen an die Jeedom-Cloud zu senden, damit zwei Jeedom-Systeme über das Internet miteinander kommunizieren können (derzeit noch nicht für Benutzer verfügbar)
+- Standardmäßige Aktivierung der automatischen Erkennung (kann unter „Plugin“ -> „Programmierung“ -> „MQTT-Manager“ deaktiviert werden)
+- Behebung eines Fehlers beim Erstellen des Befehls zur Anzeige des Status eines entfernten Jeedom-Geräts (über das Jeedom-Monitor-Gerät des virtuellen Plugins)
+- Hinzufügen des SYS-Themas (um interne MQTT-Informationen zu erhalten)
+- Hinzufügen einer Vorlage „mosquitto.sys“, mit der Informationen über den Broker abgerufen werden können (empfangene/gesendete Nachrichten insgesamt/pro Minute/pro 5 Minuten/pro 15 Minuten, Speicherauslastung ...)
+- Überprüfung des Listenner bei jedem Start des Daemons
 
-# 20.08.2024
+# 20/08/2024
 
-- Hinzufügen einer Online- und Offline-Meldung beim Starten und Stoppen (gewollt oder nicht) des Daemons in topic_racine/state
-- Wenn Sie Jeedom-Ausrüstung haben::Über das virtuelle Plugin überwachen, fügt das Plugin automatisch den Statusbefehl hinzu (online oder offline). Wenn Sie dieses Gerät bereits haben, müssen Sie die Erkennung neu starten
-- Es wurde ein Fehler bei der Übertragung des echten Ausrüstungstyps behoben (bei der Übertragung von Ausrüstung zwischen Jeedom))
-- Ein Fehler bei der Duplizierung der Ereignisüberwachungsaufgabe wurde behoben
-- Wenn auf exportierten Geräten das Quell-Plugin auf dem Ziel-Jeedom vorhanden ist, zeigt Jeedom das Plugin-Symbol an
-- Kein Fehler in den Protokollen während der Befehlsübertragung (vermeidet die Zerstörung von Jeedom, wenn der Daemon unterbrochen wird))
-- Bessere Abwicklung verwaister Bestellungen
-- Ein Fehler beim Ausführen von Nachrichtentypbefehlen wurde behoben
+- Hinzufügen einer Online- und Offline-Meldung beim Starten und Beenden (beabsichtigt oder unbeabsichtigt) des Daemons in topic_racine/state
+- Wenn Sie ein Jeedom::Monitor-Gerät über das virtuelle Plugin haben, fügt das Plugin automatisch den Befehl „state“ (online oder offline) hinzu. Wenn Sie dieses Gerät bereits haben, müssen Sie die Erkennung neu starten.
+- Behebung eines Fehlers bei der Übertragung des tatsächlichen Gerätetyps (bei der Übertragung von Geräten zwischen Jeedom)
+- Behebung eines Fehlers beim Duplizieren der Aufgabe zum Abhören von Ereignissen
+- Bei exportierten Geräten zeigt Jeedom das Plugin-Symbol an, sofern das Quell-Plugin auf dem Ziel-Jeedom vorhanden ist.
+- Keine Fehler in den Protokollen bei der Befehlsübertragung (verhindert einen Absturz von Jeedom, wenn der Daemon beendet wird)
+- Bessere Verwaltung von verwaisten Bestellungen
+- Behebung eines Fehlers bei der Ausführung von Befehlen vom Typ „Nachricht“
 
-# 12.08.2024
+# 12/08/2024
 
-- Ein Fehler beim Senden von Ausrüstung aus dem Konfigurationsfenster wurde behoben
-- Es wurde eine Schaltfläche zum Anzeigen von Mückenprotokollen hinzugefügt (sofern es sich im lokalen Brocker-Modus befindet))
-- Die Dokumentation wurde aktualisiert, um besser zu erklären, wie Themen zwischen zwei Moskitos synchronisiert werden
+- Behebung eines Fehlers beim Senden von Geräten über das Konfigurationsfenster
+- Hinzufügen einer Schaltfläche zum Anzeigen der Mosquitto-Protokolle (sofern sich Mosquitto im lokalen Broker-Modus befindet)
+- Aktualisierung der Dokumentation, um besser zu erklären, wie Themen zwischen zwei Mosquitto-Instanzen synchronisiert werden
 
-# 10.08.2024
+# 10/08/2024
 
-- Ein Fehler beim Senden von Batterien wurde behoben (nicht statische Anrufmethode))
+- Behebung eines Fehlers beim Senden von Batterien (Methode ohne statischen Aufruf)
 
-# 08.09.2024
+# 09/08/2024
 
-- Verbesserte Darstellung des Konfigurationsfensters für übertragene Geräte
-- Ein Fehler bei verwaisten Befehlen bei der Übertragung über mqtt wurde behoben
+- Verbesserung der Anzeige des Konfigurationsfensters für die übertragenen Geräte
+- Behebung eines Fehlers bei verwaisten Befehlen bei der Übertragung über MQTT
 
-# 08.08.2024
+# 08/08/2024
 
-- Für Geräte, die über Mqtt übertragen werden, sendet das Plugin jetzt jede Nacht den Batteriestand
-- Das Plugin zur Verwaltung des zwischen Jeedom übertragenen Batteriestands
-- Korrekte Verwaltung von Aktualisierungsbefehlen für Widgets auf Geräten, die zwischen Jeedom übertragen werden
-- Beim Senden der Entdeckung zwischen Jeedom werden auch die Werte der Befehle übertragen (Sie müssen nicht mehr auf eine Aktualisierung des Werts warten, um ihn auf dem Ziel zu haben). Erfordert erneutes Senden der Erkennung
-- Bei der Übertragung von Geräten zwischen Jeedom verwaltet das Plugin nun den tatsächlichen Gerätetyp, um mit mobilen Anwendungen kompatibel zu sein. Erfordert erneutes Senden der Erkennung
-- Ein globales Konfigurationsfenster für die Übertragung von Geräten zwischen Jeedom hinzugefügt
+- Für Geräte, die Daten über MQTT übertragen, sendet das Plugin nun jede Nacht den Stand der Batterie
+- Das Plugin zur Verwaltung des zwischen Jeedom übertragenen Zustands der Batterie
+- Korrekte Verwaltung der Aktualisierungsbefehle für Widgets auf Geräten, die über Jeedom übertragen werden
+- Beim Senden der Erkennung zwischen Jeedom werden auch die Werte der Befehle übertragen (man muss nicht mehr auf eine Aktualisierung des Werts warten, um ihn auf dem Zielgerät zu erhalten). Dazu muss die Erkennung erneut gesendet werden.
+- Bei der Übertragung von Geräten an Jeedom berücksichtigt das Plugin nun den tatsächlichen Gerätetyp, um die Kompatibilität mit mobilen Apps zu gewährleisten. Dazu muss die Erkennung erneut durchgeführt werden.
+- Hinzufügen eines globalen Konfigurationsfensters für die Geräteübertragung zwischen Jeedom
 
-# 08.05.2024
+# 05/08/2024
 
-- Mit Jeedom 4.4.8 oder mehr, Möglichkeit, nicht mehr alle Geräte auf dem MQTT-Broker zu senden, sondern nur noch bestimmte (in der erweiterten Konfiguration der zu übertragenden Geräte zu konfigurieren))
-- Fehlerbehebungen (insbesondere für PHP8-Kompatibilität))
-- Entdeckung zwischen Jeedom (um zwei Jeedoms durch mqtt miteinander kommunizieren zu lassen)
-- Möglichkeit auf der Plugin-Konfigurationsseite, das Abonnement eines Plugins zu löschen
+- Ab Jeedom 4.4.8 besteht die Möglichkeit, nicht mehr alle Geräte an den MQTT-Broker zu senden, sondern nur bestimmte (einzustellen in den erweiterten Einstellungen des zu übertragenden Geräts)
+- Fehlerbehebung (insbesondere hinsichtlich der Kompatibilität mit PHP 8)
+- Discovery zwischen Jeedom-Systemen (um zwei Jeedom-Systeme über MQTT miteinander kommunizieren zu lassen)
+- Möglichkeit, auf der Konfigurationsseite des Plugins das Abonnement eines Plugins zu kündigen
 
-# 22.03.2024
+# 22/03/2024
 
-- Ein Problem unter PHP8 wurde behoben
-- Ein Fehler unter Debian 12 wurde behoben
+- Behebung eines Problems unter PHP 8
+- Behebung eines Fehlers unter Debian 12
 
-# 23.02.2024
+# 23/02/2024
 
-- Löschen einer startbaren Daemon-Prüfung (wird in jedem Fall beim Starten des Daemons durchgeführt))
+- Entfernung eines startbaren Daemon-Checks (wird in jedem Fall beim Start des Daemons durchgeführt)
 
-# 15.01.2024
+# 15/01/2024
 
 - Vorbereitung auf Jeedom 4.4
-- Verbessertes Mückenmanagement unter Docker
+- Verbesserung der Verwaltung von Mosquitto unter Docker
 
-# 27.10.2023
+# 27/10/2023
 
-- Es wurde ein Fehler im Status des Daemons behoben (gestartet, wenn nicht))
+- Behebung eines Fehlers bezüglich des Daemon-Status (wird als „gestartet“ angezeigt, obwohl er nicht läuft)
 
-# 10.05.2023
+# 05/10/2023
 
-- Ein Fehler im Brocker-Status wurde behoben
+- Behebung eines Fehlers im Broker-Status
 
-# 10.02.2023
+# 02/10/2023
 
-- Möglichkeit zur Korrektur des Standard-QOS
-- Bug-Fix
-- Beginn des Hinzufügens des automatischen Erkennungssystems
-- Verbesserte Handhabung von Mücken im lokalen Modus
+- Möglichkeit, die Standard-QOS-Einstellungen anzupassen
+- Fehlerbehebung
+- Einführung des automatischen Erkennungssystems
+- Verbesserung der Verwaltung von Mosquitto im lokalen Modus
 
-# 22.03.2023
+# 22/03/2023
 
-- Bug-Fix
+- Fehlerbehebung
 
-# 03.07.2023
+# 07/03/2023
 
-- Für bestimmte Beta-Module (Esphome, Tasmota und Shelly) wurde ein automatisches Erkennungssystem hinzugefügt)
-- Bild der Module hinzugefügt
-- Fehler bei der Client-ID behoben (wenn mehrere jeedom auf demselben Broker)
-- Unterstützung auf untergeordneter Ebene in Ausrüstungsthemen
-- Bug-Fix
+- Einführung eines Auto-Discovery-Systems für bestimmte Module in der Beta-Phase (esphome, tasmota und shelly)
+- Hinzufügen des Modulbildes
+- Behebung eines Fehlers bei der Client-ID (bei mehreren Jeedom-Instanzen auf demselben Broker)
+- Unterstützung einer Unterebene in den Ausrüstungsthemen
+- Fehlerbehebung
 
-# 23.12.2022
+# 23/12/2022
 
-- Es wurde ein Fehler bei der maximal zulässigen Zeit für die Installation von Abhängigkeiten behoben
-- Ausrüstungsvorlagensystem hinzugefügt (beta)
+- Behebung eines Fehlers bezüglich der maximal zulässigen Zeit für die Installation von Abhängigkeiten
+- Einführung eines Vorlagensystems für Geräte (Beta)
 
-# 18.11.2022
+# 18/11/2022
 
-- Es wurde eine Meldung hinzugefügt, die dazu auffordert, die Berechtigungen für Ordner wiederherzustellen, bevor Mosquitto im Fehlerfall installiert wird **Kein SSL-Ordner gefunden**
+- Hinzufügen einer Meldung, die dazu auffordert, die Berechtigungen für die Ordner vor der Installation von Mosquitto wiederherzustellen, falls der Fehler **Kein SSL-Ordner gefunden** auftritt
 
-# 13.11.2022
+# 13/11/2022
 
-- Auf der allgemeinen Plugin-Konfigurationsseite wurde eine Schaltfläche zum Deinstallieren eines lokalen Mosquitto-Brokers hinzugefügt
+- Auf der Seite mit den allgemeinen Einstellungen des Plugins wurde eine Schaltfläche hinzugefügt, über die ein lokaler Mosquitto-Broker deinstalliert werden kann
