@@ -4,7 +4,6 @@
 >
 >Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
-# 14/12/2026
 
 - Botones de modo: parámetros del widget #active_color#, #inactive_color# y #current_color# (color del botón según corresponda al modo actual)
 

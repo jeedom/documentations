@@ -4,7 +4,6 @@
 >
 >Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 14/12/2026
 
 - Modus-Schaltflächen: Widget-Einstellungen #active_color#, #inactive_color# und #current_color# (Farbe der Schaltfläche je nachdem, ob sie dem aktuellen Modus entspricht)
 

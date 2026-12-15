@@ -4,7 +4,6 @@
 >
 >As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text.
 
-# 14/12/2026
 
 - Mode buttons: widget settings #active_color#, #inactive_color#, and #current_color# (button color depending on whether it corresponds to the current mode)
 
