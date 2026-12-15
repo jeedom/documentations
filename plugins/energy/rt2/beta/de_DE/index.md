@@ -1,84 +1,84 @@
-# EcoRT2 Plugin
+# EcoRT2-Plugin
 
-Mit diesem Plugin können Sie eine IPX 800 v4 verwalten.
+Mit diesem Plugin lässt sich ein IPX 800 v4 verwalten.
 
-# Plugin Konfiguration
+# Einrichtung des Plugins
 
-Nachdem Sie das Plugin heruntergeladen haben, müssen Sie es nur noch aktivieren. Auf dieser Ebene gibt es keine Konfiguration.
+Nachdem Sie das Plugin heruntergeladen haben, müssen Sie es lediglich aktivieren – es sind keine weiteren Einstellungen erforderlich.
 
-> **Notiz**
+> **HINWEIS**
 >
-> Auf dieser Seite sehen Sie den Status des Dämons, der ecoRT2 überwacht.
+> Auf dieser Seite können Sie den Status des Daemons einsehen, der den ecoRT2 überwacht.
 
-# Gerätekonfiguration
+# Konfiguration der Geräte
 
-Auf die Konfiguration der ecoRT2-Geräte kann über das Plugin-Menü und dann über das Hausautomationsprotokoll zugegriffen werden :
+Die Konfiguration der ecoRT2-Geräte erfolgt über das Plugin-Menü und anschließend über das Hausautomationsprotokoll:
 
-Hier finden Sie die gesamte Konfiguration Ihrer Geräte :
+Hier finden Sie alle Einstellungen für Ihre Geräte:
 
--   **Name des EcoRT2-Geräts** : Name Ihres ecoRT2-Geräts.
--   **Übergeordnetes Objekt** : Gibt das übergeordnete Objekt an, zu dem das Gerät gehört.
--   **Aktivieren** : macht Ihre Ausrüstung aktiv.
--   **Sichtbar** : macht Ihre Ausrüstung auf dem Armaturenbrett sichtbar.
--   **Kategorie** : Gerätekategorien (es kann zu mehreren Kategorien gehören).
--   **IP** : Die ecoRT2 ip.
--   **API-Schlüssel** : ecoRT2-API-Schlüssel (standardmäßig ist der API-Schlüssel apikey).
--   **Erweiterung** : Hier müssen Sie die auf dem ecoRT2 vorhandenen Erweiterungen angeben, damit jeedom sie abfragen kann. Beispiel für enOcean Sie müssen ENO setzen (wenn Sie mehrere haben, müssen Sie diese durch Kommas trennen (``,``)). Alle Erweiterungen werden normalerweise unterstützt. Für den Code der Erweiterung muss auf die Dokumentation dieser Erweiterung verwiesen werden.
+-   **Name des ecoRT2-Geräts**: Name Ihres ecoRT2-Geräts.
+-   **Übergeordnetes Objekt**: Gibt das übergeordnete Objekt an, zu dem das Gerät gehört.
+-   **Aktivieren**: Damit können Sie Ihre Geräte aktivieren.
+-   **Sichtbar**: Macht Ihre Geräte auf dem Dashboard sichtbar.
+-   **Kategorie**: Die Kategorien des Geräts (es kann mehreren Kategorien angehören).
+-   **IP**: Die IP-Adresse des ecoRT2.
+-   **API-Schlüssel**: API-Schlüssel von ecoRT2 (standardmäßig lautet der API-Schlüssel „apikey“).
+-   **Erweiterung**: Hier müssen die auf dem ecoRT2 vorhandenen Erweiterungen angegeben werden, damit Jeedom sie abfragen kann. Beispiel: Für enOcean muss „ENO“ eingegeben werden (wenn Sie mehrere haben, müssen Sie diese durch Kommas trennen (``,``)). Normalerweise werden alle Erweiterungen unterstützt. Informationen zum einzufügenden Code der jeweiligen Erweiterung finden Sie in der entsprechenden Dokumentation.
 
-Das Standard-Plugin erstellt nichts. Es liegt an Ihnen, dies entsprechend Ihrer Konfiguration zu tun, aber Sie werden angeleitet.
+Das Standard-Plugin erstellt nichts. Sie müssen dies entsprechend Ihrer Konfiguration selbst vornehmen, werden dabei jedoch angeleitet.
 
-# Commandes
+# Steuerungen
 
-## Action
+## Aktion
 
-Sie haben die Arten von Aktionen :
+Es gibt folgende Aktionsarten:
 
--   **Ein** : Mit dieser Option können Sie einen Ausgang (oder virtuellen Eingang) auf 1 setzen oder einem analogen Eingang (oder Zähler) einen Wert zuweisen).
--   **Aus** : Ermöglicht das Setzen eines Ausgangs (oder eines virtuellen Eingangs) auf 0).
--   **Umschalten** : Ermöglicht das Umkehren des Status einer Ausgabe (oder einer virtuellen Eingabe)).
+-   **Ein**: Dient dazu, einen Ausgang (oder einen virtuellen Eingang) auf 1 zu setzen oder einem analogen Eingang (oder Zähler) einen Wert zuzuweisen.
+-   **Aus**: Dient dazu, einen Ausgang (oder einen virtuellen Eingang) auf 0 zu setzen.
+-   **Umschalten**: Ermöglicht es, den Zustand eines Ausgangs (oder eines virtuellen Eingangs) umzukehren.
 
-Sie haben die Arten von Aktuatoren :
+Es gibt folgende Arten von Aktoren:
 
 -   **Relais**
--   **Virtuelle Ausgabe**
+-   **Virtueller Ausflug**
 -   **Zähler**
--   **Pilotdraht**
+-   **Steuerleitung**
 
-> **Notiz**
+> **HINWEIS**
 >
-> Einige Arten von Aktuatoren können je nach Art der Aktion ausgeblendet sein.
+> Bestimmte Arten von Aktoren können je nach Art der Aktion ausgeblendet werden.
 
-Dann haben Sie abhängig von der Art der Aktion und dem Aktuator mehrere Parameter, die sein können :
+Je nach Art der Aktion und des Aktors stehen Ihnen dann verschiedene Parameter zur Verfügung, darunter:
 
 -   Relaisnummer
--   virtuelle Ausgangsnummer
--   Zählernummer und Betrieb (ex +200 oder -100)
--   Pilotdrahtnummer und Bestellwert (0 Komfort, 1 Öko, 2 Frostfrei, 3 Aus, 4 Komfort-1, 5 Komfort-2)
+-   Nummer des virtuellen Ausgangs
+-   Zählerstand und Vorgang (z. B. +200 oder -100)
+-   Nummer des Steuerdrahts sowie Wert des Befehls (0 Komfort, 1 Eco, 2 Frostschutz, 3 Aus, 4 Komfort-1, 5 Komfort-2)
 
 ## Info
 
-Sie haben verschiedene Typen :
+Es gibt verschiedene Arten:
 
--   Sofortige Post
+-   Schnellansicht des Arbeitsplatzes
 -   Relais
--   Virtuelle Ausgabe
--   Digitale Eingabe
--   Compteur
+-   Virtueller Ausgang
+-   Digitaler Eingang
+-   Zähler
 -   EnOcean
--   Zählerindex
--   Torus-Index
--   Toro-Verbrauchsindex
--   Verteilungstorusindex
--   Tele-Informationsindex
+-   Zählerstand
+-   Tore-Index
+-   Verbrauchsindex
+-   Verteilungsindex
+-   Ferninformationsindex
 -   Positionsindex
--   Index / Post Tag
--   Gesamtgegenpreis
--   Gesamtpreis für Torus
--   Gesamtverbrauch Torus Preis
--   Gesamtverteilung Toroid Preis
--   Kombination von Teleinformationspreisen
--   Kumulativer Postpreis
--   Preisakkumulation / Posttag
--   Pilotdraht
+-   Index/Tag der Eintragung
+-   Gesamtpreis nach Zählerstand
+-   Gesamtpreis des Tores
+-   Gesamtpreis für den Stromverbrauch
+-   Gesamtpreis bei „Tore Distribution“
+-   Kumulierte Preise für Telekommunikations- und Informationsdienste
+-   Gesamtpreis pro Position
+-   Gesamtpreis/Tag pro Position
+-   Steuerleitung
 
-Für jeden Typ fragt jeedom Sie nach der Nummer der gewünschten Informationen.
+Für jeden Typ fragt Jeedom nach der Nummer der gewünschten Information.

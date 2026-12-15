@@ -1,48 +1,52 @@
-# Registro de cambios Eco RT2
+# Registro de cambios de Eco RT2
 
->**Importante**
+>**IMPORTANTE**
 >
->Como recordatorio si no hay información sobre la actualización, significa que solo se refiere a la actualización de documentación, traducción o texto
+>Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
+
+# 16/07/2026
+
+- Se ha añadido «Tarifa vigente HP/HC», que utiliza la clave NTARF
 
 # 08/01/2024
 
-- Preparándose para el apuro 4.4
+- Preparación para Jeedom 4.4
 
 # 13/04/2023
 
-- Soporte de firmware V3 mejorado
-- Adición de información de tele-info
+- Mejora de la compatibilidad con el firmware V3
+- Incorporación de información procedente de la tele-info
 
 # 15/12/2021
 
-- Corrección de errores en Index_TORE (gracias @Math)
-- Adición de la API de TI (tele-info)
-- Adición de la API de estado
+- Corrección de un error en los Index_TORE (gracias, @Math)
+- Incorporación de la API TI (tele-info)
+- Incorporación de la API de estado
 
 # 02/12/2021
 
-- Corrección de errores si se reinicia rt2
+- Corrección de un error que se producía al reiniciar el rt2
 
 # 23/11/2020
 
-- Nueva presentación de la lista de objetos
-- Adición de la etiqueta "compatibilidad V4"
+- Nuevo diseño de la lista de objetos
+- Se ha añadido la etiqueta «Compatibilidad con la versión 4»
 
 # 30/03/2020
 
-- Soporte para sondas XTHL
+- Compatibilidad con los sensores XTHL
 
-# 09/18/2019
+# 18/09/2019
 
-- Optimisations
+- Optimizaciones
 
-# 06/13/2019
+# 13/06/2019
 
-- Supresión del reinicio del demonio en cada cambio en el equipo (ahora es necesario cuando modifica un equipo para reiniciar el demonio manualmente)
+- Se ha eliminado la necesidad de reiniciar el demonio cada vez que se realiza un cambio en los equipos (ahora, cuando modifiques un equipo, tendrás que reiniciar el demonio manualmente).
 
 # 20/02/2019
 
-- Soporte para Pilot Wire (tenga en cuenta la última versión de firmware de RT2,2.00.34 B1)
+- Compatibilidad con Fil Pilote (atención: se necesita la última versión del firmware del RT2, 2.00.34 B1)
 
 # 17/01/2019
 
@@ -51,13 +55,13 @@
 # 14/12/2018
 
 - Corrección de errores
-- Ajuste de la frecuencia de actualización posible (en segundos)
+- Posibilidad de ajustar la frecuencia de actualización (en segundos)
 
 # 06/11/2018
 
-- Adición de gestión de subestaciones
-- Adición de un sistema de respaldo automático todos los días de rt2
+- Se ha añadido la gestión de subpartidas
+- Incorporación de un sistema de copia de seguridad automática diaria de los rt2
 
 # 14/02/2018
 
-- Corrección de la gestión de cables piloto
+- Corrección de la gestión de los cables de control
