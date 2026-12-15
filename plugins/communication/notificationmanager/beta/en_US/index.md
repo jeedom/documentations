@@ -1,69 +1,69 @@
-# Notification Manager plugin
+# Notification Manager Plugin
 
-This plugin is used to manage notifications (recovery in case of error, generation of text, etc...).
+This plugin allows you to manage notifications (retry in case of an error, text generation, etc.).
 
-# Plugin configuration
+# Plugin Configuration
 
-After downloading the plugin, all you have to do is activate the plugin, no other configuration is necessary.
+After downloading the plugin, simply activate it—no further configuration is required.
 
-# Equipment configuration
+# Device Setup
 
-## Equipement
+## Equipment
 
-Equipment configuration **Notification Manager** is accessible from the Plugins → Communication menu. You will find here the configuration of your equipment :
+You can access the **Notification Manager** device settings from the Plugins → Communication menu. Here you will find the settings for your device:
 
-- **Name of the notifier** : Name of equipment.
-- **Parent object** : indicates the parent object to which the equipment belongs.
-- **Activate** : makes your equipment active.
-- **Visible** : makes your equipment visible on the dashboard.
+- **Notifier Name**: name of the device.
+- **Parent object**: Specifies the parent object to which the device belongs.
+- **Activate**: Turns your device active.
+- **Visible**: Makes your device visible on the dashboard.
 
-## Commande
+## Command
 
-This is where you will be able to add notification commands. For each notification command, you will be able to define the message type commands to use in order of priority.
+This is where you can add notification commands. For each notification command, you can define the message-type commands to be used in order of priority.
 
-![Notification Manager présentation](../images/notifmanager1.png)
+![Notification Manager Overview](../images/notifmanager1.png)
 
-You have options :
+Your options are:
 
-- **Execution test** : allows to add a test before the execution of the notification. If the test is false the plugin will do nothing, if it is true then it will execute the notifications in order of priority until it finds a functional one. If the field is empty then the test is ignored.
+- **Execution Test**: Allows you to add a test before the notification is executed. If the test is false, the plugin will do nothing; if it is true, it will execute the notifications in order of priority until it finds one that works. If the field is empty, the test is ignored.
 
 > **NOTE**
 >
-> You also have a test per order in the notification.
+> There's also a test for each command in the notification.
 
-> **Important**
+> **IMPORTANT**
 >
-> The plugin does not support renaming of notification commands. If you want to change the name of a notification command, you will have to switch to all the scenarios / equipment that uses it to update
+> The plugin does not support renaming notification commands. If you want to change the name of a notification command, you'll need to go through all the scenarios and devices that use it to update them.
 
 
 **Simple example**
 
-*You can put a Slack type command first, then an SMS type command. If sending by Slack does not work then it will send the message by SMS.*
+*You can set a Slack command type first, followed by an SMS command type. If sending via Slack fails, it will send the message via SMS.*
 
-**More complex example**
+**A more complex example**
 
-*You can put a Slack type command and an SMS command first (in the same box, separated by ``&&``), then Mail. The plugin will first send the message by Slack and SMS, if both don't work then it will send the notification by email.*
+*You can list a Slack type command and an SMS command first (in the same field, separated by ``&&``), then Mail. The plugin will first send the message via Slack and SMS; if neither of those works, it will send the notification via email.*
 
 # Text generation
 
-The plugin also offers a possibility of text generation so that the messages are not always identical. The system is the same as for interactions :
+The plugin also offers a text generation feature so that messages aren't always identical. The system works the same way as for interactions:
 
-- ``[Coucou|Salut] ca va ?`` will return either "*Hi, how are you ?*" or  "*Hi, how are you ?*"
+- ``[Coucou|Salut] ca va ?`` will return either "*Hi, how are you?*" or "*Hello, how are you?*"
 
 # Conditional text
 
-It is also possible to insert conditional text in the form ``{(test) ? vrai : faux}``.
+It is also possible to insert conditional text in the form of ``{(test) ? vrai : faux}``.
 
-> **Important**
+> **IMPORTANT**
 >
-> It is absolutely necessary to put the test (the condition) in parentheses.
+> You must put the test (the condition) in parentheses.
 
-Here is an example for the morning weather with conditional text and text generation :
+Here is an example of the morning weather forecast using conditional text and text generation:
 
 ``[Bonjour|Salut|Coucou] [j'espères que tu as bien dormi ?|bien dormi ?|ça va ?]. [Aujourd'hui il fera|Aujourd'hui le temps sera|La météo annonce] #[Maison][Météo][Condition]# [et la température sera de|avec] {(#[Maison][Météo][Température Max]# < 6) ? [oula il va faire froid|oula il caille]: } #[Maison][Météo][Température Max]# degrés.``
 
 # FAQ
 
->**Does the plugin manage ask ?**
+>**Does the plugin support Ask?**
 >
->Yes the plugin manages the ask.
+>Yes, the plugin supports Ask.

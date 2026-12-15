@@ -1,33 +1,33 @@
-# Administrador de notificaciones de registro de cambios
+# Gestor de notificaciones de registro de cambios
 
->**Importante**
+>**IMPORTANTE**
 >
->Como recordatorio si no hay información sobre la actualización, significa que solo se refiere a la actualización de documentación, traducción o texto
+>Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
 # 08/01/2024
 
-- Preparándose para el apuro 4.4
+- Preparación para Jeedom 4.4
 
 # 14/06/2023
 
-- Se requiere una versión básica mínima: 4.2
-- Correcciones menores y optimizaciones en la pantalla de administración de equipos
+- Versión mínima requerida del núcleo: 4.2
+- Correcciones y optimizaciones menores en la pantalla de gestión de equipos
 
 # 19/11/2020
 
-- Nueva presentación de la lista de objetos
-- Adición de la etiqueta "compatibilidad V4"
+- Nuevo diseño de la lista de objetos
+- Se ha añadido la etiqueta «Compatibilidad con la versión 4»
 
 # 29/04/2019
 
-- Posibilidad de agregar una prueba para cada notificación
-- Posibilidad de agregar una prueba para cada comando de notificación
-- Adición de una clave API específica al complemento
+- Posibilidad de añadir una prueba para cada notificación
+- Posibilidad de añadir una prueba para cada comando de notificación
+- Añadir una clave API específica para el complemento
 
 # 20/03/2018
 
-- Adición de un sistema de texto condicional
+- Incorporación de un sistema de texto condicional
 
-# 03/19/2018
+# 19/03/2018
 
 - Versión inicial

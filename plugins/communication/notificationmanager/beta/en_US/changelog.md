@@ -1,33 +1,33 @@
 # Changelog Notification Manager
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
-# 01/08/2024
+# 08/01/2024
 
-- Preparing for jeedom 4.4
+- Preparing for Jeedom 4.4
 
-# 06/14/2023
+# 14/06/2023
 
-- Minimum core version required: 4.2
-- Minor fixes & optimizations in the equipment management screen
+- Minimum required core version: 4.2
+- Minor fixes and optimizations in the device management screen
 
-# 11/19/2020
+# 19/11/2020
 
-- New presentation of the list of objects
-- Addition of the tag "V4 compatibility"
+- New layout for the list of objects
+- Added the "V4 Compatibility" tag
 
-# 04/29/2019
+# 29/04/2019
 
-- Ability to add a test for each notification
-- Ability to add a test for each notification command
-- Addition of a specific API Key to the plugin
+- Option to add a test for each notification
+- Option to add a test for each notification command
+- Adding a plugin-specific API key
 
-# 03/20/2018
+# 20/03/2018
 
-- Addition of a conditional text system
+- Adding a conditional text system
 
-# 03/19/2018
+# 19/03/2018
 
 - Initial version

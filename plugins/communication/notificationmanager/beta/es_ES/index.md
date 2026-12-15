@@ -1,69 +1,69 @@
-# Complemento del Administrador de notificaciones
+# Complemento «Notification Manager»
 
-Este plugin se utiliza para gestionar notificaciones (recuperación en caso de error, generación de texto, etc...).
+Este complemento permite gestionar las notificaciones (recuperación en caso de error, generación de texto, etc.).
 
-# Configuración del plugin
+# Configuración del complemento
 
-Después de descargar el complemento, todo lo que tiene que hacer es activar el complemento, no es necesaria ninguna otra configuración.
+Una vez descargado el complemento, solo hay que activarlo; no es necesaria ninguna otra configuración.
 
-# Configuración del equipo
+# Configuración de los dispositivos
 
-## Equipement
+## Equipamiento
 
-Configuración del equipo **Gerente de notificaciones** es accesible desde el menú Complementos → Comunicación. Aquí encontrará la configuración de su equipo :
+Se puede acceder a la configuración de los dispositivos **Notification Manager** desde el menú Plugins → Comunicación. Aquí encontrarás la configuración de tu dispositivo:
 
-- **Nombre del notificador** : Nombre del equipo.
-- **Objeto padre** : indica el objeto padre al que pertenece el equipo.
-- **Activar** : activa su equipo.
-- **Visible** : hace que su equipo sea visible en el tablero.
+- **Nombre del notificador**: nombre del equipo.
+- **Objeto principal**: indica el objeto principal al que pertenece el equipo.
+- **Activar**: permite poner en funcionamiento tu equipo.
+- **Visible**: hace que tu equipo aparezca en el panel de control.
 
-## Commande
+## Pedido
 
-Aquí es donde podrá agregar comandos de notificación. Para cada comando de notificación, podrá definir los comandos de tipo de mensaje a utilizar en orden de prioridad.
+Aquí es donde podrás añadir comandos de notificaciones. Para cada comando de notificaciones, podrás definir los comandos de tipo mensaje que se utilizarán por orden de prioridad.
 
-![Gerente de notificaciones présentation](../images/notifmanager1.png)
+![Presentación de Notification Manager](../images/notifmanager1.png)
 
-Tienes opciones :
+Las opciones disponibles son:
 
-- **Prueba de ejecución** : permite agregar una prueba antes de la ejecución de la notificación. Si la prueba es falsa, el complemento no hará nada, si es verdadera, ejecutará las notificaciones en orden de prioridad hasta que encuentre una funcional. Si el campo está vacío, la prueba se ignora.
+- **Prueba de ejecución**: permite añadir una prueba antes de ejecutar la notificación. Si la prueba da falso, el complemento no hará nada; si da verdadero, ejecutará las notificaciones por orden de prioridad hasta encontrar una que funcione. Si el campo está vacío, se ignora la prueba.
 
-> **Nota**
+> **NOTA**
 >
-> También tiene una prueba por pedido en la notificación.
+> También tienes una prueba por comando en la notificación.
 
-> **Importante**
+> **IMPORTANTE**
 >
-> El complemento no admite el cambio de nombre de los comandos de notificación. Si desea cambiar el nombre de un comando de notificación, deberá cambiar a todos los escenarios / equipos que lo utilizan para actualizar
+> El complemento no admite el cambio de nombre de los comandos de notificación. Si quieres cambiar el nombre de un comando de notificación, tendrás que revisar todos los escenarios y dispositivos que lo utilicen para actualizarlo.
 
 
-**Ejemplo simple**
+**Ejemplo sencillo**
 
-*Puede poner un comando de tipo Slack primero, luego un comando de tipo SMS. Si el envío por Slack no funciona, enviará el mensaje por SMS.*
+*Puedes poner primero un comando de tipo Slack y luego uno de tipo SMS. Si el envío por Slack no funciona, se enviará el mensaje por SMS.*
 
 **Ejemplo más complejo**
 
-*Puede poner un comando de tipo Slack y un comando SMS primero (en el mismo cuadro, separados por ``&&``), luego correo. El complemento primero enviará el mensaje por Slack y SMS, si ambos no funcionan, enviará la notificación por correo electrónico.*
+*Puedes poner primero un comando de tipo Slack y un comando SMS (en la misma casilla, separados por ``&&``), y luego por correo electrónico. El complemento enviará primero el mensaje por Slack y SMS; si ninguno de los dos funciona, enviará la notificación por correo electrónico.*
 
 # Generación de texto
 
-El complemento también ofrece la posibilidad de generar texto para que los mensajes no siempre sean idénticos. El sistema es el mismo que para las interacciones :
+El complemento también ofrece la posibilidad de generar texto para que los mensajes no sean siempre iguales. El sistema es el mismo que para las interacciones:
 
-- ``[Coucou|Salut] ca va ?`` volverá ya sea "*Hola que tal ?*" o  "*Hola, todo bien ?*"
+- ``[Coucou|Salut] ca va ?`` devolverá o bien «*Hola, ¿qué tal?*» o bien «*Hola, ¿qué tal?*»
 
 # Texto condicional
 
-También es posible insertar texto condicional en el formulario ``{(test) ? vrai : faux}``.
+También es posible insertar texto condicional en forma de ``{(test) ? vrai : faux}``.
 
-> **Importante**
+> **IMPORTANTE**
 >
-> Es absolutamente necesario poner la prueba (la condición) entre paréntesis.
+> Es imprescindible poner la condición entre paréntesis.
 
-Aquí hay un ejemplo para el clima de la mañana con texto condicional y generación de texto :
+Aquí tienes un ejemplo sobre el tiempo de la mañana con texto condicional y generación de texto:
 
 ``[Bonjour|Salut|Coucou] [j'espères que tu as bien dormi ?|bien dormi ?|ça va ?]. [Aujourd'hui il fera|Aujourd'hui le temps sera|La météo annonce] #[Maison][Météo][Condition]# [et la température sera de|avec] {(#[Maison][Météo][Température Max]# < 6) ? [oula il va faire froid|oula il caille]: } #[Maison][Météo][Température Max]# degrés.``
 
-# FAQ
+# Preguntas frecuentes
 
->**¿El complemento gestiona ask ?**
+>**¿El complemento es compatible con Ask?**
 >
->Sí, el complemento gestiona la solicitud.
+>Sí, el complemento es compatible con Ask.

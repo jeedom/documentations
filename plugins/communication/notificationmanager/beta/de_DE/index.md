@@ -1,69 +1,69 @@
-# Notification Manager-Plugin
+# Plugin „Notification Manager“
 
-Dieses Plugin wird zum Verwalten von Benachrichtigungen verwendet (Wiederherstellung im Fehlerfall, Generierung von Text usw.)...).
+Mit diesem Plugin lassen sich Benachrichtigungen verwalten (Wiederholung bei Fehlern, Textgenerierung usw.).
 
-# Plugin Konfiguration
+# Einrichtung des Plugins
 
-Nach dem Herunterladen des Plugins müssen Sie lediglich das Plugin aktivieren. Es ist keine weitere Konfiguration erforderlich.
+Nach dem Herunterladen des Plugins müssen Sie es lediglich aktivieren; es sind keine weiteren Einstellungen erforderlich.
 
-# Gerätekonfiguration
+# Konfiguration der Geräte
 
-## Equipement
+## Ausstattung
 
-Gerätekonfiguration **Benachrichtigungsmanager** ist über das Menü Plugins → Kommunikation zugänglich. Hier finden Sie die Konfiguration Ihrer Geräte :
+Die Konfiguration der **Notification Manager**-Geräte ist über das Menü „Plugins → Kommunikation“ zugänglich. Hier finden Sie die Konfiguration Ihres Geräts:
 
-- **Name des Benachrichtigers** : Name der Ausrüstung.
-- **Übergeordnetes Objekt** : Gibt das übergeordnete Objekt an, zu dem das Gerät gehört.
-- **Aktivieren** : macht Ihre Ausrüstung aktiv.
-- **Sichtbar** : macht Ihre Ausrüstung auf dem Armaturenbrett sichtbar.
+- **Name des Melders**: Name des Geräts.
+- **Übergeordnetes Objekt**: Gibt das übergeordnete Objekt an, zu dem das Gerät gehört.
+- **Aktivieren**: Damit können Sie Ihre Geräte aktivieren.
+- **Sichtbar**: Macht Ihre Geräte auf dem Dashboard sichtbar.
 
-## Commande
+## Bestellung
 
-Hier können Sie Benachrichtigungsbefehle hinzufügen. Für jeden Benachrichtigungsbefehl können Sie die zu verwendenden Nachrichtentypbefehle in der Reihenfolge ihrer Priorität definieren.
+Hier können Sie Benachrichtigungsbefehle hinzufügen. Für jeden Benachrichtigungsbefehl können Sie festlegen, welche Befehle vom Typ „Nachricht“ in welcher Prioritätsreihenfolge verwendet werden sollen.
 
-![Benachrichtigungsmanager présentation](../images/notifmanager1.png)
+![Übersicht über den Benachrichtigungsmanager](../images/notifmanager1.png)
 
-Sie haben Optionen :
+Sie haben folgende Optionen:
 
-- **Ausführungstest** : Ermöglicht das Hinzufügen eines Tests vor der Ausführung der Benachrichtigung. Wenn der Test falsch ist, tut das Plugin nichts. Wenn es wahr ist, führt es die Benachrichtigungen in der Reihenfolge ihrer Priorität aus, bis es eine funktionierende findet. Wenn das Feld leer ist, wird der Test ignoriert.
+- **Ausführungstest**: Ermöglicht das Hinzufügen eines Tests vor der Ausführung der Benachrichtigung. Ist der Test falsch, führt das Plugin keine Aktion aus; ist er wahr, führt es die Benachrichtigungen in der Reihenfolge ihrer Priorität aus, bis eine funktionierende gefunden wird. Ist das Feld leer, wird der Test ignoriert.
 
-> **Notiz**
+> **HINWEIS**
 >
-> Sie haben auch einen Test pro Bestellung in der Benachrichtigung.
+> In der Benachrichtigung finden Sie außerdem einen Test pro Befehl.
 
-> **Wichtig**
+> **WICHTIG**
 >
-> Das Plugin unterstützt nicht das Umbenennen von Benachrichtigungsbefehlen. Wenn Sie den Namen eines Benachrichtigungsbefehls ändern möchten, müssen Sie zu allen Szenarien / Geräten wechseln, die ihn zum Aktualisieren verwenden
+> Das Plugin unterstützt keine Umbenennung von Benachrichtigungsbefehlen. Wenn Sie den Namen eines Benachrichtigungsbefehls ändern möchten, müssen Sie alle Szenarien und Geräte, in denen dieser verwendet wird, durchgehen, um die Änderung zu übernehmen.
 
 
 **Einfaches Beispiel**
 
-*Sie können zuerst einen Befehl vom Typ Slack und dann einen Befehl vom Typ SMS eingeben. Wenn das Senden per Slack nicht funktioniert, wird die Nachricht per SMS gesendet.*
+*Sie können zunächst einen Befehl vom Typ „Slack“ und anschließend einen Befehl vom Typ „SMS“ festlegen. Falls der Versand über Slack nicht funktioniert, wird die Nachricht per SMS versendet.*
 
 **Komplexeres Beispiel**
 
-*Sie können zuerst einen Slack-Befehl und einen SMS-Befehl eingeben (im selben Feld, getrennt durch ``&&``), dann Mail. Das Plugin sendet die Nachricht zuerst per Slack und SMS. Wenn beide nicht funktionieren, sendet es die Benachrichtigung per E-Mail.*
+*Sie können einen Slack-Befehl und einen SMS-Befehl an erster Stelle einfügen (im selben Feld, getrennt durch ``&&``), dann E-Mail. Das Plugin versendet die Nachricht zunächst über Slack und per SMS; sollten beide Kanäle nicht funktionieren, wird die Benachrichtigung per E-Mail versendet.*
 
-# Texterzeugung
+# Textgenerierung
 
-Das Plugin bietet auch die Möglichkeit der Texterzeugung, so dass die Nachrichten nicht immer identisch sind. Das System ist das gleiche wie für Interaktionen :
+Das Plugin bietet außerdem die Möglichkeit, Texte zu generieren, damit die Nachrichten nicht immer identisch sind. Das System funktioniert genauso wie bei den Interaktionen:
 
-- ``[Coucou|Salut] ca va ?`` wird entweder zurückkehren "*Hallo, wie geht es dir ?*" oder  "*Hallo, wie geht es dir ?*"
+- ``[Coucou|Salut] ca va ?`` gibt entweder „*Hallo, wie geht’s?*“ oder „*Hey, wie geht’s?*“ zurück
 
 # Bedingter Text
 
-Es ist auch möglich, bedingten Text in das Formular einzufügen ``{(test) ? vrai : faux}``.
+Es ist auch möglich, bedingten Text in der folgenden Form einzufügen: ``{(test) ? vrai : faux}``.
 
-> **Wichtig**
+> **WICHTIG**
 >
-> Es ist unbedingt erforderlich, den Test (die Bedingung) in Klammern zu setzen.
+> Die Bedingung muss unbedingt in Klammern gesetzt werden.
 
-Hier ist ein Beispiel für das Morgenwetter mit bedingtem Text und Texterzeugung :
+Hier ist ein Beispiel für den morgendlichen Wetterbericht mit bedingten Texten und Textgenerierung:
 
 ``[Bonjour|Salut|Coucou] [j'espères que tu as bien dormi ?|bien dormi ?|ça va ?]. [Aujourd'hui il fera|Aujourd'hui le temps sera|La météo annonce] #[Maison][Météo][Condition]# [et la température sera de|avec] {(#[Maison][Météo][Température Max]# < 6) ? [oula il va faire froid|oula il caille]: } #[Maison][Météo][Température Max]# degrés.``
 
-# FAQ
+# Häufig gestellte Fragen
 
->**Verwaltet das Plugin fragen ?**
+>**Unterstützt das Plugin „ask“?**
 >
->Ja, das Plugin verwaltet die Anfrage.
+>Ja, das Plugin unterstützt „ask“.
