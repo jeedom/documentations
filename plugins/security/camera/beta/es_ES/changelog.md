@@ -1,184 +1,195 @@
-# Changelog Camera
+# Registro de cambios de la cámara
 
->**Importante**
+>**IMPORTANTE**
 >
->Si no hay información sobre la actualización, significa que se trata solo de la actualización de la documentación, la traducción o el texto.
+>Si no hay información sobre la actualización, es porque esta se refiere únicamente a cambios en la documentación, la traducción o el texto.
 
-- Se corrigió un error en el acceso a grabaciones de video
-- Manejo mejorado de saltos de línea en el widget [ENLACE](https://github.com/jeedom/plugin-camera/pull/85)
+# 03/08/2026
+
+- Correcciones y mejoras menores
+- Versión mínima requerida del núcleo de Jeedom: 4.4
+
+# 23/07/2026
+
+- Se ha añadido una opción para convertir los flujos H265 a H264
+- Se ha corregido un error relacionado con el acceso a las grabaciones de vídeo
+- Mejora en la gestión de los saltos de línea en el widget
+- Incorporación de la cámara Reolink TrackMix
+- Incorporación de la cámara Ubiquiti G5 Turret Ultra
+- Corrección de la tarea de limpieza diaria *(detención de las transmisiones HLS obsoletas y rotación de la clave de acceso local)*
+- Versión mínima requerida del núcleo de Jeedom: 4.3.1
 
 # 24/01/2024
 
-- Mejora de widgets
+- Mejora del widget
 
 # 17/01/2024
 
-- Corrección de errores en el widget
+- Corrección de un error en el widget
 
 # 16/01/2024
 
-- Se corrigió un error en el tamaño del widget en los diseños
+- Se ha corregido un error relacionado con el tamaño del widget en los diseños
 
-# 01/05/2024
+# 05/01/2024
 
-- Se corrigió un error en la visualización de cámaras en el móvil
+- Se ha corregido un error en la visualización de las cámaras en el móvil
 
-# 01/03/2024
+# 03/01/2024
 
-- Preparándose para el apuro 4.4
+- Preparación para Jeedom 4.4
 
 # 26/09/2023
 
-- Compatibilidad con comandos ONVIF PTZ
+- Compatibilidad con los comandos PTZ de ONVIF
 
 # 10/02/2022
 
-- Se solucionó un problema con la clave api no visible
+- Se ha corregido un problema por el que la clave API no se veía
 
 # 31/01/2022
 
-- Actualizar llamada API
+- Actualización de la llamada a la API
 
 # 11/12/2021
 
-- Soporte para nuevas cámaras
-- Se agregó un botón para ver una vista previa de la cámara en la página de configuración
+- Compatibilidad con nuevas cámaras
+- Se ha añadido un botón para ver una vista previa de la cámara en la página de configuración
 
 # 31/08/2021
 
-- Modificación para permitir la recuperación de una función de otro complemento (se utilizará para un futuro complemento Unifi Protect)
-- Adición de la cámara bullet Ubiquiti G4 (tenga en cuenta que la cámara debe activar la conexión anónima)
+- Modificación para permitir la recuperación desde una función de otro complemento (se utilizará para un futuro complemento de Unifi Protect)
+- Añadir la cámara Ubiquiti G4 bullet (atención: hay que activar las conexiones anónimas en la cámara)
 
 # 04/02/2021
 
-- Se solucionó un problema que no dejaba de recuperar imágenes incluso si ya no se mostraba una cámara
+- Se ha corregido un problema por el que la recuperación de imágenes no se detenía aunque ya no se mostrara ninguna cámara.
 
 # 29/11/2020
 
-- Se corrigió un problema de visualización de imágenes en diseños
-
+- Se ha corregido un problema de visualización de imágenes en los diseños
 
 # 24/11/2020
 
-- Nueva presentación de la lista de objetos
-- Adición de la etiqueta "compatibilidad V4"
+- Nuevo diseño de la lista de objetos
+- Se ha añadido la etiqueta «Compatibilidad con la versión 4»
 
 # 30/08/2020
 
-- Adición de la cámara Foscam FI9926P
+- Incorporación de la cámara Foscam FI9926P
 
 # 07/07/2020
 
-- Corrección de un problema en el puerto predeterminado de la URL de transmisión para cámaras Foscam gracias @nebz
-- Adición de la cámara Reolink RLC-410-5MP gracias @Dorsad
-- Añadir RocketCam (Freebox) gracias @JAG
+- Se ha corregido un problema con el puerto predeterminado de la URL del flujo de las cámaras Foscam. Gracias, @nebz.
+- Se ha añadido la cámara Reolink RLC-410-5MP. Gracias, @Dorsad.
+- Se ha añadido RocketCam (Freebox). Gracias, @JAG.
 
 # 26/06/2020
 
-- Agregar cámara Dahua
-- Adición de cámara Foscam
-- Supresión de detección de movimiento
-- Añadiendo panasonic wc np502 gracias @Flobul
-- Agregar cámara IOS gracias @Flobul
+- Incorporación de una cámara Dahua
+- Añadir una cámara Foscam
+- Desactivación de la detección de movimiento
+- Se ha añadido el inodoro Panasonic NP502. Gracias, @Flobul
+- Se ha añadido la cámara para iOS. Gracias, @Flobul.
 
 # 16/06/2020
 
-- Corrección del problema de abrir el historial en modo flujo
+- Se ha corregido el problema al abrir el historial en modo flujo
 
 # 14/06/2020
 
-- Mejora del sistema para limpiar archivos de transmisión de video (tenga en cuenta que la función todavía está en beta, es posible que nuestra configuración sea un poco demasiado agresiva)
-- Corrección de un error en la recuperación de información de movimiento de cámaras foscam HD
-- Se solucionó un problema si un usuario no administrador quería ver la transmisión de video
-- Corrección del error de visualización en el diseño en modo "solo flujo""
-- Correcciones de errores
+- Mejora del sistema de limpieza de los archivos de flujo de vídeo (atención: la función aún se encuentra en fase beta, por lo que es posible que nuestra configuración sea un poco demasiado agresiva)
+- Se ha corregido un error en la recuperación de la información de movimiento de las cámaras Foscam HD
+- Se ha corregido un problema que se producía cuando un usuario que no era administrador intentaba ver la transmisión de vídeo
+- Se ha corregido un error de visualización en los diseños en modo «solo flujo».
+- Corrección de errores
 
-# 11/11/2020
+# 11/0/2020
 
-- Agregar configuración
-- Posibilidad de ver la cámara en transmisión de video (y ya no cuadro por cuadro) - Beta
-- Rediseño del sistema de preconfiguración de la cámara
+- Añadir configuración
+- Posibilidad de ver la cámara en streaming (y ya no imagen a imagen) - Beta
+- Rediseño del sistema de preconfiguración de las cámaras
 
-# 05/11/2020
+# 11/05/2020
 
-- Regreso de la función de descubrimiento ONVIF (gracias @Aidom)
-- Posibilidad de usar comandos (tipo de secuencia de comandos) para el control de la cámara
+- Vuelve la función de detección de ONVIF (gracias, @Aidom)
+- Posibilidad de utilizar comandos (tipo script) para controlar las cámaras
 
-# 10/17/2019
+# 17/10/2019
 
-- Optimización de la función de limpieza de archivos de captura de cámara
+- Optimización de la función de limpieza de las carpetas de capturas de las cámaras
 
 # 10/10/2019
 
-- Corrección de un error en la toma de video en Debian 10
+- Corrección de un error en la grabación de vídeo en Debian 10
 
-# 09/25/2019
+# 25/09/2019
 
-- Corrección de errores en rtsp en debian 10
+- Corrección de un error en el RTSP en Debian 10
 
-# 09/23/2019
+# 23/09/2019
 
-- Correcciones de errores
-- Adición de un campo para poner opciones de transmisión de video (rtsp)
+- Corrección de errores
+- Se ha añadido un campo para configurar las opciones de transmisión de vídeo (RTSP)
 
-# 09/20/2019
+# 20/09/2019
 
-- Correcciones de errores
+- Corrección de errores
 
-# 09/14/2019
+# 14/09/2019
 
- - Se corrigió un error por el cual la tarea cronHourly del complemento de la cámara no podía finalizar
- - Corrección de un error en la vista previa del historial de captura
+- Se ha corregido un error por el que la tarea cronHourly del complemento de la cámara no se completaba.
+- Se ha corregido un error en la vista previa del historial de capturas
 
-# 08/28/2019
+# 28/08/2019
 
-- Soporte mejorado de rtsp
-- Correcciones de errores
+- Mejora de la compatibilidad con RTSP
+- Corrección de errores
 
 # 06/06/2019
 
-- Se corrigió un problema si hay &amp; en el flujo url rtsp
-- Seguridad mejorada en la transmisión de video
-- Se solucionó un problema si había espacios en la url de transmisión de video
+- Se ha corregido un problema que se producía si había caracteres «&» en la URL del streaming RTSP
+- Mejora de la seguridad en el flujo de vídeo
+- Corrección de un problema si hay espacios en la URL del flujo de vídeo
 
 # 21/01/2019
 
-- Actualizando el documento
-- Corrección de un error en el panel
+- Actualización de la documentación
+- Se ha corregido un error en el panel
 
 # 17/01/2019
 
-- Actualizando el documento
-- Se solucionó un problema con la configuración de Wanscam q3 (s)
+- Actualización de la documentación
+- Solución de un problema en la configuración de Wanscam q3(s)
 
-# 01/15/2019
+# 15/01/2019
 
-- Adición de la cámara Wanscam q3 (s)
-- Selección de modo automáticamente basada en url de captura y transmisión de video (RTSP)
-- Correcciones de errores
-- Reemplazo agregado para #username# y #password# en pedidos
-- Corrección de un problema de dependencia
+- Incorporación de la cámara Wanscam q3(s)
+- Selección automática del modo en función de la URL de captura y del flujo de vídeo (RTSP)
+- Corrección de errores
+- Se ha añadido la sustitución de #username# y #password# en los comandos
+- Se ha corregido un problema relacionado con las dependencias
 
 # 01/06/2018
 
-- Rediseño del panel, ahora elegimos el número de cámaras por línea en la configuración del complemento, su tamaño se calcula automáticamente
-- Mejora de widgets móviles
-- Compatibilidad con transmisiones de video RTSP / MJPEG ... Tenga en cuenta que se ha realizado una conversión. Esto solo se debe usar si no tiene otra opción, debe privilegiar las instantáneas (más rápido y menos carga en Jeedom)
+- Rediseño del panel: ahora se selecciona el número de cámaras por línea en la configuración del complemento, y su tamaño se calcula automáticamente.
+- Mejora del widget en el móvil
+- Compatibilidad con flujos de vídeo RTSP/MJPEG... Atención: dado que se realiza una conversión, solo debes utilizarlo si no tienes otra opción; es preferible utilizar instantáneas (son más rápidas y suponen menos carga para Jeedom).
 
 # 03/04/2018
 
 - Actualización de la documentación
 
-# 03/10/2018
+# 10/03/2018
 
-- Actualizando el documento
-- Optimización de código
+- Actualización de la documentación
+- Optimización del código
 
-# 03/05/2018
+# 05/03/2018
 
-- Correcciones de errores
+- Corrección de errores
 
-# 02/12/2018
+# 12/02/2018
 
-- Correcciones de errores
-- Adición de una opción para desactivar cualquier compresión de imagen en el lado de Jeedom
+- Corrección de errores
+- Se ha añadido una opción para desactivar toda la compresión de imágenes en Jeedom

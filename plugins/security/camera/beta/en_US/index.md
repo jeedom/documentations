@@ -1,161 +1,161 @@
-# Camera plugin
+# Camera Plugin
 
 # Description
 
-Plugin to create and manage wifi cameras (display and recording).
+Plugin for creating and managing Wi-Fi cameras (viewing and recording).
 
-# Plugin configuration
+# Plugin Configuration
 
-After installing the plugin, you just need to activate it. Some parameters must be entered in the plugin configuration :
+After installing the plugin, simply activate it. There are a few settings you'll need to enter in the plugin's configuration:
 
--   **Record path** : indicates the path where Jeedom should store the images it captures from your cameras (it is not recommended to touch it). If your path is not in the Jeedom installation path then you will not be able to view the captures in Jeedom.
--   **Maximum recording folder size (MB)** : indicates the maximum size authorized for the folder where the catches are saved (it is not recommended to touch it). If this quota is reached Jeedom will delete the oldest captures.
--   **The camera plugin must react to interactions** : keywords / phrases to which the plugin will react via Jeedom interactions.
--   **Panel** : allows you to display the panel (Home Menu → Camera) and to have a view of all your cameras (see below). Do not forget to activate the panel in the configuration of the plugin to access it later.
+-   **Recording Path**: Specifies the path where Jeedom should store the images it captures from your cameras (it is not recommended to change this setting). If your path is not located within the Jeedom installation directory, you will not be able to view the captured images in Jeedom.
+-   **Maximum size of the recording folder (MB)**: specifies the maximum allowed size for the folder where recordings are stored (it is not recommended to change this setting). If this limit is reached, Jeedom will delete the oldest recordings.
+-   **The camera plugin must respond to interactions**: keywords or phrases to which the plugin will respond via Jeedom interactions.
+-   **Panel**: Allows you to display the panel (Home Menu → Camera) and view all of your cameras (see below). Don't forget to enable the panel in the plugin settings so you can access it later.
 
-## Compatibilité
+## Compatibility
 
-You can find [here](https://compatibility.jeedom.com/index.php?v=d&p=home&plugin=camera) the list of modules compatible with the plugin
+You can find [here](https://compatibility.jeedom.com/index.php?v=d&p=home&plugin=camera) List of modules compatible with the plugin
 
-# Equipment configuration
+# Device Setup
 
-## Equipement
+## Equipment
 
-Here you have the main information of your camera :
+Here is the key information about your camera:
 
--   **Camera equipment name** : name of your camera equipment.
--   **Parent object** : indicates the parent object to which the equipment belongs.
--   **Activate** : makes your equipment active.
--   **Visible** : makes it visible on the dashboard.
--   **IP** : the local IP address of your camera.
--   **Port** : the port for which to attach the camera.
--   **Protocol** : the communication protocol of your camera (http or https).
--   **Username** : username to log in to the camera (if required). Please note the plugin does not support special characters (you must therefore limit yourself to numbers, lowercase / uppercase letters).
--   **Password** : password to connect to the camera (if necessary). Please note, the plugin makes a url_encode for the username and password mandatory for some cameras but this can cause problems for others, if you have a problem, try without special characters (limit yourself to numbers, lowercase letters/ capital letter).
--   **Snapshot URL** : Camera snapshot URL. Change depending on the cameras. Be careful not to put a flow url under penalty of crashing Jeedom. You can add the tags \#username\# and \#password\#, which will be automatically replaced by the username and password when using this command.
--   **Feed URL** : type camera video stream url ``rtsp://#username#:#password#@#ip#:554/videoMain`` (example for Foscam cameras).
--   **RTSP stream stream** : If you are in video stream mode (stream URLs filled in), then you can view the camera as a video stream instead of frame by frame. Be careful, this option consumes a lot of resources and makes the first image very slow to arrive.
--   **Convert RTSP stream to x264** : if your camera is configured in H265 video codec, converts on the fly to H264. Be careful, this option consumes a lot of resources and increases lag.
--   **Preview** : allows you to see if jeedom recovers the video stream (remember to save before testing to see if your modifications work)
--   **Video stream option** : if you are in video stream mode (stream URLs filled), then you can pass additional parameters here to ffmpeg and avconv (reserved for experts)
--   **Model** : allows to choose the camera model. Be careful : if you change it will overwrite your configuration settings.
+-   **Camera Device Name**: the name of your camera device.
+-   **Parent object**: Specifies the parent object to which the device belongs.
+-   **Activate**: Turns your device active.
+-   **Visible**: Makes it visible on the dashboard.
+-   **IP**: The local IP address of your camera.
+-   **Port**: The port to which the camera should be connected.
+-   **Protocol**: Your camera's communication protocol (http or https).
+-   **Username**: username to log in to the camera (if necessary). Please note that the plugin does not support special characters (so you must limit yourself to numbers and lowercase/uppercase letters).
+-   **Password**: password to log in to the camera (if necessary). Please note that the plugin uses `url_encode` for the username and password, which is required for some cameras but may cause issues with others. If you encounter a problem, try using a password without special characters (limit yourself to numbers and lowercase/uppercase letters).
+-   **Snapshot URL**: The camera's "snapshot" URL. This varies depending on the camera. Be careful not to enter a live stream URL, as this will cause Jeedom to crash. You can add the tags \#username\# and \#password\#, which will be automatically replaced with the username and password when you use this command.
+-   **Stream URL**: URL of the video stream from the [camera type] camera ``rtsp://#username#:#password#@#ip#:554/videoMain`` (example for Foscam cameras).
+-   **RTSP Stream**: If you are in video stream mode (stream URL entered), you can view the camera as a video stream instead of frame by frame. Please note that this option uses a lot of system resources and causes the first frame to load very slowly.
+-   **Convert the RTSP stream to H.264**: If your camera is configured to use the H.265 video codec, it will convert the stream on the fly to H.264. Please note that this option uses a lot of system resources and increases the delay.
+-   **Preview**: lets you check whether Jeedom is successfully retrieving the video stream (be sure to save before testing to see if your changes work)
+-   **Video stream option**: If you are in video stream mode (stream URL entered), you can pass additional parameters here to ffmpeg and avconv (for experts only)
+-   **Model**: Allows you to select the camera model. Note: If you change this, your configuration settings will be overwritten.
 
-ONVIF settings :
--   **ONVIF port** : the port used for onvif
--   **Profile token** : token used to launch commands by onvif
--   **X, Y and Z speeds** : ptz movement speed (between 0 to 1)
--   **Delay before stop command (in ms)** : time before Ptz stop order
-    - You must enter the Stop command on each PTZ movement command in the field provided for this purpose
+ONVIF settings:
+-   **ONVIF Port**: the port used for ONVIF
+-   **Profile token**: a token used to trigger commands via ONVIF
+-   **X, Y, and Z Speeds**: PTZ movement speed (between 0 and 1)
+-   **Delay before stop command (in ms)**: delay before issuing a PTZ stop command
+    - You must enter the "Stop" command for each PTZ motion command in the field provided for that purpose
 
 > **NOTE**
 >
-> You can find [here](https://www.ispyconnect.com/cameras) configurations for quite a few cameras and therefore be able to integrate your camera yourself into Jeedom if it is not in the list
+> You can find [here](https://www.ispyconnect.com/cameras) Configuration options for quite a few cameras, so you can integrate your camera into Jeedom yourself if it's not on the list
 
 ## Image
 
-This part allows you to configure the image quality. Indeed Jeedom decreases the size of the image or the compress before sending it to your browser. This improves the fluidity of the images (because they are lighter). It is also in this part that you can configure the number of frames per second to display. All settings are available in : mobile / desktop and miniature / normal.
+This section allows you to configure the image quality. Jeedom reduces the image size or compresses it before sending it to your browser. This improves image fluidity (since the images are smaller). You can also configure the number of frames per second to display in this section. All settings are available for: mobile/desktop and thumbnail/normal.
 
--   **Refreshment (s)** : delay in seconds between the display of 2 images (here you can put numbers less than 1).
--   **Compression (%)** : the lower it is the less the image is compressed, at 100% no compression is done.
--   **Size (% - 0 : automatique)** : the higher the% the closer we are to the original size of the image. At 100% no resizing of the image takes place.
+-   **Refresh rate(s)**: the interval in seconds between the display of two images (you can enter numbers less than 1 here).
+-   **Compression (%)**: The lower the percentage, the less the image is compressed; at 100%, there is no compression.
+-   **Size (% - 0: automatic)**: The higher the percentage, the closer the image is to its original size. At 100%, the image is not resized.
 
 > **NOTE**
 >
-> If you put a compression of 0% and a size of 100%, Jeedom will not touch the image in normal mode. This is not valid in miniature mode where there is a maximum image size of 360px.
+> If you set the compression to 0% and the size to 100%, Jeedom will not alter the image in normal mode. This does not apply in thumbnail mode, where the maximum image size is 360px.
 
 ## Capture
 
--   **Maximum duration of a recording** : maximum duration of recordings.
--   **Always make a video** : forces Jeedom to always convert video recordings before recording.
--   **Number of frames per second of the video** : number of frames per second of videos.
--   **Delete all camera captures** : delete all captures and recordings from the camera.
+-   **Maximum recording duration**: the maximum length of recordings.
+-   **Always create a video**: Forces Jeedom to always convert recordings into videos before saving them.
+-   **Video frames per second**: the number of frames per second in videos.
+-   **Delete all camera snapshots**: Deletes all snapshots and recordings from the camera.
 
-## Alimentation
+## Power Supply
 
--   **ON command** : Camera power control.
--   **OFF command** : Control to cut off the power to the camera.
+-   **ON Command**: A command that turns on the camera's power supply.
+-   **OFF Command**: A command that cuts off power to the camera.
 
-## Commandes
+## Commands
 
--   **ID** command (use with info type commands for example to send camera movement information to Jeedom via the API, see below)
--   **Name** of the command with the possibility of putting an icon instead (to delete it you must double-click on the icon in question)
--   **Type** and command subtype
--   **Request** to send to the camera to do an action (switch to night mode, ptz, etc.). You can use the tags \#username\# and \#password\#, which will be automatically replaced by the username and password when using this command
--   **Stop command** : for PTZ cameras, there is often a command that stops the movement, this is where it must be specified
--   **Show** : allows to display the order or not on the dashboard
--   **Advanced configuration (small notched wheels)** : displays the advanced configuration of the command (logging method, widget, etc.)
--   Test : Used to test the command
--   **Delete (sign -)** : allows to delete the command
+-   Command **ID** (use with info-type commands, for example, to send camera movement data to Jeedom via the API; see below)
+-   **Name** of the command, with the option to display an icon instead (to remove it, double-click the icon in question)
+-   **Type** and subtype of the command
+-   **Command** to send to the camera to perform an action (switch to night mode, PTZ, etc.). You can use the tags \#username\# and \#password\#, which will be automatically replaced with the username and password when using this command
+-   **Stop command**: For PTZ cameras, there is often a command that stops movement; this is where you need to specify it
+-   **Show**: allows you to choose whether or not to display the command on the dashboard
+-   **Advanced Settings (small gear icons)**: displays the command's advanced settings (logging method, widget, etc.)
+-   Test: allows you to test the command
+-   **Delete (minus sign)**: deletes the command
 
 # The widget
 
-We find on this one the image of the camera, the commands defined in the configuration, the command to take a capture, the command to start taking multiple image captures and the command to browse these captures.
+This screen displays the camera feed, the controls defined in the settings, the command to take a screenshot, the command to start taking multiple screenshots, and the command to browse through those screenshots.
 
-> **TRICK**
+> **TIP**
 >
-> On the dashboard and the panel it is possible to resize the widget to adapt it to your needs.
+> On the dashboard and control panel, you can resize the widget to suit your needs.
 
-Click on the image to display it in a window and in a larger format.
+Click on the image to view it in a new window and in a larger size.
 
-Clicking on the last command to browse the captures will show you these.
+Clicking on the last command to browse the screenshots will display them.
 
-You will find here all the catches organized by day then by date, you can for each of them :
+Here you'll find all the screenshots organized by day and then by date. For each one, you can:
 
--   see it bigger by clicking on the image
+-   Click on the image to view a larger version
 -   download it
 -   delete it
 
-In mobile the widget is a little different : if you click on the image of the camera you get this one in bigger with the possible commands.
+On mobile, the widget works a little differently: if you tap the camera icon, you'll see a larger version of the image along with the available commands.
 
-# The panels
+# Control Panels
 
-The camera plugin also provides a panel that allows you to see all your cameras at once, it is accessible by Home → Camera.
+The camera plugin also provides a dashboard that lets you view all your cameras at a glance; you can access it via Home → Camera.
 
 > **NOTE**
 >
-> To have it you have to activate it on the plugin configuration page.
+> To enable it, you must activate it on the plugin's configuration page.
 
-It is of course also available in mobile by Plugin → Camera.
+It is, of course, also available on mobile via Plugin → Camera.
 
-# Save and send capture
+# Recording and Sending Screenshots
 
-This command, a little specific, allows after taking a capture to send it (compatible with the plugin slack, mail and transfer).
+This somewhat specialized command allows you to send a screenshot after it has been taken (compatible with the Slack, email, and transfer plugins).
 
-The configuration is quite simple you call the action of sending of capture (called &quot;Recording&quot;) in a scenario. In the title part you pass the options.
+Setup is fairly simple: you call the screenshot-taking action (called "Recording") within a scenario. You specify the options in the title section.
 
-By default, just put the number of captures you want in the "number of captures or options" field, but you can go further with options (see details below "advanced options of captures"). In the message part, you just have to fill in the order of the plugin (currently slack, email or transfer) which sends the captures. You can put several separated by &amp;&amp;.
+By default, simply enter the desired number of screenshots in the "number of screenshots or options" field, but you can go further with additional options (see "advanced screenshot options" below for details). In the message section, simply enter the plugin command (currently Slack, email, or transfer) that sends the screenshots. You can enter multiple commands separated by &&.
 
-## Advanced capture options
+## Advanced Capture Options
 
--   ``nbSnap`` : number of captures, if not specified then the captures are made until a request to stop recording or stop the camera
--   ``delay`` : delay between 2 captures, if not specified then the delay is 1s
--   ``wait`` : waiting time before starting to catch, if not specified then no shipment is made
--   ``sendPacket`` : number of catches triggering the sending of a catch packet, if not specified then the catches will only be sent at the end
--   ``movie=1`` : after recording is finished, images are converted to video
--   ``sendFirstSnap=1`` : send the first capture of the recording
+-   ``nbSnap`` : number of captures; if not specified, captures continue until a request to stop recording or stop the camera is received
+-   ``delay`` : interval between two captures; if not specified, the interval is 1 second
+-   ``wait`` : delay before starting data capture; if not specified, no data is sent
+-   ``sendPacket`` : number of captures that trigger the sending of a capture packet; if not specified, captures will only be sent at the end
+-   ``movie=1`` : Once recording is complete, the images are converted into a video
+-   ``sendFirstSnap=1`` : Sending the first screenshot from the recording
 
 > **Examples**
 >
-> nbSnap = 3 delay = 5 ==> send 3 captures made at 5 second intervals (send triggered via the scenario) movie = 1 sendFirstSnap = 1 record a video until the command "Stop Recording" to insert in the scenario. The movie will be stored on your Jeedom.
+> nbSnap=3 delay=5 ==> sends 3 snapshots taken 5 seconds apart (triggered by the scenario) movie=1 sendFirstSnap=1 records a video until the "Stop Recording" command is issued (to be included in the scenario). The video will be stored on your Jeedom.
 
-# Send motion detection to Jeedom
+# Sending motion detection data to Jeedom
 
-If you have a camera that has motion detection and you want to transmit it to Jeedom this is the url to put on your camera :
+If you have a camera with motion detection and want to send that data to Jeedom, here's the URL to enter on your camera:
 
 ``https://#IP_JEEDOM#/core/api/jeeApi.php?apikey=#APIKEY_CAMERA#&plugin=camera&type=event&id=#CMD_ID#&value=#VALUE#``
 
-Obviously, before creating an info type command on your camera
+Of course, before you create a "type" command on your camera, you must
 
 # FAQ
 
->**Where are the records ?**
+>**Where are the recordings?**
 >
->The records are found by default in plugins / camera / data / records /*ID\_CAM*, be careful this may vary if you asked Jeedom to save them elsewhere.
+>By default, the recordings are located in plugins/camera/data/records/*ID\_CAM*. Please note that this may vary if you have configured Jeedom to save them elsewhere.
 
->**Addictions fail to settle ?**
+>**Are the dependencies failing to install?**
 >
->In ssh or in administration -&gt; OS / DB -&gt; System do : ``dpkg --configure -a``.
+>Via SSH or under Administration -> OS/DB -> System, do the following: ``dpkg --configure -a``.
 
->**What are the conditions for my camera to be Jeedom compatible (if it is not in the compatibility list) ?**
+>**What are the requirements for my camera to be Jeedom-compatible (if it's not on the compatibility list)?**
 >
-> The only condition is that the camera has an url which sends back an image (well an image not a video stream).
+> The only requirement is that the camera has a URL that returns an image (yes, an image, not a video stream).
