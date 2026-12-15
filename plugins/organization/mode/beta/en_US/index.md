@@ -33,7 +33,7 @@ Below is a list of the available modes:
 
 ![Modes](../images/mode_screenshot1.png)
 
-Click on a mode's row to expand its configuration and access the management of input/output actions. The execution of these actions may be conditioned by the mode from which you are coming *(previous mode)* for input actions, or by the mode to which you are going *(next mode)* for output actions (see [the examples](#Exemples)).
+Click on a mode's row to expand its configuration and access the management of input/output actions. The execution of these actions may be conditioned by the mode from which you are coming *(previous mode)* for input actions, or by the mode to which you are going *(next mode)* for output actions (see [the examples](#examples)).
 
 >**INFORMATION**
 >

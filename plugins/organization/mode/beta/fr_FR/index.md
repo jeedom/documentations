@@ -33,7 +33,7 @@ En dessous, vous retrouvez la liste des modes existants :
 
 ![Modes](../images/mode_screenshot1.png)
 
-Cliquez sur la ligne d'un mode pour déployer sa configuration et accéder à la gestion des actions d'entrée/sortie. L'exécution de ces actions peut être conditionnée par le mode duquel on arrive *(mode précédent)* pour les actions d'entrée ou par le mode sur lequel on se rend *(mode suivant)* pour les actions de sortie (voir [les exemples](#Exemples)).
+Cliquez sur la ligne d'un mode pour déployer sa configuration et accéder à la gestion des actions d'entrée/sortie. L'exécution de ces actions peut être conditionnée par le mode duquel on arrive *(mode précédent)* pour les actions d'entrée ou par le mode sur lequel on se rend *(mode suivant)* pour les actions de sortie (voir [les exemples](#exemples)).
 
 >**INFORMATION**
 >

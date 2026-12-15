@@ -33,7 +33,7 @@ A continuación encontrarás la lista de los modos disponibles:
 
 ![Modos](../images/mode_screenshot1.png)
 
-Haz clic en la línea de un modo para desplegar su configuración y acceder a la gestión de las acciones de entrada/salida. La ejecución de estas acciones puede estar condicionada por el modo desde el que se accede *(modo anterior)* en el caso de las acciones de entrada, o por el modo al que se va *(modo siguiente)* en el caso de las acciones de salida (véase [los ejemplos](#Exemples)).
+Haz clic en la línea de un modo para desplegar su configuración y acceder a la gestión de las acciones de entrada/salida. La ejecución de estas acciones puede estar condicionada por el modo desde el que se accede *(modo anterior)* en el caso de las acciones de entrada, o por el modo al que se va *(modo siguiente)* en el caso de las acciones de salida (véase [los ejemplos](#ejemplos)).
 
 >**INFORMACIÓN**
 >

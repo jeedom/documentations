@@ -33,7 +33,7 @@ Nachfolgend finden Sie eine Liste der verfügbaren Modi:
 
 ![Modi](../images/mode_screenshot1.png)
 
-Klicken Sie auf die Zeile eines Modus, um dessen Konfiguration anzuzeigen und auf die Verwaltung der Ein-/Ausgangsaktionen zuzugreifen. Die Ausführung dieser Aktionen kann vom Modus, aus dem man kommt *(vorheriger Modus)* bei Eingangsaktionen oder vom Modus, zu dem man wechselt *(nächster Modus)* bei Ausgangsaktionen abhängig sein (siehe [die Beispiele](#Exemples)).
+Klicken Sie auf die Zeile eines Modus, um dessen Konfiguration anzuzeigen und auf die Verwaltung der Ein-/Ausgangsaktionen zuzugreifen. Die Ausführung dieser Aktionen kann vom Modus, aus dem man kommt *(vorheriger Modus)* bei Eingangsaktionen oder vom Modus, zu dem man wechselt *(nächster Modus)* bei Ausgangsaktionen abhängig sein (siehe [die Beispiele](#beispiele)).
 
 >**INFORMATION**
 >
