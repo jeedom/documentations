@@ -1,44 +1,44 @@
 # Changelog Monitoring
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
-# 
+# 05/11/2025
 
-- 
+- Dependency Resolution
 
-# 01/08/2024
+# 08/01/2024
 
-- Preparing for jeedom 4.4
-- Ability to configure SSH port
-- Added a tool to browse the snmp tree
+- Preparing for Jeedom 4.4
+- Option to configure the SSH port
+- Added a tool to browse the SNMP tree
 
-# 07/06/2018
+# 06/07/2018
 
-- Correction of a bug on the swap
+- Fixed a bug related to the swap
 
-# 07/03/2018
+# 03/07/2018
 
-- Correction of a bug on the ping command
+- Fixed a bug with the ping command
 
-#04/22/2018
+#22/04/2018
 
-- Correction of a bug on the memory used in SNMP
+- Fixed a bug related to memory usage in SNMP
 
-# 04/15/2018
+# 15/04/2018
 
-- Correction of a bug on updating values
+- Fixed a bug related to updating values
 
-# 04/11/2018
+# 11/04/2018
 
-- Fixed a dependency issue
+- Fixed an issue with dependencies
 
-# 04/09/2018
+# 09/04/2018
 
-- Fixed a dependency issue
+- Fixed an issue with dependencies
 
-# 04/03/2018
+# 03/04/2018
 
 - Stable version
 

@@ -1,187 +1,187 @@
-# Complemento de monitoreo
+# Plugin de supervisión
 
-El complemento permite monitorear sistemas, tiene varios motores CLI (bash), SNMP, ping y URL
+El plugin permite supervisar sistemas y cuenta con varios motores: CLI (bash), SNMP, ping y URL
 
-> **Importante**
+> **IMPORTANTE**
 >
-> Este complemento es bastante complejo y, por lo tanto, necesita leer la documentación y algunos conocimientos. NO ES ENCHUFE Y JUEGA
+> Este complemento es bastante complejo, por lo que es necesario leer detenidamente la documentación y tener ciertos conocimientos. NO ES «PLUG AND PLAY»
 
-# Configuration
+# Configuración
 
-Después de descargar el complemento, simplemente deberá activar el complemento
+Una vez descargado el complemento, solo tendrás que activarlo.
 
-# Equipements
+# Equipos
 
-Se puede acceder a la configuración del equipo de Monitoreo desde el menú Complementos y luego Monitoreo
+Se puede acceder a la configuración de los dispositivos de monitorización desde el menú «Plugins» y, a continuación, «Monitorización».
 
 - Nombre del equipo
-- Objeto padre
+- Objeto principal
 - Categoría
-- Activer
+- Activar
 - Visible
-- Frecuencia de actualización : en formato cron (ex \*/ 15 \* \* \* \*)
-- Motor : motor para activar el equipo en cuestión.
-- Configuración de Bash / Shell
-		- Modo : local o remoto (si es local, no hay nada más que llenar)
+- Frecuencia de actualización: en formato cron (p. ej., \*/15 \* \* \* \*)
+- Motor: motor que hay que activar para el equipo en cuestión.
+- Configuración de Bash/Shell
+		- Modo: local o remoto (si es local, no hay que rellenar nada más)
 		- IP
 		- Nombre de usuario
 		- Contraseña
-- Configuración de SNMP
+- Parámetros SNMP
 		- IP
-		- Protocole
+		- Protocolo
 		- Nombre de usuario
 		- Contraseña
-		- Autenticación de moda
+		- Modo de autenticación
 		- Seguridad
-		- Protocolo privado
-		- Frase de contraseña Priv
-- Configuración de ping
+		- Protocolo Priv
+		- Contraseña privada
+- Parámetros de ping
 		- IP
 
-# Moteur
+# Motor
 
 SNMP
 ----
 
-El motor SNMP le permite conectarse a máquinas en SNMP y recuperar valores. Debajo del ejemplo de SNMP OID
+El motor SNMP permite conectarse a dispositivos mediante SNMP y recuperar valores. A continuación se muestran algunos ejemplos de OID SNMP.
 
 ### OID generales
 
-#### Load
+#### Cargar
 
-| OID                                  | Datos                              |
+| OID | Datos |
 |--------------------------------------|--------------------------------------|
-| .1.3.6.1.4.1.2021.10.1.3.1           | 1 minuto de carga                        |
-| .1.3.6.1.4.1.2021.10.1.3.2           | 5 minutos de carga                        |
-| .1.3.6.1.4.1.2021.10.1.3.3           | 15 minutos de carga                       |
+| .1.3.6.1.4.1.2021.10.1.3.1 | Tiempo de carga: 1 minuto |
+| .1.3.6.1.4.1.2021.10.1.3.2 | Carga de 5 minutos |
+| .1.3.6.1.4.1.2021.10.1.3.3 | Carga de 15 minutos |
 
 #### CPU
 
-| OID                                  | Datos                              |
+| OID | Datos |
 |--------------------------------------|--------------------------------------|
-| .1.3.6.1.4.1.2021.11.9.0             | Porcentaje de tiempo de CPU del usuario          |
-| .1.3.6.1.4.1.2021.11.50.0            | Tiempo de CPU de usuario sin procesar                    |
-| .1.3.6.1.4.1.2021.11.10.0            | Porcentajes de tiempo de CPU del sistema       |
-| .1.3.6.1.4.1.2021.11.52.0            | Tiempo de CPU del sistema sin procesar                  |
-| .1.3.6.1.4.1.2021.11.11.0            | Porcentajes de tiempo de CPU inactivo         |
-| .1.3.6.1.4.1.2021.11.53.0            | Tiempo de CPU inactivo sin procesar                    |
-| .1.3.6.1.4.1.2021.11.51.0            | Tiempo agradable agradable de la CPU                    |
+| .1.3.6.1.4.1.2021.11.9.0 | Porcentaje del tiempo de CPU del usuario |
+| .1.3.6.1.4.1.2021.11.50.0 | Tiempo de CPU bruto del usuario |
+| .1.3.6.1.4.1.2021.11.10.0 | Porcentajes del tiempo de CPU del sistema |
+| .1.3.6.1.4.1.2021.11.52.0 | Tiempo de CPU del sistema sin procesar |
+| .1.3.6.1.4.1.2021.11.11.0 | Porcentajes de tiempo de inactividad de la CPU |
+| .1.3.6.1.4.1.2021.11.53.0 | Tiempo de inactividad bruto de la CPU |
+| .1.3.6.1.4.1.2021.11.51.0 | Tiempo de CPU «nice» sin procesar |
 
 #### Estadísticas de memoria
 
-| OID                                  | Datos                              |
+| OID | Datos |
 |--------------------------------------|--------------------------------------|
-| .1.3.6.1.4.1.2021.4.3.0              | Tamaño total de intercambio                      |
-| .1.3.6.1.4.1.2021.4.4.0              | Espacio de intercambio disponible                 |
-| .1.3.6.1.4.1.2021.4.5.0              | RAM total en la máquina                 |
-| .1.3.6.1.4.1.2021.4.6.0              | RAM total libre                       |
-| .1.3.6.1.4.1.2021.4.11.0             | RAM total utilizada                       |
-| .1.3.6.1.4.1.2021.4.13.0             | RAM total compartida                     |
-| .1.3.6.1.4.1.2021.4.14.0             | RAM total almacenada                   |
-| .1.3.6.1.4.1.2021.4.15.0             | Memoria total en caché                  |
+| .1.3.6.1.4.1.2021.4.3.0 | Tamaño total de la memoria virtual |
+| .1.3.6.1.4.1.2021.4.4.0 | Espacio de intercambio disponible |
+| .1.3.6.1.4.1.2021.4.5.0 | Memoria RAM total del equipo |
+| .1.3.6.1.4.1.2021.4.6.0 | RAM libre total |
+| .1.3.6.1.4.1.2021.4.11.0 | RAM total utilizada |
+| .1.3.6.1.4.1.2021.4.13.0 | RAM total compartida |
+| .1.3.6.1.4.1.2021.4.14.0 | RAM total en búfer |
+| .1.3.6.1.4.1.2021.4.15.0 | Memoria caché total |
 
-#### Disk
+#### Disco
 
-| OID                                  | Datos                              |
+| OID | Datos |
 |--------------------------------------|--------------------------------------|
-| .1.3.6.1.4.1.2021.9.1.2.X            | Ruta donde se monta el disco       |
-| .1.3.6.1.4.1.2021.9.1.3.X            | Ruta del dispositivo para la partición |
-| .1.3.6.1.4.1.2021.9.1.6.X            | Tamaño total del disco / partición (kBytes)                             |
-| .1.3.6.1.4.1.2021.9.1.7.X            | Espacio disponible en el disco          |
-| .1.3.6.1.4.1.2021.9.1.8.X            | Espacio usado en el disco               |
-| .1.3.6.1.4.1.2021.9.1.9.X            | Porcentaje de espacio utilizado en el disco     |
-| .1.3.6.1.4.1.2021.9.1.10.X           | Porcentaje de inodes utilizados en el disco    |
+| .1.3.6.1.4.1.2021.9.1.2.X | Ruta en la que está montado el disco |
+| .1.3.6.1.4.1.2021.9.1.3.X | Ruta del dispositivo para la partición |
+| .1.3.6.1.4.1.2021.9.1.6.X | Tamaño total del disco/partición (kB) |
+| .1.3.6.1.4.1.2021.9.1.7.X | Espacio disponible en el disco |
+| .1.3.6.1.4.1.2021.9.1.8.X | Espacio utilizado en el disco |
+| .1.3.6.1.4.1.2021.9.1.9.X | Porcentaje de espacio utilizado en el disco     |
+| .1.3.6.1.4.1.2021.9.1.10.X | Porcentaje de inodos utilizados en el disco    |
 
-#### System
+#### Sistema
 
-| OID                                  | Datos                              |
+| OID | Datos |
 |--------------------------------------|--------------------------------------|
-| .1.3.6.1.2.1.1.3.0                   | Tiempo de actividad del sistema                        |
+| .1.3.6.1.2.1.1.3.0 | Tiempo de actividad del sistema |
 
 ### OID de VMware
 
-| OID                                  | Datos                              |
+| OID | Datos |
 |--------------------------------------|--------------------------------------|
-| .1.3.6.1.2.1.25.2.3.1.6.6            | Uso de la memoria                  |
-| .1.3.6.1.4.1.6876.1.2.0              | Versión de VMware                    |
+| .1.3.6.1.2.1.25.2.3.1.6.6 | Uso de memoria |
+| .1.3.6.1.4.1.6876.1.2.0 | Versión de VMware |
 
-### OID Synology
+### OID de Synology
 
-| OID                                  | Datos                              |
+| OID | Datos |
 |--------------------------------------|--------------------------------------|
-| .1.3.6.1.4.1.6574.1.5.1.0            | Modelo                               |
-| .1.3.6.1.4.1.6574.1.5.3.0            | Versión DSM                          |
-| .1.3.6.1.4.1.6574.1.1.0              | Estado del sistema                       |
-| .1.3.6.1.4.1.6574.3.1.1.2.0          | Muestra el estado RAID               |
-| .1.3.6.1.4.1.6574.1.4.2.0            | Ventilador de la CPU                              |
-| .1.3.6.1.4.1.6574.1.4.1.0            | Sistema de ventilador                          |
-| .1.3.6.1.4.1.2021.11.9.0             | Carga de la CPU                           |
-| .1.3.6.1.4.1.6574.1.2.0              | Temperatura del sistema                         |
-| .1.3.6.1.4.1.6574.2.1.1.5.X          | Estado del disco X (comienza en 0)    |
-| .1.3.6.1.4.1.6574.2.1.1.6.X          | Temperatura de disco X (comienza en 0)                                   |
-| .1.3.6.1.4.1.6574.3.1.1.2.X          | Estado de la incursión X (comienza en 0)      |
-| .1.3.6.1.4.1.6574.6.1.1.3.1          | Número de usuarios conectados en CIFS                                 |
-| .1.3.6.1.4.1.6574.6.1.1.3.2          | Número de usuarios registrados en AFP |
-| .1.3.6.1.4.1.6574.6.1.1.3.3          | Número de usuarios registrados en NFS |
-| .1.3.6.1.4.1.6574.6.1.1.3.4          | Número de usuarios conectados a través de FTP |
-| .1.3.6.1.4.1.6574.6.1.1.3.5          | Número de usuarios conectados en SFTP                                 |
-| .1.3.6.1.4.1.6574.6.1.1.3.6          | Número de usuarios registrados en HTTP / HTTPS                           |
-| .1.3.6.1.4.1.6574.6.1.1.3.7          | Número de usuarios conectados en TELNET                               |
-| .1.3.6.1.4.1.6574.6.1.1.3.8          | Número de usuarios registrados en SSH |
-| .1.3.6.1.4.1.6574.6.1.1.3.9          | Número de usuarios conectados OTROS                                |
+| .1.3.6.1.4.1.6574.1.5.1.0 | Modelo |
+| .1.3.6.1.4.1.6574.1.5.3.0 | Versión DSM |
+| .1.3.6.1.4.1.6574.1.1.0 | Estado del sistema |
+| .1.3.6.1.4.1.6574.3.1.1.2.0 | Muestra el estado del RAID |
+| .1.3.6.1.4.1.6574.1.4.2.0 | Ventilador de la CPU |
+| .1.3.6.1.4.1.6574.1.4.1.0 | Ventilador del sistema |
+| .1.3.6.1.4.1.2021.11.9.0 | Carga de la CPU |
+| .1.3.6.1.4.1.6574.1.2.0 | Temperatura del sistema |
+| .1.3.6.1.4.1.6574.2.1.1.5.X | Estado del disco X (empieza por 0)    |
+| .1.3.6.1.4.1.6574.2.1.1.6.X | Temperatura del disco X (empieza en 0) |
+| .1.3.6.1.4.1.6574.3.1.1.2.X | Estado del RAID X (empieza por 0) |
+| .1.3.6.1.4.1.6574.6.1.1.3.1 | Número de usuario conectado a CIFS |
+| .1.3.6.1.4.1.6574.6.1.1.3.2 | Número de usuario conectado a AFP |
+| .1.3.6.1.4.1.6574.6.1.1.3.3 | Número de usuario conectado a NFS |
+| .1.3.6.1.4.1.6574.6.1.1.3.4 | Número de usuario conectado por FTP |
+| .1.3.6.1.4.1.6574.6.1.1.3.5 | Número de usuario conectado por SFTP |
+| .1.3.6.1.4.1.6574.6.1.1.3.6 | Número de usuario conectado mediante HTTP/HTTPS |
+| .1.3.6.1.4.1.6574.6.1.1.3.7 | Número de usuario conectado a TELNET |
+| .1.3.6.1.4.1.6574.6.1.1.3.8 | Número de usuario conectado por SSH |
+| .1.3.6.1.4.1.6574.6.1.1.3.9 | Número de usuario conectado en OTHER |
 
-### OID Synology UPS
+### OID de los SAI de Synology
 
-| OID                                  | Datos                              |
+| OID | Datos |
 |--------------------------------------|--------------------------------------|
-| .1.3.6.1.4.1.6574.4.1.1.0            | Modelo                               |
-| .1.3.6.1.4.1.6574.4.2.1.0            | Estado                               |
-| .1.3.6.1.4.1.6574.4.2.12.1.0         | Carga                               |
-| .1.3.6.1.4.1.6574.4.3.1.1.0          | Estado de la batería                        |
-| .1.3.6.1.4.1.6574.4.3.6.1.0          | Autonomía                            |
+| .1.3.6.1.4.1.6574.4.1.1.0 | Modelo |
+| .1.3.6.1.4.1.6574.4.2.1.0 | Estado |
+| .1.3.6.1.4.1.6574.4.2.12.1.0 | Carga |
+| .1.3.6.1.4.1.6574.4.3.1.1.0 | Estado de la batería |
+| .1.3.6.1.4.1.6574.4.3.6.1.0 | Autonomía |
 
 ### OID calculados por el complemento
 
-| OID                                  | Datos                              |
+| OID | Datos |
 |--------------------------------------|--------------------------------------|
-| sysuptime                            | Tiempo de actividad del sistema formateado            |
-| memoria utilizada                           | Uso de memoria real       |
-| cpuused                              | Uso promedio de CPU bajo VMware                               |
-| vmwarerunvm                          | Número de máquinas virtuales iniciadas en vmware     |
-| diskused::X                          | Velocidad de llenado del disco X      |
-| networkin::X                         | Interfaz de salida promedio X rendimiento                               |
-| networkout::X                        | Flujo promedio de la interfaz de entrada X                               |
-| runprocess::X                        | Da el número de procesos X que se están ejecutando                               |
+| sysuptime | Tiempo de actividad del sistema formateado |
+| memoryused | Uso real de la memoria |
+| cpuused | Uso medio de la CPU en VMware |
+| vmwarerunvm | Número de máquinas virtuales iniciadas en VMware     |
+| diskused::X | Porcentaje de uso del disco X |
+| networkin::X | Velocidad media de salida de la interfaz X |
+| networkout::X | Velocidad media de entrada de la interfaz X |
+| runprocess::X | Indica el número de procesos X que se están ejecutando |
 
 Ping
 ----
 
-Para ping hay 2 comandos posibles :
+Para el ping hay dos comandos posibles:
 
-| Comando                             | Datos                              |
+| Control | Datos |
 |--------------------------------------|--------------------------------------|
-| de ping                                 | Resultado de ping                     |
-| latencia                              | prueba de latencia                      |
+| ping | Resultado del ping |
+| latencia | prueba de latencia |
 
 CLI
 ---
 
-Aquí puede usar todos los comandos bash o comandos creados previamente por el complemento :
+Aquí puedes utilizar cualquier comando de Bash o los comandos predefinidos por el complemento:
 
-| Comando                             | Datos                              |
+| Control | Datos |
 |--------------------------------------|--------------------------------------|
-| cpufreq                              | Frecuencia de la CPU                        |
-| cputemp                              | Temperatura de la CPU                      |
-| uso de CPU                             | Uso de CPU en%                 |
-| memuse                               | % de memoria utilizada                 |
-| intercambiar                                 | % de intercambio utilizado                    |
-| loadavg15                            | Carga más de 15 minutos                     |
-| tiempo de actividad                               | Tiempo de actividad de la máquina                 |
-| hdduse::\#mount\#                    | % de uso del punto de montaje *montar*                              |
+| cpufreq | Frecuencia de la CPU |
+| cputemp | Temperatura de la CPU |
+| cpuusage | Uso de la CPU en % |
+| memuse | % de memoria utilizada |
+| swap | % de swap utilizado |
+| loadavg15 | Carga media en 15 minutos |
+| tiempo de actividad | Tiempo de actividad de la máquina |
+| hdduse::\#mount\# | % de uso del punto de montaje *mount* |
 
 URL
 ---
 
-| Comando                             | Datos                              |
+| Control | Datos |
 |--------------------------------------|--------------------------------------|
-| access::\#url\#::\#username\#::\#password\# | Probar el acceso a una URL con *URL* : URL à tester (ex <http://www.google.fr>), *Nombre de usuario*: nombre de usuario (si es necesario),*Contraseña* : contraseña de usuario (puede estar vacía)       |
+| acceso::\#url\#::\#nombre de usuario\#::\#contraseña\# | Prueba el acceso a una URL con *url*: URL que se va a probar (p. ej. <http://www.google.fr>), *username*: nombre de usuario (si es necesario), *password*: contraseña del usuario (puede dejarse en blanco) |

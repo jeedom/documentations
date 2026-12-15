@@ -1,42 +1,42 @@
-# Registro de cambios de monitoreo
+# Supervisión del registro de cambios
 
->**Importante**
+>**IMPORTANTE**
 >
->Como recordatorio si no hay información sobre la actualización, significa que solo se refiere a la actualización de documentación, traducción o texto
+>Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
-# 
+# 05/11/2025
 
-- 
+- Corrección de dependencias
 
 # 08/01/2024
 
-- Preparándose para el apuro 4.4
-- Capacidad para configurar el puerto SSH
-- Se agregó una herramienta para navegar por el árbol snmp
+- Preparación para Jeedom 4.4
+- Posibilidad de configurar el puerto SSH
+- Se ha añadido una herramienta para navegar por el árbol SNMP
 
-# 07/06/2018
+# 06/07/2018
 
-- Corrección de un error en el intercambio
+- Corrección de un error en el swap
 
-# 07/03/2018
+# 03/07/2018
 
-- Corrección de un error en el comando ping
+- Se ha corregido un error en el comando ping
 
 #22/04/2018
 
-- Corrección de un error en la memoria utilizada en SNMP
+- Se ha corregido un error relacionado con el uso de memoria en SNMP
 
-# 04/15/2018
+# 15/04/2018
 
-- Corrección de un error al actualizar valores
+- Se ha corregido un error en la actualización de los valores
 
 # 11/04/2018
 
-- Se corrigió un problema de dependencia
+- Se ha corregido un problema relacionado con las dependencias
 
 # 09/04/2018
 
-- Se corrigió un problema de dependencia
+- Se ha corregido un problema relacionado con las dependencias
 
 # 03/04/2018
 

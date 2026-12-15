@@ -1,44 +1,44 @@
-# Changelog-Überwachung
+# Änderungsprotokoll-Überwachung
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 
+# 05/11/2025
 
-- 
+- Korrektur der Abhängigkeiten
 
-# 01.08.2024
+# 08/01/2024
 
 - Vorbereitung auf Jeedom 4.4
-- Möglichkeit zur Konfiguration des SSH-Ports
-- Tool zum Durchsuchen des SNMP-Baums hinzugefügt
+- Möglichkeit, den SSH-Port zu konfigurieren
+- Hinzufügen eines Tools zum Durchsuchen des SNMP-Baums
 
-# 07/06/2018
+# 06/07/2018
 
-- Korrektur eines Fehlers beim Tausch
+- Behebung eines Fehlers im Swap-Bereich
 
-# 07/03/2018
+# 03/07/2018
 
-- Korrektur eines Fehlers im Ping-Befehl
+- Behebung eines Fehlers beim Ping-Befehl
 
-#22.04.2008
+#22/04/2018
 
-- Korrektur eines Fehlers im in SNMP verwendeten Speicher
+- Behebung eines Fehlers bezüglich des Speicherverbrauchs bei SNMP
 
-# 2018.04.15
+# 15/04/2018
 
-- Behebung eines Fehlers beim Aktualisieren von Werten
+- Behebung eines Fehlers bei der Aktualisierung der Werte
 
-# 04/11/2018
+# 11/04/2018
 
-- Ein Abhängigkeitsproblem wurde behoben
+- Behebung eines Problems mit den Abhängigkeiten
 
-# 04/09/2018
+# 09/04/2018
 
-- Ein Abhängigkeitsproblem wurde behoben
+- Behebung eines Problems mit den Abhängigkeiten
 
-# 2018.03.04
+# 03/04/2018
 
 - Stabile Version
 
