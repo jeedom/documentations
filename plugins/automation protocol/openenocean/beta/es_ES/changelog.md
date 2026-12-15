@@ -1,36 +1,36 @@
-# Registro de cambios EnOcean
+# Registro de cambios de EnOcean
 
->**Importante**
+>**IMPORTANTE**
 >
->Como recordatorio si no hay información sobre la actualización, significa que solo se refiere a la actualización de documentación, traducción o texto
+>Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
-# 
+# 17/03/2026
 
--  *(.)*
+- Configuración automática del complemento en los dispositivos oficiales *(Jeedom 4.5.3 mini)*
 
 # 02/12/2025
 
-- Correction des inclusions de modules
+- Corrección de la inclusión de módulos
 
 # 26/03/2025
 
-- Correction d'un soucis avec Debian 12
+- Solución de un problema con Debian 12
 
 # 01/01/2025
 
-- Reparar una pérdida de memoria en el demonio
+- Corregir una fuga de memoria en el demonio
 - Compatibilidad del demonio con Debian 12
 - Correcciones menores
-- Jeedom 4.Se requieren 4 o más
+- Se requiere Jeedom 4.4 o superior
 - Se requiere Debian 11 o superior
 
 # 20/11/2020
 
 - Mejora del perfil MAS Ventilairsec
 - Optimizaciones generales
-- Adición de muchos perfiles
-- Nueva presentación de la lista de objetos
-- Adición de la etiqueta "compatibilidad V4"
+- Se han añadido numerosos perfiles
+- Nuevo diseño de la lista de objetos
+- Se ha añadido la etiqueta «Compatibilidad con la versión 4»
 
 # 02/04/2020
 
@@ -38,28 +38,28 @@ Mejora del perfil MAS Ventilairsec
 
 # 21/01/2020
 
-Código para poder administrar futuros marcos tipo MSC
-Cuadro integrado MSC Ventilairsec
-Mejora de ciertos conflictos de trama
+Código para poder gestionar futuras tramas de tipo MSC
+Sistema integrado MSC Ventilairsec
+Mejora de ciertos conflictos de tramas
 
 # 27/05/2019
 
-Corrección de errores en el perfil PM25
-Página del equipo compatible con Changemetn Jeedom V4
+Corrección de un error en el perfil PM25
+Página de cambios en equipos compatibles con Jeedom V4
 
 # 28/02/2019
 
-Adición de muchas confs (botón suave, avidsen, etc.cc)
-Implementación de un inicio de gestión remota
-Envío de pedidos simultáneos mejorado
-Mejora del envío de pedidos con gestión repetida
+Se han añadido numerosas configuraciones (botones programables, Avidsen, etc.)
+Puesta en marcha de un sistema básico de gestión remota
+Mejora del envío simultáneo de pedidos
+Mejora del envío de pedidos con gestión de repeticiones
 
-- Corrección de un error si el nivel de registro es ninguno
+- Se ha corregido un error que se producía cuando el nivel de registro estaba configurado en «ninguno».
 
-# 07/06/2018
+# 06/07/2018
 
-Agregar modo push para RPS
+Incorporación del modo pulsador para RPS
 
 # 26/06/2018
 
-Adición de varias configuraciones para la gama avidsen
+Se han añadido varias configuraciones para la gama Avidsen

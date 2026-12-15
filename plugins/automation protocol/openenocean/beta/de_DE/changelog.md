@@ -1,65 +1,65 @@
-# Changelog EnOcean
+# Änderungsprotokoll EnOcean
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 
+# 17/03/2026
 
--  *(.)*
+- Automatische Konfiguration des Plugins auf den offiziellen Boxen *(Jeedom 4.5.3 mini)*
 
 # 02/12/2025
 
-- Correction des inclusions de modules
+- Korrektur der Modul-Einbindungen
 
 # 26/03/2025
 
-- Correction d'un soucis avec Debian 12
+- Behebung eines Problems mit Debian 12
 
-# 01.01.2025
+# 01/01/2025
 
-- Beheben Sie einen Speicherverlust im Daemon
-- Daemon-Kompatibilität mit Debian 12
+- Behebung eines Speicherlecks im Daemon
+- Kompatibilität des Daemons mit Debian 12
 - Kleinere Korrekturen
-- Jeedom 4.4 oder mehr erforderlich
+- Jeedom 4.4 oder höher erforderlich
 - Debian 11 oder höher erforderlich
 
 # 20/11/2020
 
 - Verbesserung des MAS Ventilairsec-Profils
 - Allgemeine Optimierungen
-- Hinzufügen vieler Profile
-- Neue Darstellung der Objektliste
-- Hinzufügung des Tags "V4-Kompatibilität"
+- Zahlreiche Profile hinzugefügt
+- Neue Darstellung der Liste der Objekte
+- Hinzufügen des Tags „V4-Kompatibilität“
 
-# 04/02/2020
+# 02/04/2020
 
 Verbesserung des MAS Ventilairsec-Profils
 
-# 21.01.2020
+# 21/01/2020
 
-Code, um zukünftige Frames vom Typ MSC verwalten zu können
-Integrierter MSC Ventilairsec-Rahmen
-Verbesserung bestimmter Rahmenkonflikte
+Code zur Verwaltung zukünftiger MSC-Frames
+Integriertes MSC-Ventilairsec-Raster
+Behebung bestimmter Frame-Konflikte
 
-# 27.05.2019
+# 27/05/2019
 
-Fehlerkorrektur am PM25-Profil
-Changemetn-konforme Ausrüstungsseite Jeedom V4
+Fehlerbehebung beim PM25-Profil
+Seite „Jeedom V4-kompatible Geräte“ aktualisiert
 
-# 28.02.2019
+# 28/02/2019
 
-Hinzufügung vieler Confs (Soft Button, Avidsen Etccc)
-Implementierung eines Remote-Management-Starts
-Verbessertes gleichzeitiges Senden von Bestellungen
-Verbesserung des Auftragsversands durch Wiederholungsverwaltung
+Hinzufügen zahlreicher Konfigurationen (Soft-Button, Avidsen usw.)
+Einrichtung einer ersten Fernverwaltung
+Verbesserung der gleichzeitigen Befehlsübertragung
+Verbesserung der Bestellübermittlung mit Wiederholungsfunktion
 
-- Korrektur eines Fehlers, wenn die Protokollstufe keine ist
+- Behebung eines Fehlers, wenn die Protokollierungsstufe auf „Keine“ gesetzt ist
 
-# 07/06/2018
+# 06/07/2018
 
-Push-Modus für RPS hinzufügen
+Erweiterung um Tasterbetrieb für RPS
 
-# 26.06.2008
+# 26/06/2018
 
-Hinzufügen mehrerer Konfigurationen für den Avidsen-Bereich
+Hinzufügen mehrerer Konfigurationen für die Avidsen-Produktreihe

@@ -1,70 +1,70 @@
-# Open Enocean plugin
+# Open Enocean Plugin
 
-This plugin is a plugin allowing Enocean compatibility
+This plugin enables Enocean compatibility
 
-# Configuration
+# Setup
 
-## Plugin configuration
+## Plugin Configuration
 
 > **Tip**
 >
-> In order to use the plugin, you must download, install and activate it like any Jeedom plugin.
+> To use the plugin, you must download, install, and activate it just like any other Jeedom plugin.
 
 > **Important**
 >
-> The most important thing here is to select your USB Controller (you can choose Auto it will work for the Enocean USB300 key). For any other model it is better to choose it from the list :
+> The most important thing here is to select your USB controller (you can choose “Auto,” which will work for the Enocean USB300 dongle). For any other model, it’s best to select it from the list:
 
--   USB300 : EnOcean\_GmbH EnOean\_USB\_300\_DB
--   USB310 : FTDI FT232R\_USB\_UART
--   Jeedom Smart : ttyS1
+-   USB300: EnOcean GmbH EnOcean USB 300 DB
+-   USB310: FTDI FT232R_USB_UART
+-   Jeedom Smart: ttyS1
 
-The other option available on this page is : **Automatically delete excluded devices**. This removes Jeedom equipment when it is excluded.
+The other option available on this page is: **Automatically remove excluded devices**. This option allows you to remove devices from Jeedom when they are excluded.
 
-You can also check the status of dependencies and relaunch them. In case of problems with the plugin always relaunch the dependencies even if OK when in doubt.
+You can also check the status of the dependencies and restart them. If you encounter any issues with the plugin, always restart the dependencies—even if they show as OK—just to be safe.
 
-## Compatibilité
+## Compatibility
 
-You can find [here](https://compatibility.jeedom.com/index.php?v=d&p=home&plugin=openenocean) the list of modules compatible with the plugin
+You can find [here](https://compatibility.jeedom.com/index.php?v=d&p=home&plugin=openenocean) List of modules compatible with the plugin
 
 # The plugin
 
-Go to the plugins / protocol menu to find the plugin.
+Go to the Plugins/Protocol menu to find the plugin.
 
-On this page you can see the modules already included.
+On this page, you can see the modules that are already included.
 
-On the upper part of this page you have several buttons (visible depending on whether you are in expert mode or not)
+At the top of this page, you'll see several buttons (visible depending on whether you're in expert mode or not)
 
--   Add button : Allows you to add certain modules that have no notions of pairing or that require sending commands from Jeedom
--   Inclusion button : This button allows to put Jeedom in Inclusion (several modes, only the first is available at the moment)
--   Exclusion button : This button allows to put Jeedom in Exclusion
--   Configuation button : This button opens the plugin configuration window
--   Health button : This button allows you to have a Health overview of all your modules
+-   Add Button: Allows you to add certain modules that do not require pairing or that require commands to be sent from Jeedom
+-   Inclusion Button: This button allows you to put Jeedom into Inclusion mode (several modes are available; only the first one is currently supported)
+-   Exclusion Button: This button allows you to put Jeedom into Exclusion mode
+-   Configuration Button: This button opens the plugin's configuration window
+-   Health Button: This button provides a Health overview of all your modules
 
-# Equipement
+# Equipment
 
-When you click on one of your modules, you arrive on the configuration page of that module :
+When you click on one of your modules, you'll be taken to its configuration page:
 
--   Give a name to the module
--   Activate / make it visible or not
--   Choose your parent object
--   Assign a category
--   Define a communication monitoring delay for certain modules
+-   Name the module
+-   Enable it/make it visible or not
+-   Selecting a Parent Object
+-   Assign a category to it
+-   Set a communication monitoring timeout for certain modules
 -   Post a comment
 
-On the right side you will find :
+On the right-hand side, you'll find:
 
--   The profile of the equipment (generally auto detected if the module allows it)
--   Choose a model if for this profile several models are available
--   See the visual
+-   Device profile (usually detected automatically if the module supports it)
+-   Select a model if multiple models are available for this profile
+-   View the image
 
 # Equipment with configuration
 
-For some modules it is possible to have a configure button, by clicking on it you will arrive on a page allowing to configure it
+For some modules, there may be a "Configure" button; clicking it will take you to a page where you can configure it.
 
 > **Important**
 >
-> Here you just have to choose all the options and click on apply. (Be careful : there all the parameters are sent, so validate the whole)
+> Here, simply select all the options and click "Apply." (Note: All settings will be sent, so be sure to confirm everything.)
 
-# Compatibility list
+# Compatibility List
 
-You will find [here](https://compatibility.jeedom.com/index.php?v=d&p=home&search=&plugin=openenocean) a compatibility list of modules with their inclusion procedure if they are specific.
+You'll find [here](https://compatibility.jeedom.com/index.php?v=d&p=home&search=&plugin=openenocean) A list of compatible modules, along with their inclusion procedures if any are specific.
