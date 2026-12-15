@@ -146,6 +146,27 @@ So konfigurieren Sie die Funktion beim Öffnen des Fensters:
 >
 > Es ist möglich, mehrere Öffnungen zu definieren. Dies ist erforderlich, wenn der Thermostat einen Bereich steuert, der aus mehreren Räumen besteht.
 
+## Anwesenheit: Temperatur senken, wenn der Raum leer ist
+
+Über die Registerkarte **Anwesenheit** können Sie den Thermostat in den Abwesenheitsmodus versetzen, wenn niemand mehr im Raum erkannt wird, und bei Ihrer Rückkehr automatisch in den vorherigen Modus zurückkehren.
+
+-   Fügen Sie mit der Schaltfläche einen oder mehrere Sensoren hinzu `Ajouter un détecteur de présence` (binäre Info-Steuerung, Wert 1 bei Anwesenheit; bitte ankreuzen `Inverser` (wenn Ihr Sensor bei Anwesenheit den Wert 0 anzeigt)
+-   Wählen Sie das `Mode en cas d'absence` (einer der Betriebsmodi des Thermostats oder `Off`) und die Bearbeitungszeit `Après une absence de (min.)` : Der Raum muss seit diesem Zeitpunkt leer sein, damit der Modus aktiviert wird
+-   Wählen Sie das `Mode au retour` : Standardmäßig `Mode précédent`, die die Wiederherstellung des vor der Abwesenheit aktiven Modus (oder des manuell eingestellten Sollwerts) vornimmt, sowie die Verzögerungszeit `Après une présence de (min.)`
+-   Klicken Sie auf die Schaltfläche *Speichern*
+
+Ein Raum gilt als leer, wenn **alle** Sensoren keine Anwesenheit melden, und als belegt, sobald auch nur ein Sensor eine Anwesenheit feststellt. Die Zeitabstände werden jede Minute überprüft.
+
+> **TIPP**
+>
+> Bei einem Bewegungsmelder, der kurz nach jeder Bewegung wieder auf 0 zurücksetzt, sollten Sie eine ausreichende Abwesenheitszeit einstellen (z. B. 30 Minuten), damit der Modus nicht wechselt, sobald Sie stillstehen.
+
+Einige Regeln:
+
+-   ohne `Mode en cas d'absence`, die Anwesenheitserkennung ist deaktiviert
+-   Es passiert nichts, solange der Thermostat auf „Ein“ steht `Off`, verriegelt oder durch eine Öffnung gesichert: Der Abwesenheitsmodus wird aktiviert, sobald dies nicht mehr der Fall ist, sofern der Raum weiterhin leer ist
+-   Wenn der Modus während der Abwesenheit geändert wird (manuell, über ein Szenario oder über den Kalender), bleibt diese Änderung bei der Rückkehr erhalten
+
 ## Vorhersage eines verschlechterten Modus dank Fehlermanagement
 
 Störungen können entweder von den Temperaturfühlern oder von der Heizungssteuerung herrühren. Der Thermostat kann einen Fehler erkennen, wenn die Temperatur über einen längeren Zeitraum vom Sollwert abweicht.

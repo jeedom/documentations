@@ -9,6 +9,8 @@
 - Smartstart: Das Neuprogrammieren des Smartstart eines Thermostats löscht nun nicht mehr den Smartstart von Thermostaten, deren Kennung mit derselben Ziffer beginnt (z. B. 5 und 50).
 - Smartstart: Die Leistung wird beim Auslösen neu berechnet; die Vorregelung wird aufgehoben, wenn sie unter die minimale Zyklusdauer gefallen ist.
 - Möglichkeit, einen Thermostat zu duplizieren; die Lernzähler der Kopie werden zurückgesetzt (die Koeffizienten bleiben erhalten)
+- Neuer Reiter **Anwesenheit**: Umschaltung in den Abwesenheitsmodus, wenn über einen einstellbaren Zeitraum hinweg kein Sensor mehr eine Anwesenheit meldet, und anschließende Rückkehr in den vorherigen Modus (oder in einen ausgewählten Modus), sobald wieder eine Anwesenheit erkannt wird
+- Die Überwachung der Öffnungen wird deaktiviert, wenn alle Öffnungen gelöscht sind
 
 # 11/12/2026
 

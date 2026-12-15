@@ -9,6 +9,8 @@
 - Smartstart: al reprogramar el Smartstart de un termostato, ya no se borra el de los termostatos cuyo identificador empiece por el mismo número (p. ej., 5 y 50).
 - Smartstart: la potencia se recalcula en el momento de la activación; la anticipación se anula si ha pasado a ser inferior a la duración mínima del ciclo.
 - Posibilidad de duplicar un termostato; los contadores de aprendizaje de la copia se ponen a cero (se conservan los coeficientes)
+- Nueva pestaña **Presencia**: cambio a un modo de ausencia cuando ningún detector indica presencia durante un tiempo configurable, y vuelta al modo anterior (o a un modo seleccionado) cuando se vuelve a detectar presencia
+- La supervisión de las aberturas se desactiva cuando se eliminan todas las aberturas
 
 # 11/12/2026
 

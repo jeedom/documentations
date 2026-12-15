@@ -9,6 +9,8 @@
 - Smartstart : la reprogrammation du smartstart d'un thermostat ne supprime plus celui des thermostats dont l'identifiant commence par le même nombre (ex. 5 et 50)
 - Smartstart : la puissance est recalculée au moment du déclenchement, l'anticipation est annulée si elle est devenue inférieure à la durée minimale de cycle
 - Possibilité de dupliquer un thermostat ; les compteurs d'apprentissage de la copie sont remis à zéro (les coefficients sont conservés)
+- Nouvel onglet **Présence** : passage dans un mode d'absence quand plus aucun détecteur n'indique de présence depuis un délai réglable, puis retour au mode précédent (ou à un mode choisi) quand une présence est de nouveau détectée
+- La surveillance des ouvertures est désactivée quand toutes les ouvertures sont supprimées
 
 # 11/12/2026
 

@@ -146,6 +146,27 @@ To configure the operation when the window opens:
 >
 > You can define multiple openings; this is necessary when the thermostat controls a zone consisting of multiple rooms.
 
+## Occupancy: Lower the temperature when the room is empty
+
+The **Away** tab lets you set the thermostat to away mode when no one is detected in the room, and then automatically return to the previous mode when you come back.
+
+-   Add one or more sensors using the button `Ajouter un détecteur de présence` (binary command signal; set to 1 when present; check the box `Inverser` (if your sensor reads 0 when someone is present)
+-   Choose the `Mode en cas d'absence` (one of the thermostat's modes, or `Off`) and the timeframe `Après une absence de (min.)` : The room must have been empty for this amount of time for the mode to take effect
+-   Choose the `Mode au retour` : by default `Mode précédent`, which restores the mode (or the manually set point) that was active before the user left, and the delay `Après une présence de (min.)`
+-   Click the *Save* button
+
+A room is considered empty when **all** sensors indicate that no one is present, and occupied as soon as even one sensor detects a presence. The status is checked every minute.
+
+> **TIP**
+>
+> With a motion detector that resets to 0 shortly after each movement, set a sufficiently long absence delay (for example, 30 minutes) so that the mode doesn’t change as soon as you stop moving.
+
+A few rules:
+
+-   without `Mode en cas d'absence`, presence detection is disabled
+-   Nothing happens as long as the thermostat is on `Off`, locked or held open: Away mode is activated as soon as this is no longer the case, if the room is still empty
+-   If the mode is changed while you are away (manually, via a scenario, or via the schedule), this change is retained when you return
+
 ## Predict a degraded mode thanks to failure management
 
 Failures can originate either from the temperature sensors or from the heating command system. The thermostat may detect a fault if the temperature deviates from the setpoint for an extended period.

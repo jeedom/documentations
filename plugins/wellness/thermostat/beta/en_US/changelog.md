@@ -9,6 +9,8 @@
 - Smartstart: Reprogramming a thermostat's Smartstart no longer deletes the Smartstart settings for thermostats whose IDs begin with the same number (e.g., 5 and 50)
 - Smartstart: Power is recalculated at the time of activation; the advance is canceled if it has fallen below the minimum cycle time.
 - Option to duplicate a thermostat; the copy learning counters are reset (the coefficients are retained)
+- New **Presence** tab: Switches to an "away" mode when no sensors have detected a presence for a configurable period of time, then returns to the previous mode (or a selected mode) when a presence is detected again
+- Opening monitoring is disabled when all openings are removed
 
 # 11/12/2026
 

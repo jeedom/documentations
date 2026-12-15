@@ -146,6 +146,27 @@ Pour configurer le fonctionnement à l’ouverture de la fenêtre :
 >
 > Il est possible de définir plusieurs ouvertures, ceci est nécessaire lorsque le thermostat contrôle une zone composée de plusieurs pièces.
 
+## La présence : baisser la température quand la pièce est vide
+
+L’onglet **Présence** permet de passer le thermostat dans un mode d’absence quand plus personne n’est détecté dans la pièce, puis de revenir automatiquement au mode précédent au retour.
+
+-   ajoutez un ou plusieurs détecteurs avec le bouton `Ajouter un détecteur de présence` (commande info binaire, à 1 en cas de présence ; cochez `Inverser` si votre détecteur vaut 0 en cas de présence)
+-   choisissez le `Mode en cas d'absence` (un des modes du thermostat, ou `Off`) et le délai `Après une absence de (min.)` : la pièce doit être vide depuis ce délai pour que le mode soit appliqué
+-   choisissez le `Mode au retour` : par défaut `Mode précédent`, qui restaure le mode (ou la consigne réglée à la main) actif avant l’absence, et le délai `Après une présence de (min.)`
+-   cliquez sur le bouton *Sauvegarder*
+
+La pièce est considérée vide quand **tous** les détecteurs indiquent une absence, et occupée dès qu’un seul détecte une présence. Les délais sont vérifiés chaque minute.
+
+> **ASTUCE**
+>
+> Avec un détecteur de mouvement, qui repasse à 0 peu après chaque mouvement, réglez un délai d’absence suffisant (par exemple 30 minutes) pour ne pas changer de mode dès que vous restez immobile.
+
+Quelques règles :
+
+-   sans `Mode en cas d'absence`, la détection de présence est désactivée
+-   rien n’est fait tant que le thermostat est sur `Off`, verrouillé ou suspendu par une ouverture : le mode d’absence est appliqué dès que ce n’est plus le cas, si la pièce est toujours vide
+-   si le mode est changé pendant l’absence (à la main, par un scénario ou par l’agenda), ce changement est conservé au retour
+
 ## Prévoir un mode dégradé grâce à la gestion des défaillances
 
 Les défaillances peuvent provenir soit des sondes de température, soit de la commande de chauffage. Le thermostat peut détecter un défaut lors d’un écart prolongé de la température avec la consigne.

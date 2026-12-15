@@ -146,6 +146,27 @@ Para configurar el funcionamiento al abrir la ventana:
 >
 > Es posible definir varias aberturas; esto es necesario cuando el termostato controla una zona compuesta por varias estancias.
 
+## Presencia: bajar la temperatura cuando la habitación está vacía
+
+La pestaña **Presencia** permite poner el termostato en modo «ausencia» cuando ya no se detecta a nadie en la habitación y, posteriormente, volver automáticamente al modo anterior al regresar.
+
+-   Añade uno o varios detectores con el botón `Ajouter un détecteur de présence` (comando de información binaria, 1 si hay presencia; marca la casilla `Inverser` (si tu detector marca 0 en caso de presencia)
+-   elige el `Mode en cas d'absence` (uno de los modos del termostato, o `Off`) y el plazo `Après une absence de (min.)` : la habitación debe estar vacía desde ese momento para que se active el modo
+-   elige el `Mode au retour` : por defecto `Mode précédent`, que restablece el modo (o el valor ajustado manualmente) activo antes de la ausencia, y el tiempo de espera `Après une présence de (min.)`
+-   haz clic en el botón *Guardar*
+
+La habitación se considera vacía cuando **todos** los sensores indican ausencia, y ocupada en cuanto uno solo detecta presencia. Los estados se comprueban cada minuto.
+
+> **CONSEJO**
+>
+> Con un detector de movimiento, que vuelve a ponerse a 0 poco después de cada movimiento, configura un tiempo de ausencia suficiente (por ejemplo, 30 minutos) para que no cambie de modo en cuanto te quedes quieto.
+
+Algunas normas:
+
+-   sin `Mode en cas d'absence`, la detección de presencia está desactivada
+-   no pasa nada mientras el termostato esté encendido `Off`, bloqueada o suspendida por una apertura: el modo de ausencia se activa en cuanto deja de serlo, si la habitación sigue vacía
+-   si se cambia el modo durante la ausencia (manualmente, mediante un escenario o a través del calendario), este cambio se mantiene al regresar
+
 ## Predecir un modo degradado gracias a la gestión de fallos
 
 Las averías pueden deberse a los sensores de temperatura o al sistema de control de la calefacción. El termostato puede detectar un fallo cuando se produce una desviación prolongada de la temperatura respecto al valor de consigna.
