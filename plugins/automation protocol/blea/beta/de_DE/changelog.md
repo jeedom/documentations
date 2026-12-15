@@ -1,138 +1,150 @@
-# Changelog Bluetooth Werbung
+# Änderungsprotokoll Bluetooth-Advertisement
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 
+# 14/12/2026
 
-- 
-- 
+- Neues Modell: Xiaomi LYWSD03MMC mit alternativer Firmware atc1441 oder pvvx (Messwerte im Advertising-Modus empfangen, ohne Bindkey)
+- Neues Modell: Triones RGB-LED-Streifen
+- Neues Modell: BeeWi BBW200 Temperatur-/Feuchtigkeitssensor (Otio)
+- Neues Modell: Rollladen Schneider Wiser Odace
 
-# 22.09.2024
+# 11/12/2026
 
-- Es wurde ein Problem beim Neustart des Daemons in der Nacht behoben, das möglicherweise nicht immer korrekt startete
+- Korrektur der Schaltfläche **Befehl hinzufügen** auf der Registerkarte „Befehle“
+- Korrektur des Akkustands der Batterie des Xiaomi LYWSD02
 
-# 09.02.2024
+# 23/05/2025
 
-- Ein Neustart des Daemons in der Nacht wurde hinzugefügt (um Speicherprobleme zu begrenzen))
+- Behebung des Speicherlecks unter Debian 11
+- Deaktivierung des automatischen Neustarts des Daemons in der Nacht
 
-# 29.06.2024
+# 22/09/2024
 
-- .
+- Behebung eines Problems beim nächtlichen Neustart des Daemons, der nicht immer korrekt neu gestartet wurde
 
-# 04/06/2021
+# 02/09/2024
 
-- Bluepy-Versionsprüfung entfernt
+- Einführung eines nächtlichen Neustarts des Daemons (um Speicherprobleme zu vermeiden)
+
+# 29/06/2024
+
+- Behebung eines Fehlers in der Ajax-Ausnahmefunktion.
+
+# 06/04/2021
+
+- Entfernung der Überprüfung der Bluepy-Version ;
 
 # 20/11/2020
 
 - Allgemeine Optimierungen
-- Neue Darstellung der Objektliste
-- Hinzufügung des Tags "V4-Kompatibilität"
+- Neue Darstellung der Liste der Objekte
+- Hinzufügen des Tags „V4-Kompatibilität“
 
-# 30.08.2019
+# 30/08/2019
 
-- Hinzufügung eines außergewöhnlichen Managements
+- Hinzufügen einer Ausnahmebehandlung
 
-# 22.08.2019
+# 22/08/2019
 
-- Zugabe von Tivoo Divoom
+- Hinzufügen des Divoom Tivoo
 - Kleinere Verbesserungen
 
-# 19.08.2019
+# 19/08/2019
 
-- Hinzufügen einer Nachricht, um zu überlegen, ob die API-Ebene in Jeedom geändert werden soll, wenn Sie Antennen verwenden
-- Hinzufügen einiger DIVOOM-Geräte (beachten Sie, dass für sie ein Neustart der Abhängigkeiten erforderlich ist). Ich füge es nicht in die Abhängigkeitssteuerung ein, da es sich nur um bestimmte Abhängigkeiten für sie handelt, sodass nicht jeder gezwungen werden muss, die Abhängigkeiten neu zu starten
-- Hinzufügen von Batteriestand auf Cleargrass
+- Hinweis: Denken Sie daran, die API-Stufe in Jeedom anzupassen, wenn Sie Antennen verwenden
+- Hinzufügen bestimmter DIVOOM-Geräte (Achtung: Hierfür ist ein Neustart der Abhängigkeiten erforderlich). Ich füge dies nicht in die Abhängigkeitsprüfung ein, da es sich lediglich um spezifische Abhängigkeiten für diese Geräte handelt; es ist daher nicht notwendig, alle Nutzer zu zwingen, die Abhängigkeiten neu zu starten.
+- Anzeige des Zustands der Batterie bei den Cleargrass-Modellen
 - Kleinere Verbesserungen
 
-# 30.07.2019
+# 30/07/2019
 
-- Korrektur eines Fehlers auf dem Dotti im Zusammenhang mit dem Übergang zu Python3
+- Behebung eines Fehlers im Dotti im Zusammenhang mit der Umstellung auf Python 3
 
-# 29.07.2019
+# 29/07/2019
 
-- Moll behoben
+- Kleinere Fehlerbehebungen
 - Trennung unbekannter Geräte auf der Geräteseite
-- Möglichkeit, alle unbekannten Geräte mit einem Klick zu löschen (nur diejenigen, die keinem Objekt zugewiesen sind)
-- Korrektur eines Fehlers im selektiven Scan "Unbekannt"
+- Möglichkeit, alle unbekannten Geräte mit einem Klick zu löschen (nur diejenigen, die keinem Objekt zugeordnet sind)
+- Behebung eines Fehlers beim selektiven Scan „Unbekannt“
 - Allgemeine Verbesserungen
 
-# 20.07.2019
+# 20/07/2019
 
-- Methodenänderung für den gesamten Playbulb-Bereich (nur ein Conf und Visuals) mehr Abhängigkeiten im Vergleich zu den verschiedenen Versionen (jetzt bei der Aufnahme stellen wir die Adressen der verschiedenen Methoden wieder her)
-- Zugabe von miscal V2 mit Gewicht und Impedanz (und einer ganzen Reihe berechneter Maße). Benutzerverwaltung für Berechnungen (in der erweiterten Konfigurationsschaltfläche)
-- Änderung von miscal V1 (es wird notwendig sein, die Benutzer neu zu erstellen), aber wir erhalten einige weitere Informationen
-- Für Glühbirnen empfehle ich die Wiedereinschaltung aller Geräte
-- Korrektur eines Fehlers im Netzwerkdiagramm im lokallosen Modus
-- Behebung eines Fehlers bei der Regeneration von Bestellungen auf Anfrage
-- Beim Einschluss werden die Sende- und Empfangsantennen automatisch von der Antenne ausgefüllt, die den Einschluss aktiviert hat
-- Änderung des Anwesenheitsbegriffs (keine Notwendigkeit für Wiederholung immer, keine Notwendigkeit für Rückkehrzustand und Rückkehrzustandszeit) jetzt ein Anwesenheitsbefehl durch Antenne und lokal und ein Anwesenheitsbefehl abhängig von den anderen
-- Eine jetzt mögliche Anpassung des Scanintervalls und der Anzahl der Scans oder eines Geräts ist nicht sichtbar, um es als nicht vorhanden zu deklarieren (Anwesenheit und insbesondere Abwesenheit der Verstärkungserkennung))
+- Änderung der Methode für die gesamte Playbulb-Produktreihe (eine einzige Konfiguration und Grafiken) – keine Abhängigkeiten mehr von den verschiedenen Versionen (jetzt werden beim Einbinden die Adressen der verschiedenen Methoden abgerufen)
+- Hinzufügung der V2-Skala mit Gewicht und Impedanz (sowie einer ganzen Reihe berechneter Messwerte). Benutzerverwaltung für die Berechnungen (über die Schaltfläche „Erweiterte Einstellungen“)
+- Änderung der Miscale V1 (die Benutzer müssen neu angelegt werden), aber man erhält einige zusätzliche Informationen
+- Für die Playbulbs empfehle ich, alle Geräte erneut einzubinden.
+- Behebung eines Fehlers im Netzwerkdiagramm im Offline-Modus
+- Behebung eines Fehlers bei der Regenerierung von Befehlen auf Anfrage
+- Beim Einbinden werden die Sende- und Empfangsantennen automatisch mit der Antenne belegt, über die das Einbinden erfolgte
+- Änderung des Präsenzkonzepts (keine ständige Wiederholung mehr erforderlich, kein „return state“ und keine „return state time“ mehr erforderlich); nun gibt es einen Präsenzbefehl pro Antenne und Raum sowie einen Präsenzbefehl, der von den anderen abhängt
+- Es ist nun möglich, das Scan-Intervall und die Anzahl der Scans einzustellen, bei denen ein Gerät nicht sichtbar ist, um es als abwesend zu melden (verbesserte Erkennung von An- und vor allem Abwesenheit)
 - Möglichkeit, alle Antennen mit einem Klick zu aktualisieren
 - Möglichkeit, alle Antennen mit einem Klick neu zu starten
-- Während eines Updates des Plugins werden die Antennen aktualisiert und neu gestartet (kann manchmal ausfallen)
-- Passiver Scan außer lernen (mit Erinnerung an die Jeedom conf zu wissen, wer wer ist)
-- Wechseln zu Python3
-- Persönliche Änderung von Bluepy mit besserer Fehlerbehandlung (möglicherweise mehr Blockierung auf Proxmow, VMware)
-- Hinzufügen eines Verbindungszeitlimits innerhalb von bluepy selbst, um zu verhindern, dass ein Verbindungsversuch wiederholt wird
-- Wenn sich der lokale Dämon im NOK-Status befindet, werden die lokalen Präsenzen auf 0 gesetzt
-- Wenn eine Antenne länger als eine Minute nicht kommuniziert hat, wird das Vorhandensein dieser Antenne auf 0 gesetzt
-- Hinzu kommt die Möglichkeit, neue Konfigurationen abzurufen, ohne das Plugin zu aktualisieren
+- Bei einem Update des Plugins werden die Antennen aktualisiert und neu gestartet (kann manchmal fehlschlagen)
+- Wechsel in den passiven Scan-Modus, außer beim Einlernen (mit Speicherung der Jeedom-Konfiguration, um zu erkennen, welches Gerät welches ist)
+- Umstellung auf Python 3
+- Benutzerdefinierte Anpassung von bluepy mit verbesserter Fehlerbehandlung (möglicherweise keine Abstürze mehr bei Proxmow und VMware)
+- Einführung eines Verbindungszeitlimits direkt in Bluepy, um zu verhindern, dass ein Verbindungsversuch endlos wiederholt wird
+- Wenn der Local-Daemon den Status „NOK“ hat, werden die lokalen Anwesenheiten auf 0 gesetzt
+- Wenn eine Antenne länger als eine Minute nicht kommuniziert hat, werden die Anwesenheitswerte dieser Antenne auf 0 gesetzt
+- Es wurde die Möglichkeit hinzugefügt, neue Konfigurationen abzurufen, ohne das Plugin zu aktualisieren
 - Hinzufügen eines passiven oder aktiven Modus für den Scan
-- Neuordnung der Ausrüstungsseite
-- Hinzufügen einer Reihe von Scanoptionen, um zu berücksichtigen, dass das Gerät nicht vorhanden ist (falls definiert, wird das globale für dieses Gerät ersetzt)
-- Hinzu kommt die Möglichkeit, mit einem Klick alle Geräte auf einer Antenne oder auf lokaler Ebene zu definieren
-- Möglichkeit, genau den Produkttyp auszuwählen, der während eines Scans aufgenommen werden soll (mit der Möglichkeit, alle auszuwählen)
+- Neugestaltung der Seite „Ausstattung“
+- Hinzufügen einer Option zur Anzahl der Scans, um gerätespezifische Ausnahmen zu berücksichtigen (falls definiert, ersetzt dies die globale Einstellung für dieses Gerät)
+- Es wurde die Möglichkeit hinzugefügt, alle Geräte an einer Antenne oder in einem Raum mit einem Klick zu definieren
+- Möglichkeit, genau auszuwählen, welche Produkttypen bei einem Scan berücksichtigt werden sollen (mit der Option, alle auszuwählen)
 
-# 26.06.2019
+# 26/06/2019
 
 - Hinzufügen des Xiaomi Cleargrass
-- Zugabe von Xiaomi lywsd02
-- Beginn des dynamischen Modellmanagements
-- Beginnen Sie mit dem Umschreiben des Playbulb-Bereichs, um je nach Firmware größere Unterschiede zu erzielen
-- Fehlerbehebung beim Dämonenstatus in einigen Fällen
-- Aktualisierungs- / Verzögerungsfunktionen entsperren : Jeder Benutzer macht, was er will (seien Sie jedoch vorsichtig)
-- NB : Für Xiaomi HT Miflora ist keine Aktualisierung mehr erforderlich : Batteriegewinn, bessere Reichweite, mehr Daten. Ich empfehle, die erzwungene Aktualisierung nicht zu aktivieren, die nicht mehr erforderlich ist, es sei denn, Ihr Gerät scheint nicht richtig zu werben
+- Hinzufügen des Xiaomi lywsd02
+- Start der dynamischen Modellverwaltung
+- Beginn der Überarbeitung der Playbulb-Produktreihe, um Unterschiede aufgrund der Firmware zu beseitigen
+- Behebung eines Fehlers beim Daemon-Status in bestimmten Fällen
+- Freigabe der Funktionen „Refresh“ und „Verzögerung“: Jeder Nutzer kann tun, was er will (aber bitte Vorsicht)
+- Hinweis: Bei den Xiaomi HT- und Miflora-Geräten ist kein Refresh mehr erforderlich: Das schont die Batterie, verbessert die Reichweite und spart Datenvolumen. Ich empfehle, den erzwungenen Refresh nicht zu aktivieren, da er nicht mehr notwendig ist – es sei denn, Ihr Gerät scheint nicht richtig zu kommunizieren.
 
-# 22.05.2019
+# 22/05/2019
 
-- Wechseln Sie von der Ausrüstungsseite zu kompatiblem V4.
-- Verbesserung des Xiaomi Hygrothermographen (keine Verbindung für Daten erforderlich) Vielen Dank an @kipk
-- Verbesserung der Miflora (keine Verbindung für Daten erforderlich)
+- Umstellung der Geräteseite auf V4-Kompatibilität.
+- Verbesserung des Xiaomi-Hygrothermographen (keine Verbindung mehr für die Daten erforderlich) – danke @kipk
+- Verbesserung von Miflora (keine Datenverbindung mehr erforderlich)
 
-# 03/09/2019
+# 09/03/2019
 
-- Hinzufügung der automatischen Verwaltung des Dämons auf den Antennen.
-- Negatives Temperaturmanagement
-- Korrektur beim Auffrischen der Muttern (Batterieinfo)
+- Einführung der automatischen Verwaltung des Daemons auf den Antennen.
+- Regelung bei Minustemperaturen
+- Korrektur bei der Aktualisierung der NUTs (Informationen zur Batterie)
 
-# 16.01.2019
+# 16/01/2019
 
-- Korrektur einer Sorge um die maximal mögliche Reihenfolge
+- Behebung eines Problems bezüglich des maximal möglichen Werts eines Befehls
 
-# 06/07/2018
+# 07/06/2018
 
-- Verbessertes Abhängigkeitsskript.
-- Entfernen der Abhängigkeitsprüfung, die während des Wartens ohnehin grün bleibt (denken Sie während der Installation daran, die Abhängigkeiten zu starten)
+- Verbesserung des Skripts für Abhängigkeiten.
+- Die Abhängigkeitsprüfung wurde entfernt; sie bleibt vorerst jedoch auf jeden Fall grün (denken Sie daran, die Abhängigkeiten während der Installation auszuführen)
 
-# 04/06/2018
+# 06/04/2018
 
-- Wahrscheinliche Korrektur eines Aktualisierungsfehler-Benachrichtigungsfehlers bei Hygrothermograph und Miflora (erfordert wahrscheinlich einen Neustart der Abhängigkeiten für die betroffenen Personen)
+- Wahrscheinliche Behebung eines Fehlers bei der Aktualisierungsbenachrichtigung für Hygrothermograph und Miflora (erfordert bei den betroffenen Nutzern wahrscheinlich einen Neustart der Abhängigkeiten)
 
-# 28.03.2008
+# 28/03/2018
 
-- füge conf dreamscreen hinzu
-- Änderung des Dämons zur Angabe der Protokolle
+- Ergänzung zur DreamScreen-Konfiguration
+- Änderung des Daemons zur Präzisierung der Protokolle
 - Änderung der Erkennung von MI_SCALE V1
-- Watchdog Bluepy-Helfer (im Prozess)
+- Watchdog bluepy-helper (im Test)
 
-# 02/10/2018
+# 10/02/2018
 
-- Korrektur eines Fehlers im Netzwerkgraphen modal, wenn ein Gerät kein Objekt hatte
+- Behebung eines Fehlers im Netzwerkdiagramm-Modal, falls ein Gerät kein Objekt hatte
 
-# 03/01/2018
+# 01/03/2018
 
-- Hinzufügen der Conf für das Thermometer / Hygrometer mit Xiaomi-Bildschirm
-- Zugabe von Awox Mesh Confs
+- Konfigurationsdatei für das Xiaomi-Thermometer/Hygrometer mit Display hinzugefügt
+- Hinzufügen einiger Awox-Mesh-Konfigurationen

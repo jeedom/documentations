@@ -1,126 +1,126 @@
 
-# BLEA plugin (Bluetooth advertisement)
+# BLEA (Bluetooth advertisement) plugin
 
-This plugin is a plugin allowing you to receive events from certain bluetooth devices (such as NIU from Nodon and other)
+This plugin allows you to receive events from certain Bluetooth devices (such as NIU devices from Nodon and others).
 
-# Plugin configuration
+# Plugin Configuration
 
 > **Tip**
 >
-> In order to use the plugin, you must download, install and activate it like any Jeedom plugin.
+> To use the plugin, you must download, install, and activate it just like any other Jeedom plugin.
 
-After that you will come to this page :
+After that, you'll be taken to this page:
 
-![gestion](../images/gestion.jpg)
+![management](../images/gestion.jpg)
 
-On this page you have little to do. It is highly recommended to start the installation of the dependencies (even if they appear OK). Then at the end of refreshing the page.
+There isn't much to do on this page. We strongly recommend that you run the dependency installation (even if they appear to be OK). Then, when you're done, refresh the page.
 
 > **Important**
 >
-> The most important thing here is to select your Bluetooth Controller
+> The most important thing here is to select your Bluetooth controller
 
-The other option available on this page is : **Automatically delete excluded devices**. This removes the Jeedom equipment when it is excluded.
+The other option available on this page is: **Automatically remove excluded devices**. This option allows you to remove devices from Jeedom when they are excluded.
 
-You can also check the status of dependencies and relaunch them. Incase of problems with the plugin, always relaunch the dependencies even if OK when in doubt.
+You can also check the status of dependencies and re-run them. If you encounter any issues with the plugin, always re-run the dependencies—even if they show as OK—just to be safe.
 
 # The plugin
 
-Rendez vous dans le menu Plugins &gt; Protocole Domotique pour retrouver le plugin.
+Go to the Plugins &gt; Home Automation Protocol menu to find the plugin.
 
 ![blea screenshot1](../images/blea_screenshot1.jpg)
 
-On this page you can see the modules already included.
+On this page, you can see the modules that are already included.
 
-On the upper part of this page, you have several buttons.
+At the top of this page, you'll find several buttons.
 
-- Inclusion button : this button allows to put Jeedom in Inclusion.
-- Exclusion button : this button allows to put Jeedom in Exclusion.
-- Configuration button : this button opens the plugin configuration window.
-- Health button : this button allows you to have a Health overview of all your modules.
+- Inclusion Button: This button puts Jeedom into Inclusion mode.
+- Exclusion Button: This button allows you to put Jeedom into Exclusion mode.
+- Configuration Button: This button opens the plugin's configuration window.
+- Health Button: This button provides a Health overview of all your modules.
 
-![blea screenshot2](../images/blea_screenshot2.jpg)
+![BLEA screenshot2](../images/blea_screenshot2.jpg)
 
-# Equipement
+# Equipment
 
-When you click on one of your modules, you arrive on the configuration page of this module. Like everywhere in Jeedom you can here on the left side :
+When you click on one of your modules, you’ll be taken to its configuration page. As is the case throughout Jeedom, on the left-hand side you’ll find:
 
-- Give a name to the module.
-- Activate / make it visible or not.
-- Choose your parent object.
-- Assign a category.
-- Define a communication monitoring delay for certain modules.
+- Give the module a name.
+- Enable it/make it visible or not.
+- Select the parent object.
+- Assign it a category.
+- Set a communication monitoring timeout for certain modules.
 - Post a comment.
 
-On the right side you will find :
+On the right-hand side, you'll find:
 
-- The profile of the equipment (generally auto detected if the module allows it).
-- Choose a model if for this profile several models are available.
-- See the visual.
+- The device profile (usually detected automatically if the module supports it).
+- Select a model if multiple models are available for this profile.
+- See the image.
 
 # Which modules
 
-For the moment, only certain specific modules are recognized.
+At this time, only certain specific modules are supported.
 
-## NIU case
+## The Case of NIU
 
-NIU is very easy to include, put Jeedom in Inclusion then press the button (as simple as that).
+NIU devices are very easy to add—just set Jeedom to “Add” mode and press the button (it’s that simple).
 
-Once the NIU is created, you will get this :
+Once the NIU has been created, you will see the following:
 
-![blea screenshot3](../images/blea_screenshot3.jpg)
+![BLEA screenshot3](../images/blea_screenshot3.jpg)
 
-You will have 4 orders :
+This will give you 4 commands:
 
-![blea commands niu](../images/blea_commands_niu.jpg)
+![BLEA commands NIU](../images/blea_commands_niu.jpg)
 
-- ButtonId : gives a digital representation of the type of support (ideal for scenarios)
-  - 01 : simple press
-  - 02 : double support
-  - 03 : long press
-  - 04 : relachement
-- Buttons : gives a textual representation of the type of support
-- Rssi : gives the signal strength value
-- Drums : gives the battery value
+- ButtonId: Provides a numerical representation of the button press type (ideal for scenarios)
+  - 01: single press
+  - 02: double-tap
+  - 03: long press
+  - 04: Relaxation
+- Buttons: Provides a textual description of the type of press
+- Rssi: returns the signal strength value
+- Battery: returns the battery value
 
-## Other modules
+## Examples of Other Modules
 
-Other modules can be included such as beacon NUT, fitbit bracelet, etc.
+Other modules of the type NUT beacons, Fitbit wristbands, etc. can be included.
 
-They will allow presence detection with detection on a 1 minute slot.
+They will enable presence detection with a 1-minute detection window.
 
-Obviously many other modules will be added.
+Of course, many other modules will be added.
 
-# Remote antenna configuration
+# Configuring Remote Antennas
 
-Bluetooth has a relatively limited range, it is possible that part of your home is out of range of your antenna depending on the location of your Jeedom box.
-But there is a solution: it is possible to extend the network by installing additional antennas.
+Since Bluetooth has a relatively limited port, it’s possible that part of your home may be out of range of your antenna, depending on where your Jeedom box is located.
+But there is a solution: you can expand the network by installing additional antennas.
 
-The simplest is to use a raspBerry pi (existing or dedicated depending on the equipment you already have). We will assume here that the raspBerry is already installed with a raspbian and that ssh as well as bluetooth are activated.
+The simplest approach is to use a Raspberry Pi (either one you already have or one set aside for this purpose, depending on the equipment you have). We’ll assume here that the Raspberry Pi is already running Raspbian and that SSH and Bluetooth are enabled.
 
-## Created the antenna
+## Set up the antenna
 
-You must go to the plugin page (Plugins> Home Automation Protocol) and click on "Antennas"
+Go to the plugin page (Plugins > Home Automation Protocol) and click "Antennas."
 
-1) click on "Add"
-2) choose a name
-3) Enter the ip and port (22 by default)
-4) Enter the user name ("pi" by default) and the password
-5) Enter the bluetooth equipment on the pi ("hci0" on a default installation)
+1) Click "Add"
+2) Choose a name
+3) Enter the IP address and port (22 by default)
+4) Enter the username (default is "pi") and password
+5) Mount the Bluetooth device on the Pi ("hci0" on a default installation)
 6) Save
 
-## Installation of the daemon
+## Installing the daemon
 
-If there was no error and your antenna is well created in the plugin, you must now install the necessary dependencies and launch the daemon on the antenna which will take care of making the link between the Bluetooth devices at range of the antenna and the plugin (and therefore Jeedom).
+If there were no errors and your antenna has been successfully created in the plugin, you now need to install the necessary dependencies and start the daemon on the antenna, which will handle the connection between Bluetooth devices within range of the antenna and the plugin (and thus Jeedom).
 
-1) Click on the "Send files" button, it may take a little time, please wait. A green banner confirming success will appear, red if there has been a problem. In this case, check the "Blea" log, check the configuration (ip, user, password, ...)
-2) Then click on the "Launch dependencies" button". Again, it may take time, please wait. A green banner will confirm the success or red if not (same, check the Blea log)
-3) Optional, you can manually recover the dependencies installation log by clicking on "Dependencies log" and check the log, a specific log file will be available in the plugin config.
-4) If all goes well, you can click on "Launch the daemon", after a maximum of one minute the date of the last communication should update, this means that the daemon is communicating correctly with the BLEA plugin.
-5) Last optional but recommended step: activate the automatic management of the daemon by clicking on the corresponding button. This will cause the plugin to automatically try to restart the remote daemon in the event of a connection loss (useful if your remote pi has been temporarily disconnected from the mains or has been restarted following updates).
+1) Click the "Send Files" button; this may take a little while, so please be patient. A green banner confirming success will appear; if there was a problem, a red banner will appear. In that case, check the "Blea" log and verify the configuration (IP, username, password, etc.).
+2) Next, click the "Run Dependencies" button. Again, this may take some time, so please be patient. A green banner will confirm success; a red one will indicate failure (again, check the Blea log).
+3) Optionally, you can manually retrieve the dependency installation log by clicking "Dependency Log" and reviewing the log; a specific log file will be available in the plugin's settings.
+4) If everything went well, you can click "Start the daemon." After no more than a minute, the last communication date should update, which means the daemon is communicating correctly with the BLEA plugin.
+5) Final step (optional but recommended): Enable automatic daemon management by clicking the corresponding button. This will ensure that the plugin attempts to automatically restart the remote daemon in the event of a lost connection (useful if your remote Raspberry Pi has been temporarily unplugged from the power source or has been restarted following updates).
 
 
-# List of compatible equipment
+# List of Compatible Devices
 
-Some equipment like the lywsd03 needs to be added to mihome at least once before being active
+Some devices, such as the lywsd03, need to be added to Mi Home at least once before they become active
 
-You can find [here](https://compatibility.jeedom.com/index.php?v=d&p=home&search=&plugin=blea) the list of compatible equipment
+You can find [here](https://compatibility.jeedom.com/index.php?v=d&p=home&search=&plugin=blea) List of compatible devices

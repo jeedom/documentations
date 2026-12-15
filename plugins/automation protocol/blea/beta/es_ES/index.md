@@ -1,126 +1,126 @@
 
-# Complemento BLEA (anuncio de Bluetooth)
+# Complemento BLEA (anuncios Bluetooth)
 
-Este complemento es un complemento que le permite recibir eventos de ciertos dispositivos bluetooth (como NIU de Nodon y otros)
+Este complemento permite recibir eventos de determinados dispositivos Bluetooth (como los NIU de Nodon y otros).
 
-# Configuración del plugin
+# Configuración del complemento
 
-> **Punta**
+> **Consejo**
 >
-> Para usar el complemento, debe descargarlo, instalarlo y activarlo como cualquier complemento de Jeedom.
+> Para utilizar el complemento, debes descargarlo, instalarlo y activarlo como cualquier otro complemento de Jeedom.
 
-Después de eso vendrás a esta página :
+A continuación, accederás a esta página:
 
-![gestion](../images/gestion.jpg)
+![gestión](../images/gestion.jpg)
 
-En esta página tienes poco que hacer. Se recomienda encarecidamente comenzar la instalación de las dependencias (incluso si aparecen bien). Luego, al final de actualizar la página.
+En esta página hay pocas cosas que hacer. Se recomienda encarecidamente iniciar la instalación de las dependencias (aunque parezcan estar bien). A continuación, al finalizar, actualiza la página.
 
 > **Importante**
 >
-> Lo más importante aquí es seleccionar su controlador Bluetooth
+> Lo más importante aquí es elegir tu controlador Bluetooth
 
-La otra opción disponible en esta página es : **Eliminar automáticamente los dispositivos excluidos**. Esto elimina el equipo Jeedom cuando se excluye.
+La otra opción disponible en esta página es: **Eliminar automáticamente los dispositivos excluidos**. Esta opción permite eliminar los dispositivos de Jeedom cuando se excluyen.
 
-También puede verificar el estado de las dependencias y reiniciarlas. En caso de problemas con el complemento, reinicie siempre las dependencias, incluso si está bien en caso de duda.
+También puedes comprobar el estado de las dependencias y volver a ejecutarlas. Si tienes algún problema con el complemento, en caso de duda, vuelve a ejecutar siempre las dependencias, aunque estén en orden.
 
 # El complemento
 
-Rendez vous dans le menu Plugins &gt; Protocole Domotique pour retrouver le plugin.
+Ve al menú «Plugins» &gt; «Protocolo de domótica» para encontrar el plugin.
 
-![blea screenshot1](../images/blea_screenshot1.jpg)
+![Captura de pantalla de BLEA 1](../images/blea_screenshot1.jpg)
 
-En esta página puedes ver los módulos ya incluidos.
+En esta página podrás ver los módulos que ya están incluidos.
 
-En la parte superior de esta página, tiene varios botones.
+En la parte superior de esta página hay varios botones.
 
-- Botón de inclusión : este botón permite poner Jeedom en Inclusion.
-- Botón de exclusión : este botón permite poner a Jeedom en Exclusion.
-- Botón de configuración : este botón abre la ventana de configuración del complemento.
-- Botón de salud : Este botón le permite tener una visión general del estado de todos sus módulos.
+- Botón «Inclusión»: este botón permite poner Jeedom en modo «Inclusión».
+- Botón «Exclusión»: este botón permite poner Jeedom en modo «Exclusión».
+- Botón «Configuración»: este botón permite abrir la ventana de configuración del complemento.
+- Botón «Salud»: este botón te permite obtener una visión general del estado de todos tus módulos.
 
-![blea screenshot2](../images/blea_screenshot2.jpg)
+![Captura de pantalla de BLEA 2](../images/blea_screenshot2.jpg)
 
-# Equipement
+# Equipamiento
 
-Cuando hace clic en uno de sus módulos, llega a la página de configuración de este módulo. Como en todas partes en Jeedom, puedes aquí en el lado izquierdo :
+Al hacer clic en uno de tus módulos, accederás a su página de configuración. Al igual que en el resto de Jeedom, aquí, en la parte izquierda, puedes:
 
-- Dale un nombre al módulo.
-- Activar / hacerlo visible o no.
-- Elige tu objeto padre.
-- Asignar una categoría.
-- Definir un retraso de monitoreo de comunicación para ciertos módulos.
-- Publica un comentario.
+- Asigna un nombre al módulo.
+- Activarla/hacerla visible o no.
+- Seleccionar el objeto principal.
+- Asignarle una categoría.
+- Definir un intervalo de tiempo de supervisión de la comunicación para determinados módulos.
+- Deja un comentario.
 
-En el lado derecho encontrarás :
+En la parte derecha encontrarás:
 
-- El perfil del equipo (generalmente detectado automáticamente si el módulo lo permite).
-- Elija un modelo si para este perfil hay varios modelos disponibles.
-- Ver lo visual.
+- El perfil del equipo (normalmente se detecta automáticamente si el módulo lo permite).
+- Elige un modelo si hay varios disponibles para este perfil.
+- Ver la imagen.
 
-# Que módulos
+# ¿Qué módulos?
 
-Por el momento, solo se reconocen ciertos módulos específicos.
+Por el momento, solo se reconocen algunos módulos específicos.
 
-## Caso NIU
+## El caso de las NIU
 
-NIU es muy fácil de incluir, ponga Jeedom en Inclusion y luego presione el botón (así de simple).
+Los dispositivos NIU se añaden muy fácilmente: activa el modo «Inclusión» en Jeedom y pulsa el botón (así de sencillo).
 
-Una vez que se crea la NIU, obtendrá esto :
+Una vez creado el NIU, obtendrás lo siguiente:
 
-![blea screenshot3](../images/blea_screenshot3.jpg)
+![Captura de pantalla de BLEA 3](../images/blea_screenshot3.jpg)
 
-Tendrás 4 pedidos :
+De este modo, dispondrás de 4 controles:
 
-![blea commands niu](../images/blea_commands_niu.jpg)
+![comandos BLEA niu](../images/blea_commands_niu.jpg)
 
-- ButtonId : da una representación digital del tipo de soporte (ideal para escenarios)
-  - 01 : prensa simple
-  - 02 : doble soporte
-  - 03 : pulsación larga
-  - 04 : relachement
-- Botones : da una representación textual del tipo de soporte
-- Rssi : da el valor de intensidad de la señal
-- Batería : da el valor de la batería
+- BoutonId: proporciona una representación numérica del tipo de pulsación (ideal para escenarios)
+  - 01: una simple pulsación
+  - 02: doble pulsación
+  - 03: pulsación prolongada
+  - 04: relajación
+- Botones: ofrece una descripción textual del tipo de pulsación
+- Rssi: indica el valor de la intensidad de la señal
+- Batería: muestra el nivel de la batería
 
-## Otros módulos
+## Casos de otros módulos
 
-Se pueden incluir otros módulos, como la baliza NUT, la pulsera fitbit, etc.
+Se pueden incluir otros módulos, como balizas NUT, pulseras Fitbit, etc.
 
-Permitirán la detección de presencia con detección en un espacio de 1 minuto.
+Permitirán detectar la presencia con una frecuencia de detección de 1 minuto.
 
-Obviamente se agregarán muchos otros módulos.
+Por supuesto, se añadirán muchos otros módulos.
 
-# Configuración de antena remota
+# Configuración de antenas remotas
 
-Bluetooth tiene un alcance relativamente limitado, es posible que parte de su hogar esté fuera del alcance de su antena dependiendo de la ubicación de su caja Jeedom.
-Pero hay una solución: Es posible extender la red instalando antenas adicionales.
+Dado que el Bluetooth tiene un alcance relativamente limitado, es posible que alguna parte de tu vivienda quede fuera del alcance de tu antena, dependiendo de la ubicación de tu dispositivo Jeedom.
+Pero hay una solución: es posible ampliar la red instalando antenas adicionales.
 
-Lo más simple es usar un raspBerry pi (existente o dedicado dependiendo del equipo que ya tenga)). Asumiremos aquí que el raspBerry ya está instalado con un raspbian y que ssh y bluetooth están activados.
+Lo más sencillo es utilizar una Raspberry Pi (ya existente o dedicada, dependiendo del equipo que ya tengas). Vamos a suponer aquí que la Raspberry Pi ya tiene instalado Raspbian y que tanto SSH como el Bluetooth están activados.
 
-## Creado la antena
+## Crear la antena
 
-Debe ir a la página de complementos (Complementos> Protocolo de automatización del hogar) y hacer clic en "Antenas"
+Debes ir a la página del complemento (Complementos > Protocolo de domótica) y hacer clic en «Antenas».
 
-1) haga clic en "Agregar"
-2) elige un nombre
-3) Ingrese la ip y el puerto (22 por defecto)
-4) Ingrese el nombre de usuario ("pi" por defecto) y la contraseña
-5) Ingrese el equipo bluetooth en el pi ("hci0" en una instalación predeterminada)
-6) Guardar
+1) Haz clic en «Añadir»
+2) Elige un nombre
+3) Introduce la dirección IP y el puerto (22 por defecto)
+4) Introduce el nombre de usuario (por defecto, «pi») y la contraseña
+5) Introduce el dispositivo Bluetooth en el Pi («hci0» en una instalación predeterminada)
+6) Guarda
 
 ## Instalación del demonio
 
-Si no hubo ningún error y su antena está bien creada en el complemento, ahora debe instalar las dependencias necesarias y ejecutar el demonio en la antena que se encargará de hacer el enlace entre los dispositivos Bluetooth en alcance de la antena y el complemento (y, por lo tanto, Jeedom).
+Si no se ha producido ningún error y tu antena se ha creado correctamente en el complemento, ahora debes instalar las dependencias necesarias e iniciar el demonio en la antena, que se encargará de establecer la conexión entre los dispositivos Bluetooth que se encuentren dentro del alcance de la antena y el complemento (y, por lo tanto, Jeedom).
 
-1) Haga clic en el botón "Enviar archivos", puede tardar un poco, por favor espere. Aparecerá un banner verde que confirma el éxito, rojo si ha habido un problema. En este caso, verifique el registro "Blea", verifique la configuración (ip, usuario, contraseña), ...)
-2) Luego haga clic en el botón "Iniciar dependencias"". De nuevo, puede llevar tiempo, por favor espere. Un banner verde confirmará el éxito o rojo si no (igual, verifique el registro de Blea)
-3) Opcional, puede recuperar manualmente el registro de instalación de dependencias haciendo clic en "Registro de dependencias" y verificar el registro, un archivo de registro específico estará disponible en la configuración del complemento.
-4) Si todo va bien, puede hacer clic en "Lanzar el demonio", después de un máximo de un minuto la fecha de la última comunicación debería actualizarse, esto significa que el demonio se está comunicando correctamente con el complemento BLEA.
-5) Último paso opcional pero recomendado: activar la gestión automática del demonio haciendo clic en el botón correspondiente. Esto hará que el complemento intente reiniciar automáticamente el demonio remoto en caso de pérdida de conexión (útil si su pi remoto se ha desconectado temporalmente de la red eléctrica o se ha reiniciado después de las actualizaciones).
+1) Haz clic en el botón «Enviar archivos»; esto puede tardar un poco, por lo que te pedimos que esperes. Aparecerá una barra verde que confirmará que el proceso se ha realizado correctamente; si ha habido algún problema, aparecerá una barra roja. En ese caso, comprueba el registro «Blea» y verifica la configuración (IP, usuario, contraseña, etc.).
+2) A continuación, haz clic en el botón «Ejecutar dependencias». De nuevo, esto puede tardar un rato, así que ten paciencia. Aparecerá un banner verde si se ha realizado correctamente o rojo en caso contrario (de nuevo, comprueba el registro de Blea).
+3) Opcionalmente, puedes recuperar manualmente el registro de instalación de las dependencias haciendo clic en «Registro de dependencias» y comprobarlo; habrá un archivo de registro específico disponible en la configuración del complemento.
+4) Si todo ha ido bien, puedes hacer clic en «Iniciar el demonio»; al cabo de un minuto como máximo, la fecha de la última comunicación debería actualizarse, lo que significa que el demonio se comunica correctamente con el complemento BLEA.
+5) Último paso opcional, pero recomendado: activa la gestión automática del demonio haciendo clic en el botón correspondiente. De este modo, el complemento intentará reiniciar automáticamente el demonio remoto en caso de pérdida de conexión (algo muy útil si tu Raspberry Pi remota se ha desconectado temporalmente de la red eléctrica o se ha reiniciado tras una actualización).
 
 
-# Listado de equipos compatibles
+# Lista de dispositivos compatibles
 
-Algunos equipos como el lywsd03 deben agregarse a mihome al menos una vez antes de estar activo
+Algunos dispositivos, como el lywsd03, deben añadirse a MiHome al menos una vez antes de que se activen.
 
-Puedes encontrar [aquí](https://compatibility.jeedom.com/index.php?v=d&p=home&search=&plugin=blea) la lista de equipos compatibles
+Puedes encontrar [aquí](https://compatibility.jeedom.com/index.php?v=d&p=home&search=&plugin=blea) la lista de dispositivos compatibles

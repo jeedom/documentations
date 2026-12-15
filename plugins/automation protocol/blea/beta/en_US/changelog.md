@@ -1,138 +1,150 @@
-# Changelog Bluetooth Advertisement
+# Bluetooth Advertisement Changelog
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
-# 
+# 14/12/2026
 
-- 
-- 
+- New model: Xiaomi LYWSD03MMC with alternative firmware (atc1441 or pvvx) (measurements received via advertising, without a bind key)
+- New model: Triones RGB LED strip
+- New model: BeeWi BBW200 temperature/humidity sensor (Otio)
+- New model: Schneider Wiser Odace roller shutter
 
-# 09/22/2024
+# 11/12/2026
 
-- Fixed an issue where restarting the daemon at night might not always restart correctly
+- Fixed the **Add Command** button in the Commands tab
+- Fixing the battery reading on the Xiaomi LYWSD02
+
+# 23/05/2025
+
+- Fixed the memory leak in Debian 11
+- Disabling the daemon's automatic restart at night
+
+# 22/09/2024
+
+- Fixed an issue where the daemon might not always restart correctly when restarting at night
 
 # 02/09/2024
 
-- Added a nightly restart of the daemon (to limit memory issues))
+- Added a nightly daemon restart (to minimize memory issues)
 
-# 06/29/2024
+# 29/06/2024
 
-- .
+- Fixed a bug in the AJAX exception handling function.
 
-# 04/06/2021
+# 06/04/2021
 
-- Removed bluepy version check
+- Removal of the bluepy version check
 
 # 20/11/2020
 
 - General optimizations
-- New presentation of the list of objects
-- Addition of the tag "V4 compatibility"
+- New layout for the list of objects
+- Added the "V4 Compatibility" tag
 
-# 08/30/2019
+# 30/08/2019
 
-- Addition of exceptional management
+- Addition of exception handling
 
-# 08/22/2019
+# 22/08/2019
 
-- Addition of Tivoo Divoom
+- Adding the Divoom Tivoo
 - Minor improvements
 
-# 08/19/2019
+# 19/08/2019
 
-- Addition of a message to think of changing the level of the API in Jeedom if you use antennas
-- Addition of some DIVOOM devices (note that they require a relaunch of dependencies). I do not add it in dependency control because these are just specific dependencies for them, so no need to force everyone to relaunch the dependencies
-- Addition of battery level on cleargrass
+- Added a note reminding you to adjust the API level in Jeedom if you're using antennas
+- Added support for certain DIVOOM devices (note: this requires a dependency refresh). I’m not adding this to the dependency check because these are just specific dependencies for those devices, so there’s no need to force everyone to refresh their dependencies.
+- Adding a battery level indicator to the Cleargrass
 - Minor improvements
 
-# 07/30/2019
+# 30/07/2019
 
-- Correction of a bug on the dotti linked to the transition to python3
+- Fixed a bug in Dotti related to the transition to Python 3
 
-# 07/29/2019
+# 29/07/2019
 
-- Fixed minor
+- Minor fixes
 - Separation of unknown devices on the equipment page
-- Ability to delete all unknown devices in one click (only those not assigned to an object)
-- Correction of a bug on the selective scan "Unknown"
-- Overall improvements
+- Option to delete all unknown devices with a single click (only those not assigned to an object)
+- Fixed a bug with the "Unknown" selective scan
+- Overall Improvements
 
-# 07/20/2019
+# 20/07/2019
 
-- Change of method for the entire playbulb range (only one conf and visuals) more dependencies compared to the different versions (now at inclusion we recover the addresses of the different methods)
-- Addition of miscal V2 with weight and impedance (and a whole bunch of calculated measures). User management for calculations (in the advanced config button)
-- Change of miscal V1 (it will be necessary to recreate the users) but we gain some more info
-- For playbulbs I recommend a reinclusion of all devices
-- Correction of a bug on the network graph in localless mode
-- Correction of a bug on the regeneration of orders on request
-- On inclusion the transmitting and receiving antennas are automatically filled in by the antenna that has enabled inclusion
-- Change of the notion of presence (no need for repetition always, no need for return state and return state time) now a presence command by antenna and local and a presence command depending on the others
-- Adjustment possible now of the scan interval and the number of scans or a device is not visible to declare it absent (gain detection presence and especially absence)
-- Possibility to update all antennas in one click
-- Possibility to restart all antennas in one click
-- During an update of the plugin the antennas are updated and restart (can sometimes fail)
-- Passive scan except learn (with memory of the Jeedom conf to know who is who)
-- Switching to Python3
-- Personal modification of bluepy, with better error handling (maybe more blocking on proxmow, vmware)
-- Addition of a connection timeout within bluepy itself to prevent a connection attempt from looping
-- If the Local daemon is in NOK status then the local presences are set to 0
-- If an antenna has not communicated for more than a minute then the presence of this antenna is set to 0
-- Addition of the possibility of retrieving new configurations without updating the plugin
-- Addition of a passive or active mode for the scan
-- Reorganization of the equipment page
-- Addition of a number of scan option to consider absent specific to the equipment (if defined will replace the global for this equipment)
-- Addition of the possibility to define in one click all the equipment on an antenna or on local
-- Ability to choose exactly the type of product to include during a scan (with the possibility of choosing all)
+- Change in method for the entire PlayBulb lineup (a single configuration and set of visuals); no longer dependent on different versions (now, upon inclusion, the addresses for the different methods are retrieved)
+- Added the V2 scale with weight and impedance (and a whole bunch of calculated measurements). User management for calculations (in the "Advanced Settings" button)
+- V1 version update (users will need to be recreated), but we gain some additional information
+- For Playbulbs, I recommend re-adding all devices
+- Fixed a bug in the network graph in wireless mode
+- Fixed a bug related to the regeneration of on-demand commands
+- Upon pairing, the transmit and receive antennas are automatically set to the antenna used for pairing.
+- Change to the concept of "presence" (no longer requires "repetition," "return state," or "return state time"); now there is one "presence" command per antenna and room, and one "presence" command that depends on the others
+- You can now set the scan interval and the number of scans after which a device is marked as absent if it is not visible (improved detection of presence and, especially, absence)
+- Ability to update all antennas with a single click
+- Ability to restart all antennas with a single click
+- When the plugin is updated, the antennas are updated and restarted (this may sometimes fail)
+- Switches to passive scanning mode except during the "learn" process (using the Jeedom configuration memory to identify devices)
+- Migration to Python 3
+- Custom modification by bluepy, with improved error handling (may reduce crashes on ProxMOW and VMware)
+- Added a connection timeout within BluePy itself to prevent connection attempts from looping indefinitely
+- If the Local daemon is in NOK status, then local presences are set to 0
+- If an antenna has not communicated for more than one minute, the presence counts for that antenna are set to 0
+- Added the ability to retrieve new configurations without updating the plugin
+- Add a passive or active mode for scanning
+- Reorganization of the Equipment Page
+- Added an option to specify the number of scans to consider as "absent" for a specific device (if defined, this will override the global setting for that device)
+- Added the ability to assign all devices to an antenna or a room with a single click
+- Option to select exactly which product types to include during a scan (with the option to select all)
 
-# 06/26/2019
+# 26/06/2019
 
-- Adding the xiaomi cleargrass
-- Addition of Xiaomi lywsd02
-- Beginning of dynamic model management
-- Start rewriting playbulb range to have more difference depending on the firmwares
-- Bug fix on demon status in some cases
-- Unlocking refresh / delay functions : each user does what he wants (be careful though)
-- NB : no more need for refresh for xiaomi HT miflora : battery gain, better range, more data. I recommend not activating the forced refresh which is no longer necessary unless your device seems not to advertise correctly
+- Adding the Xiaomi Cleargrass
+- Adding the Xiaomi lywsd02
+- Start of dynamic model management
+- Beginning of the rewrite of the PlayBulb product line to eliminate differences based on firmware versions
+- Bug fix for daemon status in certain cases
+- Unlocking the refresh and delay functions: each user can do as they please (but be careful)
+- Note: No need to refresh Xiaomi HT and Miflora devices anymore—this saves battery life, improves port, and reduces data usage. I recommend not enabling forced refresh, as it is no longer necessary unless your device appears to be advertising incorrectly.
 
-# 05/22/2019
+# 22/05/2019
 
-- Change from equipment page to compliant V4.
-- Improvement of xiaomi hygrothermograph (no need for connection for data) thank you @kipk
-- Improvement of miflora (no need for connection for data)
+- Upgrade of the equipment page to V4 compliance.
+- Improvements to the Xiaomi hygrothermograph (no longer requires a connection for data) Thanks @kipk
+- Miflora improvements (no longer requires a connection for data)
 
-# 03/09/2019
+# 09/03/2019
 
-- Addition of the automatic management of the daemon on the antennas.
-- Negative temp management
-- Correction on the refresh of the nuts (battery info)
+- Added automatic daemon management for the antennas.
+- Sub-zero temperature control
+- Fix for NUTs refresh (battery info)
 
-# 01/16/2019
+# 16/01/2019
 
-- Correction of a concern about the maximum possible order
+- Fixed an issue with the maximum value for a command
 
-# 06/07/2018
+# 07/06/2018
 
-- Improved dependency script.
-- Removal of the dependencies check which will remain green anyway while waiting (remember during installation to launch the dependencies)
+- Improvements to the dependencies script.
+- Removed the dependency check, which will remain green regardless for now (be sure to run the dependencies during installation)
 
-# 04/06/2018
+# 06/04/2018
 
-- Probable correction of a refresh notification bug on Hygrothermograph and Miflora (probably requires relaunching dependencies for people affected)
+- Probable fix for a notification refresh bug on Hygrothermograph and Miflora (likely requires restarting dependencies for affected users)
 
-# 03/28/2018
+# 28/03/2018
 
-- add conf dreamscreen
-- modification of the daemon to specify the logs
-- modification of the recognition of MI_SCALE V1
-- Watchdog bluepy-helper (in trial)
+- Add DreamScreen configuration
+- Modification of the daemon to specify the logs
+- Change to MI_SCALE V1 recognition
+- Watchdog bluepy-helper (in testing)
 
-# 02/10/2018
+# 10/02/2018
 
-- Correction of a bug on the network graph modal if any equipment had no object
+- Fixed a bug in the network graph modal if a device did not have an object
 
-# 03/01/2018
+# 01/03/2018
 
-- Addition of the conf for the thermometer / hygrometer with Xiaomi screen
-- Addition of some awox mesh confs
+- Added configuration for the Xiaomi thermometer/hygrometer with display
+- Added some Awox Mesh configurations
