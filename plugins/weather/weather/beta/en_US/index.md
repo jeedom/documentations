@@ -1,46 +1,46 @@
-# Weather plugin
+# Weather Plugin
 
-The plugin **Weather** allows you to retrieve meteorological data from one or more cities.
+The **Weather** plugin lets you retrieve weather data for one or more cities.
 
 This data is refreshed every 30 minutes.
 
 >**IMPORTANT**
 >
->Following the configuration and activation of the equipment, it is absolutely necessary to launch a manual data update for the plugin to update or wait 30min for the automatic update
+>After configuring and activating the device, you must either manually refresh the data so that the plugin updates, or wait 30 minutes for the automatic update
 
-# Configuration
+# Setup
 
-## Plugin Setup
+## Plugin Configuration
 
 This plugin does not require any special configuration and simply needs to be activated after installation.
 
-## Equipment configuration
+## Device Setup
 
-Weather equipment is accessible from the menu **Plugins → Weather → Weather**.
+Weather features are accessible from the **Plugins → Weather → Weather** menu.
 
 >**INFORMATION**
 >
->The button **+ Add** allows you to add a new Weather equipment.
+>The **+ Add** button lets you add a new weather device.
 
-Clicking on a device takes you directly to its configuration page :
+When you click on a device, you'll be taken directly to its configuration page:
 
-- **Equipment name** : Weather device name.
-- **Parent object** : Indicates the parent object to which the equipment belongs.
-- **Category** : Allows you to choose the category of the equipment.
-- **Options** :
-    - **Activate** : Allows you to make the equipment active.
-    - **Visible** : Makes equipment visible.
-    - **Full mobile display** : Checking the box allows you to display all weather information on mobiles.
-    - **Image mode** : Check the box to display images instead of icons on the widget.
+- **Device Name**: Name of the Weather device.
+- **Parent Object**: Specifies the parent object to which the device belongs.
+- **Category**: Allows you to select the category of the device.
+- **Options**:
+    - **Activate**: Turns the device active.
+    - **Visible**: Makes the device visible.
+    - **Full mobile display**: Checking this box displays all weather information on mobile devices.
+    - **Mode image**: Check the box to display images instead of icons on the widget.
 
-You will then need to enter the GPS coordinates of the place from which you wish to retrieve the weather information :
+Next, you'll need to enter the GPS coordinates of the location for which you want to retrieve weather information:
 
-- **Latitude** : Latitude of the place whose weather you want to retrieve *(Under the form XX.XXXXXXX)*.
-- **Longitude** : Longitude of the place whose weather you want to retrieve *(Under the form XX.XXXXXXX)*.
+- **Latitude**: The latitude of the location for which you want to retrieve the weather *(in the format XX.XXXXXXX)*.
+- **Longitude**: Longitude of the location for which you want to retrieve the weather *(in the format XX.XXXXXXX)*.
 
-By clicking on the tab **Commands**, we find the list of all the commands available as well as the possibility of logging the numerical values.
+When you click the **Commands** tab, you’ll see a list of all available commands, as well as the option to log numerical values.
 
 
-## Weather code
+## Weather forecast
 
-You will find [here](https://www.weatherapi.com/docs/weather_conditions.json) the meaning of the different weather codes
+You'll find [here](https://www.weatherapi.com/docs/weather_conditions.json) the meaning of different weather codes

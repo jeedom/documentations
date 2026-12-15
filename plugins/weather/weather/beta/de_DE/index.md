@@ -1,46 +1,46 @@
-# Wetter Plugin
+# Wetter-Plugin
 
-Das Plugin **Wetter** Ermöglicht das Abrufen von Wetterdaten aus einer oder mehreren Städten.
+Mit dem Plugin **Weather** können Wetterdaten für eine oder mehrere Städte abgerufen werden.
 
 Diese Daten werden alle 30 Minuten aktualisiert.
 
 >**WICHTIG**
 >
->Nach der Konfiguration und Aktivierung der Geräte ist es unbedingt erforderlich, ein manuelles Datenupdate für die Aktualisierung des Plugins zu starten oder 30 Minuten auf das automatische Update zu warten
+>Nach der Konfiguration und Aktivierung der Geräte muss unbedingt eine manuelle Datenaktualisierung durchgeführt werden, damit das Plugin aktualisiert wird, oder Sie müssen 30 Minuten warten, bis die automatische Aktualisierung erfolgt.
 
-# Configuration
+# Konfiguration
 
-## Plugin-Setup
+## Einrichtung des Plugins
 
-Dieses Plugin erfordert keine spezielle Konfiguration und muss nach der Installation einfach aktiviert werden.
+Dieses Plugin erfordert keine besondere Konfiguration und muss nach der Installation lediglich aktiviert werden.
 
-## Gerätekonfiguration
+## Konfiguration der Geräte
 
-Die Wetterausrüstung ist über das Menü zugänglich **Plugins → Wetter → Wetter**.
+Die Wetter-Funktionen sind über das Menü **Plugins → Wetter → Weather** zugänglich.
 
 >**INFORMATION**
 >
->Die Taste **+ Hinzufügen** erlaubt Ihnen, eine neue Wetterausrüstung hinzuzufügen.
+>Mit der Schaltfläche **+ Hinzufügen** können Sie ein neues Wettergerät hinzufügen.
 
-Durch Klicken auf ein Gerät gelangen Sie direkt zu dessen Konfigurationsseite :
+Wenn man auf ein Gerät klickt, gelangt man direkt zu dessen Konfigurationsseite:
 
-- **Ausrüstungsname** : Name der Wetterausrüstung.
-- **Übergeordnetes Objekt** : Gibt das übergeordnete Objekt an, zu dem das Gerät gehört.
-- **Kategorie** : Ermöglicht die Auswahl der Gerätekategorie.
-- **Optionen** :
-    - **Aktivieren** : Ermöglicht es Ihnen, das Gerät zu aktivieren.
-    - **Sichtbar** : Macht Ausrüstung sichtbar.
-    - **Vollständige mobile Anzeige** : Wenn Sie das Kontrollkästchen aktivieren, können Sie alle Wetterinformationen auf Mobiltelefonen anzeigen.
-    - **Bild Modus** : Aktivieren Sie das Kontrollkästchen, um Bilder anstelle von Symbolen im Widget anzuzeigen.
+- **Gerätename**: Name des Wettergeräts.
+- **Übergeordnetes Objekt**: Gibt das übergeordnete Objekt an, zu dem das Gerät gehört.
+- **Kategorie**: Hier können Sie die Kategorie des Geräts auswählen.
+- **Optionen**:
+    - **Aktivieren**: Damit wird das Gerät aktiviert.
+    - **Sichtbar**: Macht das Gerät sichtbar.
+    - **Vollständige mobile Anzeige**: Wenn Sie das Kontrollkästchen aktivieren, werden alle Wetterinformationen auf Mobilgeräten angezeigt.
+    - **Bildmodus**: Aktivieren Sie das Kontrollkästchen, um im Widget Bilder anstelle von Symbolen anzuzeigen.
 
-Anschließend müssen Sie die GPS-Koordinaten des Ortes eingeben, von dem Sie die Wetterinformationen abrufen möchten :
+Anschließend müssen Sie die GPS-Koordinaten des Ortes eingeben, für den Sie Wetterdaten abrufen möchten:
 
-- **Breite** : Breitengrad des Ortes, dessen Wetter Sie abrufen möchten *(Unter dem Formular XX.XXXXXXX)*.
-- **Längengrad** : Längengrad des Ortes, dessen Wetter Sie abrufen möchten *(Unter dem Formular XX.XXXXXXX)*.
+- **Breitengrad**: Breitengrad des Ortes, für den Sie die Wetterdaten abrufen möchten *(im Format XX.XXXXXXX)*.
+- **Längengrad**: Längengrad des Ortes, für den Sie die Wetterdaten abrufen möchten *(im Format XX.XXXXXXX)*.
 
-Durch Klicken auf die Registerkarte **Befehle**, finden wir die Liste aller verfügbaren Befehle sowie die Möglichkeit, die Zahlenwerte zu protokollieren.
+Wenn Sie auf die Registerkarte **Befehle** klicken, wird eine Liste aller verfügbaren Befehle angezeigt und Sie haben die Möglichkeit, die numerischen Werte zu protokollieren.
 
 
 ## Wettercode
 
-Du wirst finden [Hier](https://www.weatherapi.com/docs/weather_conditions.json) die Bedeutung der verschiedenen Wettercodes
+Hier finden Sie [hier](https://www.weatherapi.com/docs/weather_conditions.json) Die Bedeutung der verschiedenen Wettercodes

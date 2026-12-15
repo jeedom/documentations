@@ -1,104 +1,104 @@
-# Changelog Weather
+# Weather Changelog
 
->**Important**
+>**IMPORTANT**
 >
->If there is no information on the update, it means that it concerns only the update of documentation, translation or text.
+>If there is no information about the update, it means that the update only involves documentation, translations, or text.
 
-# 
+# 31/12/2025
 
-- 
+- Reducing the number of requests to reduce the load on cloud services
 
-# 10/31/2024
+# 31/10/2024
 
-- Optimizing weather retrieval
+- Optimizing Weather Data Retrieval
 
-# 09/26/2024
+# 26/09/2024
 
-- Fixed a warning
+- Fixing a warning
 
-# 08/26/2024
+# 26/08/2024
 
-- Better coordinate management
+- Improved contact information management
 - Support for custom images (Jeedom 4.5)
-- Fixed an error when creating equipment if the coordinates are empty
-- Addition of forecasts at H+1, H+2 and H+3
+- Fixed an error that occurred when creating a device if the coordinates were empty
+- Addition of forecasts for H+1, H+2, and H+3
 
-# 05/22/2024
+# 22/05/2024
 
-- Fixed a rare bug on sunrise/sunset time which could fall at 1 a.m
-- Bugfix
+- Fixed a rare bug related to sunrise and sunset times that could cause the time to be set to 1 a.m.
+- Bug fixes
 
-# 05/10/2024
+# 10/05/2024
 
-- Fixed a bug when rescheduling sunrise/sunset
+- Fixed a bug related to the rescheduling of sunrise and sunset times
 
-# 04/23/2024
+# 23/04/2024
 
-- Minimum Jeedom core version required : 4.4
-- Bug fixes on Jeedom 4.4
+- Minimum required Jeedom core version: 4.4
+- Bug fixes in Jeedom 4.4
 
-# 02/22/2024
+# 22/02/2024
 
 - Complete redesign of the plugin
-- Use of a new data source, no need for an account on your side, everything goes through the Jeedom cloud
-- Bug fixes on Jeedom 4.4
+- Using a new data source—no need for an account on your end; everything goes through the Jeedom cloud
+- Bug fixes in Jeedom 4.4
 
->**Important**
+>**IMPORTANT**
 >
->The plugin uses a new data source (via the jeedom cloud) it is possible that certain commands change (or no longer exist) and that new ones are created. In case of problems, it is recommended to delete the weather equipment and create new ones.
+>Since the plugin uses a new data source (via the Jeedom cloud), some commands may change (or no longer exist) and new ones may be created. If you encounter any issues, we recommend deleting the weather devices and creating new ones.
 
-# 01/19/2023
+# 19/01/2023
 
-- Revision of desktop widget templates in pure javascript
-- Support tile background graph display
-- Minimum Jeedom core version required : 4.2
+- Revision of desktop widget templates in pure JavaScript
+- Support for displaying the tile background graphic
+- Minimum required Jeedom core version: 4.2
 
-# 01/24/2022
+# 24/01/2022
 
-- V4.2 optimizations
+- V4.2 Improvements
 
-# 05/26/2021
+# 26/05/2021
 
-- New "wind direction" widget"
+- New "wind direction" widget
 
-# 04/13/2021
+# 13/04/2021
 
 - Complete redesign of the plugin
 
 >**INFORMATION**
 >
->Following this update, it will be necessary to reconfigure the equipment **Weather** in order to provide the latitudes and longitudes of the place whose meteorological information is to be retrieved.
+>Following this update, you will need to reconfigure your **Weather** devices to enter the latitude and longitude of the location for which you want to retrieve weather information.
 
 # 11/11/2020
 
-- New presentation of the list of objects
-- Addition of the tag "V4 compatibility"
+- New layout for the list of objects
+- Added the "V4 Compatibility" tag
 
-# 01/07/2020
+# 07/01/2020
 
 - Increased connection time
 
-# 11/14/2019
+# 14/11/2019
 
-- Widget improvement
-- Bug fix on sunrise / sunset trigger
+- Widget Improvements
+- Bug fix for sunrise/sunset triggers
 
-# 10/03/2019
+# 03/10/2019
 
-- Bugfix
+- Bug fixes
 
-# 09/18/2019
+# 18/09/2019
 
-- Wind direction indicator correction
+- Correction of the wind direction indicator
 
-# 09/06/2019
+# 06/09/2019
 
 - Bug fix for widgets in v4
 
-# 08/01/2019
+# 01/08/2019
 
 - Support for PHP 7.3
 
-# 01/28/2019
+# 28/01/2019
 
-- Widget can be resized
+- The widget can be resized
