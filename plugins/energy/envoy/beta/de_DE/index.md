@@ -1,55 +1,55 @@
-# Enphase Envoy Plugin
+# Enphase Envoy-Plugin
 
-Plugin zum Sammeln von Photovoltaik-Informationen von Envoy-Gateways
+Plugin zur Übertragung von Photovoltaik-Daten von Envoy-Gateways
 
-# Configuration
+# Konfiguration
 
-## Vor Firmware v7
+## Vor Firmware-Version 7
 
-Um das Plugin zu konfigurieren, müssen die folgenden Informationen eingegeben werden :
+Um das Plugin zu konfigurieren, müssen folgende Angaben gemacht werden:
 
-- Gateway-IP-Adresse gesendet
-- Gesandtenpasswort (falls dies nicht geändert wurde, sind es die letzten 6 Zeichen der Seriennummer.)
+- IP-Adresse des Gateways
+- Passwort des Senders (sofern dieses nicht geändert wurde, handelt es sich um die letzten 6 Zeichen der Seriennummer.)
 
-Durch Klicken auf die Schaltfläche "Synchronisieren" werden dann alle Geräte automatisch erstellt.
+Wenn Sie anschließend auf die Schaltfläche „Synchronisieren“ klicken, werden alle Geräte automatisch angelegt.
 
-# V7-Firmware
+# Firmware V7
 
-Wenn Sie Firmware v7 verwenden, können Sie das Token entweder selbst abrufen, indem Sie auf klicken [Dort](https://entrez.enphaseenergy.com/), Verbinden Sie sich, klicken Sie dann auf „Zugriffstoken erstellen“ und kopieren Sie den JWT-Code in die Konfiguration des Jeedom-Plugins (Derzeit wissen wir nicht, ob dieser Code unbegrenzt oder nur für einige Monate gültig ist). **ODER** Sie geben in Ihrem Enphase-Benutzernamen in „[v7] Benutzername“, Ihr Passwort in „[v7] Passwort“ und schließlich die Seriennummer Ihres Gateways in „[v7] Seriennummer des Senders“ ein. Diese Informationen werden von jeedom automatisch abgerufen den Token so schnell wie nötig.
+Wenn Sie Firmware-Version 7 verwenden, können Sie das Token entweder selbst abrufen, indem Sie [die](https://entrez.enphaseenergy.com/): Melden Sie sich an, klicken Sie dann auf „Create access token“ und kopieren Sie den JWT-Code in die Konfiguration des Jeedom-Plugins (Achtung: Wir wissen derzeit nicht, ob dieser Code unbegrenzt gültig ist oder nur für einige Monate). **ODER** Sie geben Ihren Enphase-Benutzernamen unter „[v7] Benutzername“, Ihr Passwort unter „[v7] Passwort“ und schließlich die Seriennummer Ihres Gateways unter „[v7] Seriennummer des Envoy“ ein. Mit diesen Informationen ruft Jeedom den Token bei Bedarf automatisch ab.
 
-# Informationen gemeldet
+# Zurückgemeldete Informationen
 
-Mit dem Plugin können Sie die folgenden Informationen melden (wenn Sie einen Envoy-s Metered haben) :
+Das Plugin ermöglicht die Übermittlung folgender Informationen (sofern Sie über ein Envoy-s Metered verfügen):
 
-- Allgemein (jede Minute aktualisieren)
+- Allgemeines (Aktualisierung jede Minute)
     - Anzahl der Mikro-Wechselrichter
     - Anzahl der Batterien
-    - Batteriestatus (Laden / Entladen / Leerlauf))
-    - % der Batterieladung
-    - Batterieproduktion (in W)
-    - Sofortige Produktion (in W)
-    - Tägliche Produktion (in Wh)
-    - Produktion der letzten 7 Tage (in Wh)
-    - Produktion seit Inbetriebnahme (in Wh)
+    - Batteriestatus (Lade-/Entlade-/Ruhezustand)
+    - % der Ladung der Batterie
+    - Batterie-Leistung (in W)
+    - Sofortleistung (in W)
+    - Tagesproduktion (in Wh)
+    - Stromerzeugung der letzten 7 Tage (in Wh)
+    - Erzeugung seit Inbetriebnahme (in Wh)
     - Momentane Gesamtleistung (in W)
-    - Täglicher Verbrauch (in Wh)
+    - Tagesverbrauch (in Wh)
     - Verbrauch der letzten 7 Tage (in Wh)
     - Verbrauch seit Inbetriebnahme (in Wh)
     - Momentane Nettoleistung (in W)
-    - Täglicher Nettoverbrauch (in Wh)
+    - Netto-Verbrauch des Tages (in Wh)
     - Nettoverbrauch der letzten 7 Tage (in Wh)
-    - Nettoverbrauch seit Inbetriebnahme (in Wh)
-- Für jeden Mikro-Wechselrichter (alle 5 Minuten aktualisieren)
-    - Vorausgesetzt (Ja / Nein)
-    - Kommunikation (Ja / Nein)
-    - Produktion (Ja / Nein)
+    - Netto-Verbrauch seit Inbetriebnahme (in Wh)
+- Für jeden Mikro-Wechselrichter (Aktualisierung alle 5 Minuten)
+    - Bereitgestellt (Ja/Nein)
+    - Kommunikation (Ja/Nein)
+    - Produktion (Ja/Nein)
     - Leistung (in W)
     - Maximale Leistung (in W)
-- Für jede Batterie (alle 5 Minuten aktualisieren)
-    - Vorausgesetzt (Ja / Nein)
-    - Kommunikation (Ja / Nein)
-    - Produktion (Ja / Nein)
+- Für jede Batterie (Aktualisierung alle 5 Minuten)
+    - Bereitgestellt (Ja/Nein)
+    - Kommunikation (Ja/Nein)
+    - Produktion (Ja/Nein)
     - Leistung (in W)
     - Maximale Leistung (in W)
-    - % Last
-    - Maximale Temperatur (in ° C)
+    - Auslastung in %
+    - Maximale Temperatur (in °C)

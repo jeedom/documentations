@@ -1,37 +1,37 @@
-# Registro de cambios Enphase Envoy
+# Registro de cambios de Enphase Envoy
 
->**Importante**
+>**IMPORTANTE**
 >
->Como recordatorio si no hay información sobre la actualización, significa que solo se refiere a la actualización de documentación, traducción o texto
+>Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
-- Soporte para imágenes de equipos personalizados (Jeedom 4.5)
-- Soporte para gestión de cookies de conexión (corrige el error 401 que tienen algunas)
+- Compatibilidad con imágenes personalizadas de los dispositivos (Jeedom 4.5)
+- Compatibilidad con la gestión de cookies de sesión (corrige el error 401 que algunos tienen)
 
 # 25/08/2024
 
-- Actualización de documentación
-- Renovación de token mejorada
+- Actualización de la documentación
+- Mejora en la renovación del token
 
 # 08/01/2024
 
-- Preparándose para el apuro 4.4
+- Preparación para Jeedom 4.4
 
 # 12/07/2023
 
-- Mejor manejo de errores con el firmware v7
-- Adición de un sistema de recuperación automática de tokens para firmware en v7
+- Mejor gestión de errores con el firmware v7
+- Incorporación de un sistema automático de recuperación de tokens para el firmware en la versión 7
 
 # 07/07/2023
 
-- Compatibilidad añadida con firmwares V7
+- Se ha añadido compatibilidad con los firmwares V7
 
-  >**Importante**
-  > Debe reiniciar una sincronización desde la página del complemento; de lo contrario, tendrá errores y nada funcionará
+>**IMPORTANTE**
+  > Hay que reiniciar la sincronización desde la página del complemento; de lo contrario, aparecerán errores y nada funcionará.
 
 # 05/05/2020
 
-- Cambiar de tiempo de espera a 10 segundos
+- Cambio del tiempo de espera a 10 s
 
 # 26/04/2020
 
-- Lanzamiento inicial
+- Versión inicial

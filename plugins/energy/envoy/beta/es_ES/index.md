@@ -1,55 +1,55 @@
 # Complemento Enphase Envoy
 
-Complemento para recopilar información fotovoltaica de las puertas de enlace de Envoy
+Complemento para recopilar datos fotovoltaicos de las pasarelas Envoy
 
-# Configuration
+# Configuración
 
-## Antes del firmware v7
+## Antes de la versión v7 del firmware
 
-Para configurar el complemento, es necesario completar la siguiente información :
+Para configurar el complemento, es necesario introducir los siguientes datos:
 
-- Dirección IP de puerta de enlace enviada
-- Contraseña del enviado (si esto no se ha cambiado, son los últimos 6 caracteres del número de serie.)
+- Dirección IP de la pasarela de envío
+- Contraseña del transmisor (si no se ha modificado, son los 6 últimos caracteres del número de serie).
 
-Luego, al hacer clic en el botón "Sincronizar", todo el equipo se creará automáticamente.
+A continuación, al hacer clic en el botón «Sincronizar», se crearán automáticamente todos los dispositivos.
 
 # Firmware V7
 
-Si está en el firmware v7, puede recuperar el token usted mismo yendo [allá](https://entrez.enphaseenergy.com/), conéctese luego haga clic en "Crear token de acceso" y copie el código jwt en la configuración del complemento jeedom (Por el momento no sabemos si este código es válido por un período ilimitado o solo por unos meses). **O** usted indica en su nombre de usuario de Enphase en "[v7] Nombre de usuario", su contraseña en "[v7] Contraseña" y finalmente el número de serie de su puerta de enlace en "[v7] Número de serie del envío", con esta información jeedom recuperará automáticamente el token tan pronto como sea necesario.
+Si tienes la versión v7 del firmware, puedes recuperar el token tú mismo accediendo a [la](https://entrez.enphaseenergy.com/), inicia sesión, haz clic en «Create access token» y copia el código JWT en la configuración del plugin de Jeedom (atención: por el momento no sabemos si este código es válido de forma ilimitada o solo durante unos meses). **O** bien, introduce tu nombre de usuario de Enphase en «[v7] Nombre de usuario», tu contraseña en «[v7] Contraseña» y, por último, el número de serie de tu pasarela en «[v7] Número de serie del Envy»; con esta información, Jeedom recuperará automáticamente el token cuando sea necesario.
 
-# Información reportada
+# Información recopilada
 
-El complemento le permite informar la siguiente información (si tiene un Enviado medido) :
+El complemento permite recopilar la siguiente información (si dispones de un Envoy-s Metered):
 
-- General (actualizar cada minuto)
-    - Cantidad de microinversores
+- General (actualización cada minuto)
+    - Número de microinversores
     - Número de baterías
-    - Estado de la batería (carga / descarga / inactivo)
-    - % de carga de la batería
-    - Producción de batería (en W)
+    - Estado de las baterías (cargando/descargando/en reposo)
+    - % de carga de las baterías
+    - Producción de baterías (en W)
     - Producción instantánea (en W)
     - Producción diaria (en Wh)
     - Producción de los últimos 7 días (en Wh)
-    - Producción desde la puesta en marcha (en Wh)
+    - Producción desde la puesta en servicio (en Wh)
     - Potencia total instantánea (en W)
     - Consumo diario (en Wh)
     - Consumo de los últimos 7 días (en Wh)
-    - Consumo desde la puesta en marcha (en Wh)
+    - Consumo desde la puesta en servicio (en Wh)
     - Potencia neta instantánea (en W)
-    - Consumo neto diario (en Wh)
+    - Consumo neto del día (en Wh)
     - Consumo neto de los últimos 7 días (en Wh)
-    - Consumo neto desde la puesta en marcha (en Wh)
-- Para cada microinversor (actualizar cada 5 minutos)
-    - Aprovisionado (Sí / No)
-    - Comunicación (sí / no)
-    - Producción (sí / no)
+    - Consumo neto desde la puesta en servicio (en Wh)
+- Por cada microinversor (actualización cada 5 minutos)
+    - Configurado (Sí/No)
+    - Comunicación (Sí/No)
+    - Producción (Sí/No)
     - Potencia (en W)
     - Potencia máxima (en W)
-- Para cada batería (actualizar cada 5 minutos)
-    - Aprovisionado (Sí / No)
-    - Comunicación (sí / no)
-    - Producción (sí / no)
+- Por cada batería (actualización cada 5 minutos)
+    - Configurado (Sí/No)
+    - Comunicación (Sí/No)
+    - Producción (Sí/No)
     - Potencia (en W)
     - Potencia máxima (en W)
     - % de carga
-    - Temperatura máxima (en ° C)
+    - Temperatura máxima (en °C)

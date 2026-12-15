@@ -1,55 +1,55 @@
-# Enphase Envoy plugin
+# Enphase Envoy Plugin
 
-Plugin to collect photovoltaic information from Envoy gateways
+Plugin for retrieving photovoltaic data from Envoy gateways
 
-# Configuration
+# Setup
 
-## Before firmware v7
+## Prior to firmware v7
 
-In order to configure the plugin, it is necessary to fill in the following information :
+To configure the plugin, you must enter the following information:
 
-- Gateway IP address sent
-- Envoy password (if this has not been changed, it is the last 6 characters of the serial number.)
+- IP address of the gateway
+- Transmitter password (if it hasn't been changed, it's the last 6 characters of the serial number.)
 
-Then, by clicking on the "Synchronize" button, all equipment will be automatically created.
+Next, when you click the "Synchronize" button, all devices will be automatically added.
 
 # V7 firmware
 
-If you are in firmware v7 you can either retrieve the token yourself by going [there](https://entrez.enphaseenergy.com/), connect then click on "Create access token" and copy the jwt code in the configuration of the jeedom plugin (At the moment we do not know if this code is valid for an unlimited period or only for a few months). **OR** you indicate in your Enphase username in "[v7] Username", your password in "[v7] Password" and finally the serial number of your gateway in "[v7] Serial number of the send", with this information jeedom will automatically retrieve the token as soon as necessary.
+If you're running firmware v7, you can either retrieve the token yourself by going to [the](https://entrez.enphaseenergy.com/), log in, then click "Create access token" and copy the JWT code into the Jeedom plugin settings (Please note that we do not currently know whether this code is valid indefinitely or only for a few months). **OR** enter your Enphase username in "[v7] Username," your password in "[v7] Password," and finally your gateway's serial number in "[v7] Envy serial number." With this information, Jeedom will automatically retrieve the token as needed.
 
-# Information reported
+# Feedback
 
-The plugin allows you to report the following information (if you have an Envoy-s Metered) :
+The plugin allows you to report the following information (if you have an Envoy-s Metered):
 
-- General (update every minute)
-    - Number of microinverters
+- General (updated every minute)
+    - Number of micro-inverters
     - Number of batteries
-    - Battery status (charging / discharging / idle)
-    - % of battery charge
-    - Battery production (in W)
-    - Instantaneous production (in W)
-    - Daily production (in Wh)
-    - Production of the last 7 days (in Wh)
+    - Battery status (charging/discharging/idle)
+    - Battery charge percentage
+    - Battery output (in W)
+    - Instantaneous power output (in W)
+    - Daily Production (in Wh)
+    - Production over the last 7 days (in Wh)
     - Production since commissioning (in Wh)
-    - Instantaneous total power (in W)
-    - Daily consumption (in Wh)
-    - Consumption of the last 7 days (in Wh)
-    - Consumption since commissioning (in Wh)
+    - Total instantaneous power (in W)
+    - Daily Energy Consumption (in Wh)
+    - Energy consumption over the last 7 days (in Wh)
+    - Energy consumption since commissioning (in Wh)
     - Instantaneous net power (in W)
-    - Daily net consumption (in Wh)
-    - Net consumption of the last 7 days (in Wh)
-    - Net consumption since commissioning (in Wh)
-- For each microinverter (update every 5 minutes)
-    - Provisioned (Yes / No)
-    - Communication (Yes / No)
-    - Production (Yes / No)
+    - Net daily energy consumption (in Wh)
+    - Net consumption over the last 7 days (in Wh)
+    - Net energy consumption since commissioning (in Wh)
+- For each micro-inverter (updated every 5 minutes)
+    - Provisioned (Yes/No)
+    - Communication (Yes/No)
+    - Production (Yes/No)
     - Power (in W)
-    - Max power (in W)
-- For each battery (update every 5 minutes)
-    - Provisioned (Yes / No)
-    - Communication (Yes / No)
-    - Production (Yes / No)
+    - Max Power (in W)
+- For each battery (updated every 5 minutes)
+    - Provisioned (Yes/No)
+    - Communication (Yes/No)
+    - Production (Yes/No)
     - Power (in W)
-    - Max power (in W)
-    - % dump
-    - Maximum temperature (in ° C)
+    - Max Power (in W)
+    - % load
+    - Maximum temperature (in °C)

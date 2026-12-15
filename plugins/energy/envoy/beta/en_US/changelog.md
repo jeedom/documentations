@@ -1,37 +1,37 @@
-# Changelog Enphase Envoy
+# Enphase Envoy Changelog
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
-- Support for custom equipment images (Jeedom 4.5)
-- Support for managing connection cookies (fixes the 401 error that some have)
+- Support for custom device images (Jeedom 4.5)
+- Support for session cookie management (fixes the 401 error that some users are experiencing)
 
-# 08/25/2024
+# 25/08/2024
 
-- Documentation update
-- Improved token renewal
+- Documentation Update
+- Improvements to token renewal
 
-# 01/08/2024
+# 08/01/2024
 
-- Preparing for jeedom 4.4
+- Preparing for Jeedom 4.4
 
-# 07/12/2023
+# 12/07/2023
 
-- Better error handling with firmware v7
-- Addition of an automatic token recovery system for firmware in v7
+- Improved error handling with firmware v7
+- Added an automatic token retrieval system for v7 firmware
 
 # 07/07/2023
 
-- Added compatibility with V7 firmwares
+- Added compatibility with V7 firmware
 
-  >**Important**
-  > You have to restart a synchronization from the plugin page otherwise you will have errors and nothing will work
+>**IMPORTANT**
+  > You'll need to restart synchronization from the plugin page; otherwise, you'll get errors and nothing will work
 
 # 05/05/2020
 
-- Change from timeout to 10s
+- Changing the timeout to 10 seconds
 
-# 04/26/2020
+# 26/04/2020
 
 - Initial version
