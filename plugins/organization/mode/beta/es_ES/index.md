@@ -1,118 +1,128 @@
-# Plugin de moda
+# Plugin Mode
 
-El complemento **Moda** le permitirá crear modos para administrar fácilmente diferentes funciones *(vivienda, alarma, presencia, etc...)* y realizar acciones automáticamente al cambiar de modo.
+El complemento **Modo** te permitirá crear modos para gestionar fácilmente diferentes funciones *(hogar, alarma, presencia, etc.)* y realizar acciones automáticamente al pasar de un modo a otro.
 
-# Configuration
+# Configuración
 
-Este complemento no requiere ninguna configuración especial y simplemente debe activarse después de la instalación.
+Este complemento no requiere ninguna configuración especial y solo hay que activarlo tras la instalación.
 
 ## Configuración del equipo
 
-Para acceder a los diferentes equipos **Moda**, tienes que ir al menú **Complementos → Organización → Moda**.
+Para acceder a los distintos equipos **Mode**, hay que ir al menú **Plugins → Organización → Mode**.
 
 >**INFORMACIÓN**
 >
->El botón + Agregar le permite agregar un nuevo equipo **Moda**.
+>El botón «+ Añadir» permite añadir un nuevo dispositivo **Mode**.
 
-Haga clic en un dispositivo **Moda** para acceder a su página de gestión. La primera pestaña da acceso a las opciones de configuración del equipo :
+Haz clic en un dispositivo en **Modo** para acceder a su página de gestión. La primera pestaña da acceso a las opciones de configuración del dispositivo:
 
-- **Nombre del equipo** : Nombre del equipo Modo.
-- **Objeto padre** : Indica el objeto padre al que pertenece el equipo.
-- **Categoría** : Permite elegir la categoría del equipo.
-- **Opciones** :
-    - **Activar** : Permite activar el equipo.
-    - **Visible** : Hace que el equipo sea visible.
+- **Nombre del dispositivo**: Nombre del dispositivo Mode.
+- **Objeto principal**: Indica el objeto principal al que pertenece el equipo.
+- **Categoría**: Permite seleccionar la categoría del equipo.
+- **Opciones**:
+    - **Activar**: Permite activar el equipo.
+    - **Visible**: Hace que el equipo sea visible.
 
-- **Comando de bloqueo** : Casilla de verificación para mostrar el comando de bloqueo en el widget.
+- **Comando de bloqueo**: Casilla de selección para mostrar el comando de bloqueo en el widget.
 
-La segunda pestaña nos permitirá definir los diferentes modos del equipo así como las acciones asociadas en caso de ser necesario :
+La segunda pestaña nos permitirá definir los distintos modos del equipo, así como las acciones asociadas, si es necesario:
 
-- **Añadir modo** : Haga clic en el botón para crear un nuevo modo en el equipo.
+- **Añadir modo**: Haz clic en el botón para crear un nuevo modo en el dispositivo.
 
-A continuación, encontrará la lista de modos existentes :
+A continuación encontrarás la lista de los modos disponibles:
 
 ![Modos](../images/mode_screenshot1.png)
 
-Pulsa sobre la línea de un modo para desplegar su configuración y acceder a la gestión de acciones de entrada/salida. La ejecución de estas acciones puede estar condicionada por el modo desde el que se llega *(modo anterior)* por acciones de entrada o por el modo que vas a *(siguiente modo)* para acciones de salida (ver [los ejemplos](#Exemples)).
+Haz clic en la línea de un modo para desplegar su configuración y acceder a la gestión de las acciones de entrada/salida. La ejecución de estas acciones puede estar condicionada por el modo desde el que se accede *(modo anterior)* en el caso de las acciones de entrada, o por el modo al que se va *(modo siguiente)* en el caso de las acciones de salida (véase [los ejemplos](#Exemples)).
 
 >**INFORMACIÓN**
 >
->Haga clic en el nombre del modo para cambiarlo. Atención, en caso de modificación del nombre de un modo, será necesario revisar todos los escenarios/equipos que hacían referencia a él bajo su antiguo nombre.
+>Haz clic en el nombre del modo para cambiarlo. Atención: si se modifica el nombre de un modo, será necesario revisar todos los escenarios y dispositivos que hacían referencia a él con su nombre anterior.
 
-# Commandes
+# Controles
 
-La lista de pedidos se puede consultar haciendo clic en el botón **Configuración avanzada** de un equipo **Moda**. Cada modo creado en un dispositivo generará el comando de acción correspondiente además de los comandos existentes :
+Se puede consultar la lista de comandos haciendo clic en el botón **Configuración avanzada** de un dispositivo en **Modo**. Cada modo creado en un dispositivo generará el comando de acción correspondiente, además de los comandos ya existentes:
 
-- **Cierre** :
-    - **Bloqueo y desbloqueo** : Le permite bloquear el termostato para evitar cualquier cambio de modo.
-    - **Desbloquear** : Desbloquea el termostato.
->La caja **Comando de bloqueo** debe estar marcado para que este comando se muestre en el widget.
+- **Cierre**:
+    - **Bloquear/Desbloquear**: Permite bloquear el termostato para evitar cualquier cambio de modo.
+    - **Desbloquear**: Permite desbloquear el termostato.
+>Debe marcarse la casilla **Control de bloqueo** para que este comando aparezca en el widget.
 
-- **Moda** : Modo actual.
-- **Modo anterior** : Modo anterior *(comando no visible por defecto)*.
-- **Volver al modo anterior** : Le permite volver al modo previamente activo.
-- **Ir al siguiente modo** : Le permite ir al siguiente modo en la lista.
+- **Modo**: Modo actual.
+- **Modo anterior**: Modo anterior *(comando no visible por defecto)*.
+- **Volver al modo anterior**: Permite volver al modo que estaba activo anteriormente.
+- **Ir al modo siguiente**: Permite pasar al modo siguiente de la lista.
 
-# Exemples
+# Color de los botones de modo
 
-## Modos de panel
+Cada modo crea un comando de acción con el mismo nombre. En un widget personalizado, estos comandos disponen de tres parámetros:
 
-Ejemplo de equipo sin acciones de entrada o salida en los modos. Los equipos de este tipo pueden ser útiles como disparadores de un escenario o para condicionar acciones en un escenario :
+- **#active_color#**: color del modo actual (por defecto `var(--bt-success-color)`) ;
+- **#inactive_color#**: color de los demás modos (por defecto `var(--al-danger-color)`) ;
+- **#current_color#**: toma el valor de #active_color# si el botón corresponde al modo actual; de lo contrario, toma el valor de #inactive_color#.
 
-![Moda volet](../images/mode_volet.png)
+Los colores predeterminados se pueden cambiar en la configuración avanzada del control, en la pestaña **Pantalla**, en la sección **Parámetros opcionales del widget** (`active_color` y `inactive_color`). El widget se vuelve a mostrar cada vez que se cambia de modo.
+
+# Ejemplos
+
+## Modos de persiana
+
+Ejemplo de dispositivo sin acciones de entrada ni de salida en los modos. Un dispositivo de este tipo puede resultar útil como desencadenante de un escenario o para condicionar acciones dentro de un escenario:
+
+![Modo persiana](../images/mode_volet.png)
 
 ## Modos de presencia
 
-Ejemplo de equipo con acciones definidas al cambiar de modo. En este equipo crearemos 3 modos desde la pestaña **Modos** equipo :
+Ejemplo de un dispositivo con acciones definidas al cambiar de modo. En este dispositivo, vamos a crear tres modos desde la pestaña **Modos** del dispositivo:
 
-- **Regalo**
+- **Presente**
 - **Ausente**
 - **Vacaciones**
 
-![Moda présence](../images/mode_presence_mode.png)
+![Modo «presencia»](../images/mode_presence_mode.png)
 
-Al cambiar al modo **Regalo**, queremos que la alarma se desactive y la calefacción pase a *Confort (2 acciones de entrada)* :
+Cuando se activa el modo **Presente**, queremos que la alarma se desactive y que la calefacción pase al modo *Confort (2 acciones de entrada)*:
 
-![Moda présence action entrée](../images/mode_presence_entree.png)
+![Modo de presencia: acción de entrada](../images/mode_presence_entree.png)
 
-Al salir del modo **Regalo** para cambiar al modo **Ausente** o **Vacaciones**, queremos que se active la alarma *(1 acción de salida)* :
+Al salir del modo **Presente** para pasar al modo **Ausente** o **Vacaciones**, queremos que se active la alarma *(1 acción de salida)*:
 
-![Moda présence action sortie](../images/mode_presence_sortie.png)
+![Modo de presencia: acción de salida](../images/mode_presence_sortie.png)
 
-Acerca de los modos **Ausente** y **Vacaciones**, simplemente crearemos en cada acción de entrada 1 para administrar la calefacción, *Respetuoso del medio ambiente* por la moda **Ausente** y *Protección contra las heladas* por la moda **Vacaciones** :
+En cuanto a los modos **Ausente** y **Vacaciones**, vamos a crear en cada uno de ellos una acción de entrada para gestionar la calefacción: *Eco* para el modo **Ausente** y *Antihielo* para el modo **Vacaciones**:
 
-![Moda absent vacances](../images/mode_presence_absent_vacances.png)
+![Modo «ausente por vacaciones»](../images/mode_presence_absent_vacances.png)
 
-### Operación Presencia
+### Cómo funcionan los modos de presencia
 
-- Cuando salimos de modo **Regalo** en la moda **Ausente**, la alarma está activada (acción para salir **Regalo**) y la calefacción cambia a *Respetuoso del medio ambiente* (acción de entrada de modo **Ausente**).  
-- Cuando salimos de modo **Regalo** en la moda **Vacaciones**, la alarma está activada (acción para salir **Regalo**) y la calefacción cambia a *Protección contra las heladas* (acción de entrada de modo **Vacaciones**).
-- Cuando salimos de modo **Ausente** en la moda **Regalo**, la alarma está desactivada (acción de entrada del **Regalo**) y la calefacción cambia a *Comodidad* (acción de entrada de modo **Regalo**).
-- Cuando salimos de modo **Ausente** en la moda **Vacaciones**, la calefacción cambia a *Protección contra las heladas* (acción de entrada de modo **Vacaciones**).
-- Cuando salimos de modo **Vacaciones** en la moda **Regalo**, la alarma está desactivada (acción de entrada del **Regalo**) y la calefacción cambia a *Comodidad* (acción de entrada de modo **Regalo**).
-- Cuando salimos de modo **Vacaciones** en la moda **Ausente**, la calefacción cambia a *Respetuoso del medio ambiente* (acción de entrada de modo **Ausente**).
+- Al pasar del modo **Presente** al modo **Ausente**, se activa la alarma (acción de salida del modo **Presente**) y la calefacción pasa al modo *Eco* (acción de entrada al modo **Ausente**).
+- Al pasar del modo **En casa** al modo **Vacaciones**, se activa la alarma (acción de salida del modo **En casa**) y la calefacción pasa al modo *Antihielo* (acción de entrada al modo **Vacaciones**).
+- Al pasar del modo **Ausente** al modo **Presente**, la alarma se desactiva (acción de entrada al modo **Presente**) y la calefacción pasa al modo *Confort* (acción de entrada al modo **Presente**).
+- Al pasar del modo **Ausente** al modo **Vacaciones**, la calefacción pasa al modo *Antihielo* (acción al activar el modo **Vacaciones**).
+- Al pasar del modo **Vacaciones** al modo **Presente**, la alarma se desactiva (acción de entrada al modo **Presente**) y la calefacción pasa al modo *Confort* (acción de entrada al modo **Presente**).
+- Al pasar del modo **Vacaciones** al modo **Ausente**, la calefacción pasa al modo *Eco* (acción al activar el modo **Ausente**).
 
-## Modos Presencia bis
+## Modos de presencia alternativos
 
-Modificamos ligeramente el ejemplo anterior para ilustrar el filtrado de acciones :
+Modificamos ligeramente el ejemplo anterior para ilustrar el filtrado de acciones:
 
-![Filtre](../images/mode_presence_filtre.png)
+![Filtro](../images/mode_presence_filtre.png)
 
-Para hacer esto, la alarma ya no se activará al salir del modo **Regalo** pero en la entrada de modos **Ausente** y **Vacaciones**. Después de la modificación obtenemos el siguiente resultado :
+Para ello, la activación de la alarma ya no se realizará al salir del modo **Presente**, sino al entrar en los modos **Ausente** y **Vacaciones**. Tras la modificación, se obtiene el siguiente resultado:
 
-![Regalo](../images/mode_presence_bis_present.png)
+![Presente](../images/mode_presence_bis_present.png)
 ![Ausente](../images/mode_presence_bis_absent.png)
 ![Vacaciones](../images/mode_presence_bis_vacances.png)
 
 >**INFORMACIÓN**
 >
->en los modos **Ausente** y **Vacaciones**, la alarma solo se activa si vienes del modo **Regalo**. Si pasamos de **Ausente** a **Vacaciones** *(O viceversa)*, la alarma ya está activada, por lo que no es necesario rehacer la acción.
+>En los modos **Ausente** y **Vacaciones**, la alarma solo se activa si se viene del modo **Presente**. Si se pasa de **Ausente** a **Vacaciones** *(o al revés)*, la alarma ya está activada, por lo que no es necesario repetir la acción.
 
-### Operación Presencia bis
+### Cómo funcionan los modos de presencia alternativos
 
-- Cuando salimos de modo **Regalo** en la moda **Ausente**, la alarma está activada (acción de entrada de modo **Ausente**) y la calefacción cambia a *Respetuoso del medio ambiente* (acción de entrada de modo **Ausente**).  
-- Cuando salimos de modo **Regalo** en la moda **Vacaciones**, la alarma está activada (acción de entrada de modo **Vacaciones**) y la calefacción cambia a *Protección contra las heladas* (acción de entrada de modo **Vacaciones**).
-- Cuando salimos de modo **Ausente** en la moda **Regalo**, la alarma está desactivada (acción de entrada del **Regalo**) y la calefacción cambia a *Comodidad* (acción de entrada de modo **Regalo**).
-- Cuando salimos de modo **Ausente** en la moda **Vacaciones**, la calefacción cambia a *Protección contra las heladas* (acción de entrada de modo **Vacaciones**). La alarma no esta activada.
-- Cuando salimos de modo **Vacaciones** en la moda **Regalo**, la alarma está desactivada (acción de entrada del **Regalo**) y la calefacción cambia a *Comodidad* (acción de entrada de modo **Regalo**).
-- Cuando salimos de modo **Vacaciones** en la moda **Ausente**, la calefacción cambia a *Respetuoso del medio ambiente* (acción de entrada de modo **Ausente**). La alarma no esta activada.
+- Al pasar del modo **Presente** al modo **Ausente**, se activa la alarma (acción de entrada en el modo **Ausente**) y la calefacción pasa al modo *Eco* (acción de entrada en el modo **Ausente**).
+- Al pasar del modo **Presente** al modo **Vacaciones**, se activa la alarma (acción de entrada en el modo **Vacaciones**) y la calefacción pasa al modo *Antihielo* (acción de entrada en el modo **Vacaciones**).
+- Al pasar del modo **Ausente** al modo **Presente**, la alarma se desactiva (acción de entrada al modo **Presente**) y la calefacción pasa al modo *Confort* (acción de entrada al modo **Presente**).
+- Al pasar del modo **Ausente** al modo **Vacaciones**, la calefacción pasa al modo *Antihielo* (acción al entrar en el modo **Vacaciones**). La alarma no se activa.
+- Al pasar del modo **Vacaciones** al modo **Presente**, la alarma se desactiva (acción de entrada al modo **Presente**) y la calefacción pasa al modo *Confort* (acción de entrada al modo **Presente**).
+- Al pasar del modo **Vacaciones** al modo **Ausente**, la calefacción pasa al modo *Eco* (acción al activar el modo **Ausente**). La alarma no se activa.

@@ -53,6 +53,16 @@ La liste des commandes est consultable en cliquant sur le bouton **Configuration
 - **Retour mode précédent** : Permet de revenir au mode précédemment actif.
 - **Aller au mode suivant** : Permet d'aller au mode suivant dans la liste.
 
+# Couleur des boutons de mode
+
+Chaque mode crée une commande action du même nom. Dans un widget personnalisé, ces commandes disposent de 3 paramètres :
+
+- **#active_color#** : couleur du mode courant (par défaut `var(--bt-success-color)`) ;
+- **#inactive_color#** : couleur des autres modes (par défaut `var(--al-danger-color)`) ;
+- **#current_color#** : vaut #active_color# si le bouton correspond au mode courant, #inactive_color# sinon.
+
+Les couleurs par défaut peuvent être remplacées dans la configuration avancée de la commande, onglet **Affichage**, section **Paramètres optionnels widget** (`active_color` et `inactive_color`). Le widget est réaffiché à chaque changement de mode.
+
 # Exemples
 
 ## Modes Volet

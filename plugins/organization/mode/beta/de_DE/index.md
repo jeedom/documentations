@@ -1,118 +1,128 @@
-# Mode Plugin
+# Mode-Plugin
 
-Das Plugin **Mode** ermöglicht es Ihnen, Modi zu erstellen, um verschiedene Funktionen einfach zu verwalten *(Gehäuse, Alarm, Anwesenheit usw...)* und Aktionen automatisch ausführen, wenn Sie zwischen den Modi wechseln.
+Mit dem Plugin **Mode** können Sie Modi erstellen, um verschiedene Funktionen *(Wohnen, Alarm, Anwesenheit usw.)* einfach zu verwalten und beim Wechsel von einem Modus zum anderen automatisch Aktionen auszuführen.
 
-# Configuration
+# Konfiguration
 
-Dieses Plugin erfordert keine spezielle Konfiguration und muss nach der Installation einfach aktiviert werden.
+Dieses Plugin erfordert keine besondere Konfiguration und muss nach der Installation lediglich aktiviert werden.
 
 ## Gerätekonfiguration
 
-Um auf die verschiedenen Geräte zuzugreifen **Mode**, du musst ins menü gehen **Plugins → Organisation → Mode**.
+Um auf die verschiedenen **Mode**-Funktionen zuzugreifen, gehen Sie zum Menü **Plugins → Organisation → Mode**.
 
 >**INFORMATION**
 >
->Mit der Schaltfläche + Hinzufügen können Sie ein neues Gerät hinzufügen **Mode**.
+>Mit der Schaltfläche „+ Hinzufügen“ können Sie ein neues Gerät vom Typ **Mode** hinzufügen.
 
-Klicken Sie auf ein Gerät **Mode** um auf seine Verwaltungsseite zuzugreifen. Die erste Registerkarte bietet Zugriff auf die Gerätekonfigurationsoptionen :
+Klicken Sie auf ein Gerät im **Modus**, um dessen Verwaltungsseite aufzurufen. Über die erste Registerkarte gelangen Sie zu den Konfigurationsoptionen des Geräts:
 
-- **Ausrüstungsname** : Gerätename Modus.
-- **Übergeordnetes Objekt** : Gibt das übergeordnete Objekt an, zu dem das Gerät gehört.
-- **Kategorie** : Ermöglicht die Auswahl der Gerätekategorie.
-- **Optionen** :
-    - **Aktivieren** : Ermöglicht es Ihnen, das Gerät zu aktivieren.
-    - **Sichtbar** : Macht Ausrüstung sichtbar.
+- **Gerätename**: Name des Geräts „Mode“.
+- **Übergeordnetes Objekt**: Gibt das übergeordnete Objekt an, zu dem das Gerät gehört.
+- **Kategorie**: Hier können Sie die Kategorie des Geräts auswählen.
+- **Optionen**:
+    - **Aktivieren**: Damit wird das Gerät aktiviert.
+    - **Sichtbar**: Macht das Gerät sichtbar.
 
-- **Sperrbefehl** : Kontrollkästchen zum Anzeigen des Sperrbefehls im Widget.
+- **Verriegelungssteuerung**: Kontrollkästchen, um die Verriegelungssteuerung im Widget anzuzeigen.
 
-Auf der zweiten Registerkarte können wir die verschiedenen Modi des Geräts sowie bei Bedarf die damit verbundenen Aktionen definieren :
+Auf der zweiten Registerkarte können wir die verschiedenen Betriebsmodi des Geräts sowie gegebenenfalls die damit verbundenen Aktionen festlegen:
 
-- **Modus hinzufügen** : Klicken Sie auf die Schaltfläche, um einen neuen Modus im Gerät zu erstellen.
+- **Modus hinzufügen**: Klicken Sie auf die Schaltfläche, um einen neuen Modus im Gerät zu erstellen.
 
-Nachfolgend finden Sie die Liste der vorhandenen Modi :
+Nachfolgend finden Sie eine Liste der verfügbaren Modi:
 
 ![Modi](../images/mode_screenshot1.png)
 
-Klicken Sie auf die Zeile eines Modus, um seine Konfiguration bereitzustellen und auf die Verwaltung von Ein-/Austrittsaktionen zuzugreifen. Die Ausführung dieser Aktionen kann durch den Modus bedingt sein, aus dem man kommt *(vorheriger Modus)* für Eingabeaktionen oder durch den Modus, in den Sie gehen *(nächster Modus)* für Exit-Aktionen (vgl [die Beispiele](#Exemples)).
+Klicken Sie auf die Zeile eines Modus, um dessen Konfiguration anzuzeigen und auf die Verwaltung der Ein-/Ausgangsaktionen zuzugreifen. Die Ausführung dieser Aktionen kann vom Modus, aus dem man kommt *(vorheriger Modus)* bei Eingangsaktionen oder vom Modus, zu dem man wechselt *(nächster Modus)* bei Ausgangsaktionen abhängig sein (siehe [die Beispiele](#Exemples)).
 
 >**INFORMATION**
 >
->Klicken Sie auf den Namen des Modus, um ihn zu ändern. Achtung, im Falle einer Änderung des Namens eines Modus müssen alle Szenarien/Geräte überprüft werden, die unter seinem alten Namen darauf verwiesen haben.
+>Klicken Sie auf den Namen des Modus, um ihn zu ändern. Achtung: Wenn Sie den Namen eines Modus ändern, müssen Sie alle Szenarien und Geräte überprüfen, die unter dem alten Namen darauf verwiesen haben.
 
-# Commandes
+# Steuerungen
 
-Die Liste der Bestellungen kann durch Klicken auf die Schaltfläche eingesehen werden **Erweiterte Einrichtung** eines Gerätes **Mode**. Jeder in einem Gerät erstellte Modus generiert zusätzlich zu den vorhandenen Befehlen den entsprechenden Aktionsbefehl :
+Die Liste der Befehle kann durch Klicken auf die Schaltfläche **Erweiterte Konfiguration** eines Geräts im **Modus** aufgerufen werden. Jeder in einem Gerät erstellte Modus generiert zusätzlich zu den bereits vorhandenen Befehlen den entsprechenden Aktionsbefehl:
 
-- **Verriegelung** :
-    - **Verriegeln Entriegeln** : Ermöglicht Ihnen, den Thermostat zu sperren, um eine Modusänderung zu verhindern.
-    - **Freischalten** : Entriegelt den Thermostat.
->Die Kiste **Sperrbefehl** muss aktiviert sein, damit dieser Befehl im Widget angezeigt wird.
+- **Verriegelung**:
+    - **Sperren/Entsperren**: Ermöglicht es, den Thermostat zu sperren, um eine Änderung des Betriebsmodus zu verhindern.
+    - **Entsperren**: Dient zum Entsperren des Thermostats.
+>Das Kontrollkästchen **Verriegelungsbefehl** muss aktiviert sein, damit dieser Befehl im Widget angezeigt wird.
 
-- **Mode** : Momentaner Zustand.
-- **Vorheriger Modus** : Vorheriger Modus *(Befehl standardmäßig nicht sichtbar)*.
-- **Zurück zum vorherigen Modus** : Ermöglicht die Rückkehr zum zuvor aktiven Modus.
-- **Gehen Sie zum nächsten Modus** : Ermöglicht Ihnen, zum nächsten Modus in der Liste zu wechseln.
+- **Modus**: Aktueller Modus.
+- **Vorheriger Modus**: Vorheriger Modus *(Befehl standardmäßig nicht sichtbar)*.
+- **Zurück zum vorherigen Modus**: Hiermit kehren Sie zum zuvor aktiven Modus zurück.
+- **Zum nächsten Modus wechseln**: Ermöglicht den Wechsel zum nächsten Modus in der Liste.
 
-# Exemples
+# Farbe der Modus-Tasten
 
-## Bereichsmodi
+Jeder Modus erstellt einen gleichnamigen Aktionsbefehl. In einem benutzerdefinierten Widget verfügen diese Befehle über drei Parameter:
 
-Beispiel für Ausrüstung ohne Ein- oder Ausstiegsaktionen in den Modi. Geräte dieses Typs können als Auslöser für ein Szenario oder zur Konditionierung von Aktionen in einem Szenario nützlich sein :
+- **#active_color#**: Farbe des aktuellen Modus (Standard `var(--bt-success-color)`) ;
+- **#inactive_color#**: Farbe der anderen Modi (Standard `var(--al-danger-color)`) ;
+- **#current_color#**: entspricht #active_color#, wenn die Schaltfläche dem aktuellen Modus entspricht, andernfalls #inactive_color#.
 
-![Mode volet](../images/mode_volet.png)
+Die Standardfarben können in den erweiterten Einstellungen des Befehls unter der Registerkarte **Anzeige** im Abschnitt **Optionale Widget-Einstellungen** geändert werden (`active_color` und `inactive_color`). Das Widget wird bei jedem Moduswechsel neu angezeigt.
+
+# Beispiele
+
+## Rollladenmodi
+
+Beispiel für ein Gerät ohne Ein- oder Ausgabemaßnahmen in den Betriebsmodi. Ein solches Gerät kann als Auslöser für ein Szenario oder zur Bedingung von Aktionen in einem Szenario nützlich sein:
+
+![Rollladenmodus](../images/mode_volet.png)
 
 ## Anwesenheitsmodi
 
-Beispiel für Geräte mit definierten Aktionen beim Wechseln des Modus. In diesem Gerät erstellen wir 3 Modi auf der Registerkarte **Modi** Ausrüstung :
+Beispiel für ein Gerät mit definierten Aktionen beim Wechsel des Modus. Bei diesem Gerät erstellen wir über die Registerkarte **Modi** des Geräts drei Modi:
 
-- **Vorhanden**
-- **Abwesend**
-- **Ferien**
+- **Gegenwart**
+- **Nicht vorhanden**
+- **Urlaub**
 
-![Mode présence](../images/mode_presence_mode.png)
+![Anwesenheitsmodus](../images/mode_presence_mode.png)
 
-Beim Umschalten in den Modus **Vorhanden**, Wir möchten, dass der Alarm deaktiviert und die Heizung eingeschaltet wird *Komfort (2 Eingangsaktionen)* :
+Wenn man in den Modus **„Anwesend“** wechselt, soll der Alarm deaktiviert werden und die Heizung auf *„Komfort“ (2 Eingabeaktionen)* umgeschaltet werden:
 
-![Mode présence action entrée](../images/mode_presence_entree.png)
+![Präsenzmodus – Aktion am Eingang](../images/mode_presence_entree.png)
 
-Beim Verlassen des Modus **Vorhanden** in den Modus wechseln **Abwesend** oder **Ferien**, Wir möchten, dass der Alarm aktiviert wird *(1 Exit-Aktion)* :
+Wenn man den Modus **„Zu Hause“** verlässt und in den Modus **„Abwesend“** oder **„Urlaub“** wechselt, soll die Alarmanlage aktiviert werden *(1 Ausgangsaktion)*:
 
-![Mode présence action sortie](../images/mode_presence_sortie.png)
+![Anwesenheitsmodus – Ausgangsaktion](../images/mode_presence_sortie.png)
 
-Über die Modi **Abwesend** und **Ferien**, Wir werden nur auf jeder 1-Eingabe-Aktion erstellen, um die Heizung zu verwalten, *Umweltfreundlich* für Mode **Abwesend** und *Frostschutz* für Mode **Ferien** :
+Was die Modi **Abwesend** und **Urlaub** betrifft, werden wir für jeden Modus jeweils eine Eingangsaktion zur Steuerung der Heizung erstellen: *Eco* für den Modus **Abwesend** und *Frostschutz* für den Modus **Urlaub**:
 
-![Mode absent vacances](../images/mode_presence_absent_vacances.png)
+![Urlaubsmodus](../images/mode_presence_absent_vacances.png)
 
-### Betriebspräsenz
+### Funktionsweise der Anwesenheitsmodi
 
-- Wenn wir den Modus verlassen **Vorhanden** in Mode **Abwesend**, Der Alarm wird aktiviert (Aktion zum Beenden **Vorhanden**) und die Heizung schaltet auf *Umweltfreundlich* (Moduseintrittsaktion **Abwesend**).  
-- Wenn wir den Modus verlassen **Vorhanden** in Mode **Ferien**, Der Alarm wird aktiviert (Aktion zum Beenden **Vorhanden**) und die Heizung schaltet auf *Frostschutz* (Moduseintrittsaktion **Ferien**).
-- Wenn wir den Modus verlassen **Abwesend** in Mode **Vorhanden**, Der Alarm ist deaktiviert (Eingabeaktion des **Vorhanden**) und die Heizung schaltet auf *Kompfort* (Moduseintrittsaktion **Vorhanden**).
-- Wenn wir den Modus verlassen **Abwesend** in Mode **Ferien**, Heizung schaltet um *Frostschutz* (Moduseintrittsaktion **Ferien**).
-- Wenn wir den Modus verlassen **Ferien** in Mode **Vorhanden**, Der Alarm ist deaktiviert (Eingabeaktion des **Vorhanden**) und die Heizung schaltet auf *Kompfort* (Moduseintrittsaktion **Vorhanden**).
-- Wenn wir den Modus verlassen **Ferien** in Mode **Abwesend**, Heizung schaltet um *Umweltfreundlich* (Moduseintrittsaktion **Abwesend**).
+- Wenn man vom Modus **„Zu Hause“** in den Modus **„Abwesend“** wechselt, wird der Alarm aktiviert (Aktion beim Verlassen des Modus **„Zu Hause“**) und die Heizung schaltet auf *Eco* um (Aktion beim Wechsel in den Modus **„Abwesend“**).
+- Wenn man vom Modus **„Zu Hause“** in den Modus **„Urlaub“** wechselt, wird der Alarm aktiviert (Aktion beim Verlassen des Modus **„Zu Hause“**) und die Heizung schaltet auf *Frostschutz* (Aktion beim Wechsel in den Modus **„Urlaub“**).
+- Wenn man vom Modus **Abwesend** in den Modus **Anwesend** wechselt, wird der Alarm deaktiviert (Eingabeaktion für den Modus **Anwesend**) und die Heizung schaltet auf *Komfort* um (Eingabeaktion für den Modus **Anwesend**).
+- Wenn man vom Modus **Abwesend** in den Modus **Urlaub** wechselt, schaltet die Heizung auf *Frostschutz* um (Aktion beim Aufrufen des Modus **Urlaub**).
+- Wenn man vom Modus **Urlaub** in den Modus **Zuhause** wechselt, wird der Alarm deaktiviert (Eingabeaktion für den Modus **Zuhause**) und die Heizung wechselt in den Modus *Komfort* (Eingabeaktion für den Modus **Zuhause**).
+- Wenn man vom Modus **Urlaub** in den Modus **Abwesend** wechselt, schaltet die Heizung auf *Eco* um (Aktion beim Aufrufen des Modus **Abwesend**).
 
-## Modi Anwesenheit bis
+## Alternative Anwesenheitsmodi
 
-Wir haben das vorherige Beispiel geringfügig geändert, um die Filterung nach Aktionen zu veranschaulichen :
+Wir ändern das vorherige Beispiel leicht ab, um die Filterung nach Aktionen zu veranschaulichen:
 
-![Filtre](../images/mode_presence_filtre.png)
+![Filter](../images/mode_presence_filtre.png)
 
-Dazu wird der Alarm beim Verlassen des Modus nicht mehr aktiviert **Vorhanden** aber bei der Eingabe von Modi **Abwesend** und **Ferien**. Nach der Modifikation erhalten wir folgendes Ergebnis :
+Dazu erfolgt die Aktivierung des Alarms nicht mehr beim Verlassen des Modus **Anwesend**, sondern beim Wechsel in die Modi **Abwesend** und **Urlaub**. Nach der Änderung ergibt sich folgendes Ergebnis:
 
-![Vorhanden](../images/mode_presence_bis_present.png)
+![Anwesend](../images/mode_presence_bis_present.png)
 ![Abwesend](../images/mode_presence_bis_absent.png)
-![Ferien](../images/mode_presence_bis_vacances.png)
+![Urlaub](../images/mode_presence_bis_vacances.png)
 
 >**INFORMATION**
 >
->auf die Modi **Abwesend** und **Ferien**, Der Alarm wird nur aktiviert, wenn Sie aus dem Modus kommen **Vorhanden**. Wenn wir gehen von **Abwesend** beim **Ferien** *(Oder umgekehrt)*, Der Alarm ist bereits aktiviert, sodass die Aktion nicht wiederholt werden muss.
+>In den Modi **Abwesend** und **Urlaub** wird der Alarm nur aktiviert, wenn man aus dem Modus **Anwesend** wechselt. Wechselt man von **Abwesend** zu **Urlaub** *(oder umgekehrt)*, ist der Alarm bereits aktiviert, sodass die Aktion nicht erneut durchgeführt werden muss.
 
-### Betrieb Anwesenheit bis
+### Funktionsweise der alternativen Anwesenheitsmodi
 
-- Wenn wir den Modus verlassen **Vorhanden** in Mode **Abwesend**, Der Alarm ist aktiviert (Moduseintragsaktion **Abwesend**) und die Heizung schaltet auf *Umweltfreundlich* (Moduseintrittsaktion **Abwesend**).  
-- Wenn wir den Modus verlassen **Vorhanden** in Mode **Ferien**, Der Alarm ist aktiviert (Moduseintragsaktion **Ferien**) und die Heizung schaltet auf *Frostschutz* (Moduseintrittsaktion **Ferien**).
-- Wenn wir den Modus verlassen **Abwesend** in Mode **Vorhanden**, Der Alarm ist deaktiviert (Eingabeaktion des **Vorhanden**) und die Heizung schaltet auf *Kompfort* (Moduseintrittsaktion **Vorhanden**).
-- Wenn wir den Modus verlassen **Abwesend** in Mode **Ferien**, Heizung schaltet um *Frostschutz* (Moduseintrittsaktion **Ferien**). Der Alarm ist nicht aktiviert.
-- Wenn wir den Modus verlassen **Ferien** in Mode **Vorhanden**, Der Alarm ist deaktiviert (Eingabeaktion des **Vorhanden**) und die Heizung schaltet auf *Kompfort* (Moduseintrittsaktion **Vorhanden**).
-- Wenn wir den Modus verlassen **Ferien** in Mode **Abwesend**, Heizung schaltet um *Umweltfreundlich* (Moduseintrittsaktion **Abwesend**). Der Alarm ist nicht aktiviert.
+- Wenn man vom Modus **„Zu Hause“** in den Modus **„Abwesend“** wechselt, wird der Alarm aktiviert (Eingabeaktion für den Modus **„Abwesend“**) und die Heizung schaltet auf *Eco* um (Eingabeaktion für den Modus **„Abwesend“**).
+- Wenn man vom Modus **„Zu Hause“** in den Modus **„Urlaub“** wechselt, wird der Alarm aktiviert (Eingabeaktion für den Modus **„Urlaub“**) und die Heizung schaltet auf *Frostschutz* um (Eingabeaktion für den Modus **„Urlaub“**).
+- Wenn man vom Modus **Abwesend** in den Modus **Anwesend** wechselt, wird der Alarm deaktiviert (Eingabeaktion für den Modus **Anwesend**) und die Heizung schaltet auf *Komfort* um (Eingabeaktion für den Modus **Anwesend**).
+- Wenn man vom Modus **Abwesend** in den Modus **Urlaub** wechselt, schaltet die Heizung auf *Frostschutz* um (Aktion beim Eintritt in den Modus **Urlaub**). Der Alarm wird nicht aktiviert.
+- Wenn man vom Modus **Urlaub** in den Modus **Zuhause** wechselt, wird der Alarm deaktiviert (Eingabeaktion für den Modus **Zuhause**) und die Heizung wechselt in den Modus *Komfort* (Eingabeaktion für den Modus **Zuhause**).
+- Wenn man vom Modus **Urlaub** in den Modus **Abwesend** wechselt, schaltet die Heizung in den *Eco*-Modus (Aktion beim Eintritt in den Modus **Abwesend**). Die Alarmanlage wird nicht aktiviert.

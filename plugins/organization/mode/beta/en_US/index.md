@@ -1,118 +1,128 @@
-# Fashion Plugin
+# Mode plugin
 
-The plug-in **Fashion** will allow you to create modes to easily manage different features *(housing, alarm, presence, etc...)* and perform actions automatically when switching between modes.
+The **Mode** plugin lets you create modes to easily manage different features *(home, alarm, presence, etc.)* and automatically perform actions when switching from one mode to another.
 
-# Configuration
+# Setup
 
 This plugin does not require any special configuration and simply needs to be activated after installation.
 
 ## Equipment configuration
 
-To access the various equipment **Fashion**, you have to go to the menu **Plugins → Organization → Fashion**.
+To access the various **mode** features, go to the **Plugins → Organization → Mode** menu.
 
 >**INFORMATION**
 >
->The + Add button allows you to add a new equipment **Fashion**.
+>The "+ Add" button lets you add a new **mode** device.
 
-Click on a device **Fashion** to access its management page. The first tab gives access to the equipment configuration options :
+Click on a device in **mode** to access its management page. The first tab provides access to the device's configuration options:
 
-- **Equipment name** : Mode equipment name.
-- **Parent object** : Indicates the parent object to which the equipment belongs.
-- **Category** : Allows you to choose the category of the equipment.
-- **Options** :
-    - **Activate** : Allows you to make the equipment active.
-    - **Visible** : Makes equipment visible.
+- **Device Name**: Device Name Mode.
+- **Parent Object**: Specifies the parent object to which the device belongs.
+- **Category**: Allows you to select the category of the device.
+- **Options**:
+    - **Activate**: Turns the device active.
+    - **Visible**: Makes the device visible.
 
-- **Lock command** : Checkbox to show lock command on widget.
+- **Lock Command**: Checkbox to display the lock command on the widget.
 
-The second tab will allow us to define the different modes of the equipment as well as the associated actions if necessary :
+The second tab allows us to define the device’s various modes and the associated actions, if necessary:
 
-- **Add mode** : Click the button to create a new mode in the equipment.
+- **Add Mode**: Click the button to create a new mode for the device.
 
-Below, you find the list of existing modes :
+Below is a list of the available modes:
 
 ![Modes](../images/mode_screenshot1.png)
 
-Click on the line of a mode to deploy its configuration and access the management of entry/exit actions. The execution of these actions can be conditioned by the mode from which one arrives *(previous mode)* for entry actions or by the mode you are going to *(next mode)* for exit actions (see [the examples](#Exemples)).
+Click on a mode's row to expand its configuration and access the management of input/output actions. The execution of these actions may be conditioned by the mode from which you are coming *(previous mode)* for input actions, or by the mode to which you are going *(next mode)* for output actions (see [the examples](#Exemples)).
 
 >**INFORMATION**
 >
->Click on the name of the mode to change it. Attention, in case of modification of the name of a mode, it will be necessary to review all the scenarios/equipment which referred to it under its old name.
+>Click on the mode name to change it. Please note that if you change a mode’s name, you’ll need to review all the scenarios and devices that referenced it by its old name.
 
-# Commandes
+# Commands
 
-The list of orders can be consulted by clicking on the button **Advanced Setup** of a piece of equipment **Fashion**. Each mode created in a device will generate the corresponding action command in addition to the existing commands :
+You can view the list of commands by clicking the **Advanced Configuration** button for a device's **Mode**. Each mode created for a device will generate the corresponding action command in addition to the existing commands:
 
-- **Locking** :
-    - **Lock/Unlock** : Allows you to lock the thermostat to prevent any mode change.
-    - **Unlock** : Unlocks the thermostat.
->The box **Lock command** must be checked for this command to be displayed on the widget.
+- **Locking**:
+    - **Lock/Unlock**: Locks the thermostat to prevent any mode changes.
+    - **Unlock**: Unlocks the thermostat.
+>The **Lock Control** command must be checked for this command to appear on the widget.
 
-- **Fashion** : Current Mode.
-- **Previous mode** : Previous mode *(command not visible by default)*.
-- **Back to previous mode** : Allows you to return to the previously active mode.
-- **Go to next mode** : Allows you to go to the next mode in the list.
+- **Mode**: Current mode.
+- **Previous Mode**: Previous Mode *(command not visible by default)*.
+- **Return to Previous Mode**: Returns to the previously active mode.
+- **Go to the next mode**: Allows you to go to the next mode in the list.
 
-# Exemples
+# Mode button colors
 
-## Pane Modes
+Each mode creates an action command with the same name. In a custom widget, these commands have 3 parameters:
 
-Example of equipment without entry or exit actions on the modes. Equipment of this type can be useful as a trigger for a scenario or to condition actions in a scenario :
+- **#active_color#**: color of the current mode (default `var(--bt-success-color)`) ;
+- **#inactive_color#**: color of other modes (default `var(--al-danger-color)`) ;
+- **#current_color#**: is #active_color# if the button corresponds to the current mode, and #inactive_color# otherwise.
 
-![Fashion volet](../images/mode_volet.png)
+The default colors can be changed in the command's advanced settings, under the **Display** tab, in the **Optional Widget Settings** section (`active_color` and `inactive_color`). The widget is redrawn every time the mode changes.
 
-## Presence Modes
+# Examples
 
-Example of equipment with actions defined when changing modes. In this equipment we will create 3 modes from the tab **Modes** equipment :
+## Shutter modes
+
+Example of a device with no input or output actions in any modes. A device of this type can be useful as a trigger for a scenario or to condition actions within a scenario:
+
+![Shutter Mode](../images/mode_volet.png)
+
+## Presence modes
+
+Example of a device with actions defined when switching modes. For this device, we will create three modes using the **Modes** tab:
 
 - **Present**
 - **Absent**
-- **Vacation**
+- **Vacations**
 
-![Fashion présence](../images/mode_presence_mode.png)
+![Mode présence](../images/mode_presence_mode.png)
 
-When switching to the mode **Present**, we want the alarm to be deactivated and the heating to switch to *Comfort (2 input actions)* :
+When switching to **Home** mode, we want the alarm to turn off and the heating to switch to *Comfort (2 input actions)*:
 
-![Fashion présence action entrée](../images/mode_presence_entree.png)
+![Mode présence action entrée](../images/mode_presence_entree.png)
 
-When exiting the mode **Present** to switch to mode **Absent** or **Vacation**, we want the alarm to activate *(1 exit action)* :
+When switching from **Home** mode to **Away** or **Vacation** mode, we want the alarm to become active *(1 exit action)*:
 
-![Fashion présence action sortie](../images/mode_presence_sortie.png)
+![Mode présence action sortie](../images/mode_presence_sortie.png)
 
-About the modes **Absent** and **Vacation**, we will just create on each 1 input action to manage the heating, *Eco-friendly* for fashion **Absent** and *Frost protection* for fashion **Vacation** :
+For the **Away** and **Vacation** modes, we’ll simply create one input action for each to control the heating: *Eco* for **Away** mode and *Frost Protection* for **Vacation** mode:
 
-![Fashion absent vacances](../images/mode_presence_absent_vacances.png)
+![Vacation Mode](../images/mode_presence_absent_vacances.png)
 
-### Operation Presence
+### How presence modes work
 
-- When we go out of mode **Present** in fashion **Absent**, the alarm is activated (action to exit **Present**) and the heating switches to *Eco-friendly* (mode entry action **Absent**).  
-- When we go out of mode **Present** in fashion **Vacation**, the alarm is activated (action to exit **Present**) and the heating switches to *Frost protection* (mode entry action **Vacation**).
-- When we go out of mode **Absent** in fashion **Present**, the alarm is deactivated (entry action of the **Present**) and the heating switches to *Comfort* (mode entry action **Present**).
-- When we go out of mode **Absent** in fashion **Vacation**, heating switches to *Frost protection* (mode entry action **Vacation**).
-- When we go out of mode **Vacation** in fashion **Present**, the alarm is deactivated (entry action of the **Present**) and the heating switches to *Comfort* (mode entry action **Present**).
-- When we go out of mode **Vacation** in fashion **Absent**, heating switches to *Eco-friendly* (mode entry action **Absent**).
+- When switching from **Home** mode to **Away** mode, the alarm is active (action triggered by exiting **Home** mode) and the heating switches to *Eco* (action triggered by entering **Away** mode).
+- When switching from **Home** mode to **Vacation** mode, the alarm is active (action triggered by exiting **Home** mode) and the heating switches to *Frost Protection* (action triggered by entering **Vacation** mode).
+- When switching from **Away** mode to **Home** mode, the alarm is deactivated (**Home** mode entry action) and the heating switches to *Comfort* (**Home** mode entry action).
+- When switching from **Away** mode to **Vacation** mode, the heating switches to *Frost Protection* (action triggered by entering **Vacation** mode).
+- When switching from **Vacation** mode to **Home** mode, the alarm is deactivated (**Home** mode entry action) and the heating switches to *Comfort* (**Home** mode entry action).
+- When you switch from **Vacation** mode to **Away** mode, the heating switches to *Eco* (action triggered by entering **Away** mode).
 
-## Modes Presence bis
+## Alternative presence modes
 
-We modify the previous example slightly to illustrate the filtering on actions :
+Let's slightly modify the previous example to illustrate filtering by actions:
 
-![Filtre](../images/mode_presence_filtre.png)
+![Filter](../images/mode_presence_filtre.png)
 
-To do this, the alarm will no longer be activated when exiting the mode **Present** but on the entry of modes **Absent** and **Vacation**. After modification we get the following result :
+To achieve this, the alarm will no longer be triggered when exiting **Home** mode, but rather when entering **Away** and **Vacation** modes. After making this change, the result is as follows:
 
 ![Present](../images/mode_presence_bis_present.png)
-![Absent](../images/mode_presence_bis_absent.png)
-![Vacation](../images/mode_presence_bis_vacances.png)
+![Away](../images/mode_presence_bis_absent.png)
+![Vacations](../images/mode_presence_bis_vacances.png)
 
 >**INFORMATION**
 >
->on the modes **Absent** and **Vacation**, the alarm is only activated if you come from the mode **Present**. If we go from **Absent** at **Vacation** *(Or vice versa)*, the alarm is already activated, so there is no need to redo the action.
+>In **Away** and **Vacation** modes, the alarm is active only if you switch from **Home** mode. If you switch from **Away** to **Vacation** *(or vice versa)*, the alarm is already active, so there is no need to repeat the action.
 
-### Operation Presence bis
+### How the alternative presence modes work
 
-- When we go out of mode **Present** in fashion **Absent**, the alarm is activated (mode entry action **Absent**) and the heating switches to *Eco-friendly* (mode entry action **Absent**).  
-- When we go out of mode **Present** in fashion **Vacation**, the alarm is activated (mode entry action **Vacation**) and the heating switches to *Frost protection* (mode entry action **Vacation**).
-- When we go out of mode **Absent** in fashion **Present**, the alarm is deactivated (entry action of the **Present**) and the heating switches to *Comfort* (mode entry action **Present**).
-- When we go out of mode **Absent** in fashion **Vacation**, heating switches to *Frost protection* (mode entry action **Vacation**). The alarm is not activated.
-- When we go out of mode **Vacation** in fashion **Present**, the alarm is deactivated (entry action of the **Present**) and the heating switches to *Comfort* (mode entry action **Present**).
-- When we go out of mode **Vacation** in fashion **Absent**, heating switches to *Eco-friendly* (mode entry action **Absent**). The alarm is not activated.
+- When switching from **Home** mode to **Away** mode, the alarm is active (**Away** mode entry action) and the heating switches to *Eco* (**Away** mode entry action).
+- When switching from **Home** mode to **Vacation** mode, the alarm is active (**Vacation** mode action) and the heating switches to *Frost Protection* (**Vacation** mode action).
+- When switching from **Away** mode to **Home** mode, the alarm is deactivated (**Home** mode entry action) and the heating switches to *Comfort* (**Home** mode entry action).
+- When switching from **Away** mode to **Vacation** mode, the heating switches to *Frost Protection* (action triggered by entering **Vacation** mode). The alarm is not activated.
+- When switching from **Vacation** mode to **Home** mode, the alarm is deactivated (**Home** mode entry action) and the heating switches to *Comfort* (**Home** mode entry action).
+- When switching from **Vacation** mode to **Away** mode, the heating switches to *Eco* (action triggered by entering **Away** mode). The alarm is not activated.
