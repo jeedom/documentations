@@ -1,26 +1,26 @@
 # Changelog Click link
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
-# 11/19/2020
+# 19/11/2020
 
-- New presentation of the list of objects
-- Update plugin icon
+- New layout for the list of objects
+- Plugin icon update
 
-# 05/26/2020
+# 26/05/2020
 
-- Bugfix
+- Bug fixes
 
-# 08/13/2019
+# 13/08/2019
 
 - Support for PHP 7.3
 
-# 04/25/2018
+# 25/04/2018
 
-- Correction of a bug on the image of the plugin equipment
+- Fixed a bug related to the device images in the plugin
 
-# 03/16/2018
+# 16/03/2018
 
--  Bugfix
+-  Bug fixes

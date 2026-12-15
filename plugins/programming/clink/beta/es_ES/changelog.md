@@ -1,26 +1,26 @@
-# Registro de cambios Haga clic en el enlace
+# Registro de cambios. Haz clic en el enlace
 
->**Importante**
+>**IMPORTANTE**
 >
->Como recordatorio si no hay información sobre la actualización, significa que solo se refiere a la actualización de documentación, traducción o texto
+>Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
 # 19/11/2020
 
-- Nueva presentación de la lista de objetos
-- Actualizar el icono del complemento
+- Nuevo diseño de la lista de objetos
+- Actualización del icono del complemento
 
 # 26/05/2020
 
-- Correcciones de errores
+- Corrección de errores
 
-# 08/13/2019
+# 13/08/2019
 
-- Soporte para PHP 7.3
+- Compatibilidad con PHP 7.3
 
 # 25/04/2018
 
-- Corrección de un error en la imagen del equipo del complemento
+- Se ha corregido un error en la imagen de los dispositivos del complemento
 
-# 03/16/2018
+# 16/03/2018
 
--  Correcciones de errores
+-  Corrección de errores

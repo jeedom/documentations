@@ -1,26 +1,26 @@
-# Änderungsprotokoll Klicken Sie auf den Link
+# Änderungsprotokoll – Link anklicken
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 19.11.2020
+# 19/11/2020
 
-- Neue Darstellung der Objektliste
-- Plugin-Symbol aktualisieren
+- Neue Darstellung der Liste der Objekte
+- Aktualisierung des Plugin-Symbols
 
-# 26.05.2020
+# 26/05/2020
 
-- Fehlerbehebungen
+- Fehlerbehebung
 
-# 2019.08.13
+# 13/08/2019
 
 - Unterstützung für PHP 7.3
 
-# 25.04.2008
+# 25/04/2018
 
-- Korrektur eines Fehlers im Image der Plugin-Ausrüstung
+- Behebung eines Fehlers bei der Darstellung der Geräte im Plugin
 
-# 2018.03.16
+# 16/03/2018
 
--  Fehlerbehebungen
+-  Fehlerbehebung

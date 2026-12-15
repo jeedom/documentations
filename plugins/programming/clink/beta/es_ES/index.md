@@ -1,66 +1,66 @@
-# Haga clic en el complemento de enlace
+# Complemento Click Link
 
-Este complemento permite la gestión de enlaces y eventos directamente en la interfaz de Jeedom. Puede, por ejemplo, crear un comando que abra un modal (ventana de diálogo) con una vista que contenga sus cámaras. Esto permite que cuando alguien toca el timbre de la puerta se muestre la cámara de entrada en su Jeedom.
+Este complemento permite gestionar enlaces y eventos directamente desde la interfaz de Jeedom. Por ejemplo, podrás crear un comando que abra una ventana modal (ventana de diálogo) con una vista que muestre tus cámaras. De este modo, cuando alguien llame al timbre, se mostrará la cámara de la entrada en tu Jeedom.
 
-# Configuración del plugin
+# Configuración del complemento
 
-Después de descargar el complemento, simplemente actívelo, no hay configuración en este nivel.
+Una vez descargado el complemento, solo hay que activarlo; no es necesario realizar ninguna configuración.
 
 ![clink1](../images/clink1.PNG)
 
-# Configuración del equipo
+# Configuración de los dispositivos
 
-La configuración del equipo Clink es accesible desde el menú **Plugins** :
+Se puede acceder a la configuración de los dispositivos Clink desde el menú **Plugins**:
 
 ![clink2](../images/clink2.PNG)
 
-Así es como se ve la página del complemento **Tintinar** (ya con 1 equipo) :
+Así es como se ve la página del complemento **Clink** (con un dispositivo ya añadido):
 
 ![clink3](../images/clink3.PNG)
 
-Una vez que haces clic en uno de ellos, obtienes :
+Al hacer clic en cualquiera de ellos, aparecerá lo siguiente:
 
 ![clink4](../images/clink4.PNG)
 
-Aquí encontrarás toda la configuración de tu equipo :
+Aquí encontrarás toda la configuración de tu equipo:
 
--   **Clink nombre del equipo** : nombre de su equipo Clink.
--   **Objeto padre** : indica el objeto padre al que pertenece el equipo.
--   **Activar** : activa su equipo.
--   **Visible** : hace que su equipo sea visible en el tablero.
+-   **Nombre del dispositivo Clink**: nombre de tu dispositivo Clink.
+-   **Objeto principal**: indica el objeto principal al que pertenece el equipo.
+-   **Activar**: permite poner en funcionamiento tu equipo.
+-   **Visible**: hace que tu equipo aparezca en el panel de control.
 
-A continuación encontrará la lista de pedidos :
+A continuación encontrarás la lista de comandos:
 
--   **Nombre** : el nombre que se muestra en el tablero,
--   **Modo** : El modo de visualización del elemento (en un modal, en una nueva ventana o en la ventana actual)
+-   **Nombre**: el nombre que se muestra en el panel de control,
+-   **Modo**: el modo de visualización del elemento (en una ventana emergente, en una ventana nueva o en la ventana actual)
 
-   > **Nota**
-   >
-   > En el móvil, "nueva ventana" y "ventana actual" hacen lo mismo : abrir enlace en la ventana actual.
+   > **NOTA**
+>
+   > En el móvil, «nueva ventana» y «ventana actual» hacen lo mismo: abren el enlace en la ventana actual.
 
--   **Tipo** : tipo de elemento para abrir (vista, diseño, panel o URL).
--   **Nombre** : opción según el elemento seleccionado para abrir.
--   **Filtro de usuario** : permite filtrar para abrir el elemento solo si es este usuario el que está conectado.
+-   **Tipo**: tipo de elemento que se va a abrir (vista, diseño, panel o URL).
+-   **Nombre**: opción que depende del elemento que se haya elegido abrir.
+-   **Filtro de usuario**: permite filtrar para que el elemento solo se abra si es ese usuario el que está conectado.
 
--   **Filtro de página** : le permite filtrar para abrir el elemento solo si está en la página mencionada.
+-   **Filtro de página**: permite filtrar para que el elemento solo se abra si se está en la página indicada.
 
-    > **Nota**
-    >
+    > **NOTA**
+>
     > En la versión móvil, esta opción no hace nada
 
--   **Filtro de interfaz** : permite filtrar para abrir el elemento solo en la versión móvil / de escritorio o en ambos.
--   **Mostrar** : permite mostrar los datos en el tablero.
--   **Probar** : Se usa para probar el comando.
--   **Borrar** (signo -) : permite eliminar el comando.
+-   **Filtro de interfaz**: permite filtrar para abrir el elemento solo en la versión móvil o de escritorio, o en ambas.
+-   **Mostrar**: permite mostrar los datos en el panel de control.
+-   **Probar**: permite probar el comando.
+-   **Eliminar** (signo -): permite eliminar el comando.
 
-> **Importante**
+> **IMPORTANTE**
 >
-> Es importante no abrir la misma vista sobre sí mismo, lo mismo para los diseños !
+> Es muy importante no abrir la misma vista sobre sí misma, ¡y lo mismo ocurre con los diseños!
 
-> **Importante**
+> **IMPORTANTE**
 >
-> En los dispositivos móviles, la apertura de una URL no se puede realizar de manera modal como en los diseños.
+> En dispositivos móviles, no es posible abrir una URL en una ventana modal, como ocurre en los diseños.
 
-> **Importante**
+> **IMPORTANTE**
 >
-> No todas las URL se pueden abrir en modal, depende del sitio *(ex : google.fr no se puede abrir en un modal)*. Atención también si está en https, es absolutamente necesario que el sitio para abrir en modal esté en https.
+> No todas las URL se pueden abrir en una ventana modal; depende del sitio web *(por ejemplo: google.fr no se puede abrir en una ventana modal)*. Ten en cuenta también que, si estás en HTTPS, es imprescindible que el sitio web que se vaya a abrir en la ventana modal también esté en HTTPS.
