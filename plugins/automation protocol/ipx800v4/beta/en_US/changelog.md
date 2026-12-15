@@ -1,89 +1,89 @@
-# Changelog IPX 800 v4
+# IPX 800 v4 Changelog
 
->**Important**
+>**IMPORTANT**
 >
->As a reminder if there is no information on the update, it means that it only concerns the updating of documentation, translation or text
+>As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
-# 
+# 20/02/2025
 
 - Fixed an issue with sending the stop command for roller shutters
-- 
+- Fixed a bug that occurred during IPX backup if the port was not 80
 
-# 08/26/2024
+# 26/08/2024
 
-- EnOcean roller shutter support
-- Possibility of configuring the communication port with the IP (default 80)
-- Support for custom equipment images (Jeedom 4.5)
+- Support for EnOcean roller shutters
+- Option to configure the communication port with the IP address (default 80)
+- Support for custom device images (Jeedom 4.5)
 
-# 01/08/2024
+# 08/01/2024
 
-- ATTENTION !!!!!! Change in behavior on the shutters, reversal of direction, the plugin no longer indicates the % closing but the % opening
-- Checking the ipx return code during a command and if there is an error Jeedom will retry the command 150ms later
-- Preparing for jeedom 4.4
+- WARNING!!!!!! Change in shutter behavior: direction reversed; the plugin no longer displays the % closed but rather the % open
+- Check the IPX response code during a command; if an error occurs, Jeedom will retry the command 150 ms later
+- Preparing for Jeedom 4.4
 
-# 02/07/2022
+# 07/02/2022
 
 - Update for Jeedom 4.2
 
 # 25/10/2021
 
-- Adding a template
-- PulseUP and pulseDOWN support for BSO blade management
+- Add a template
+- Support for pulseUP and pulseDOWN to control the slats on the BSO blinds
 
-# 07/06/2020
+# 06/07/2020
 
-- Correction of a bug on reading the value of the 0-10v extension
+- Fixed a bug related to reading the value from the 0-10V extension
 
-# 05/09/2020
+# 09/05/2020
 
-- Added support for 0-10v extension
-- Optimisation
+- Added support for the 0-10V extension
+- Optimization
 
-# 12/30/2019
+# 30/12/2019
 
 - Thermostat bug fix
-- Correction of an error in the event url to give to the ipx800
+- Fixing an error in the event URL to be provided to the IPX800
 
-# 09/18/2019
+# 18/09/2019
 
-- Optimisations
+- Optimizations
 
-# 08/14/2019
+# 14/08/2019
 
-- Bug fix on templates
-- Compatible with php 7.3
+- Bug fix for templates
+- Compatible with PHP 7.3
 
-# 06/13/2019
+# 13/06/2019
 
-- Addition of an automatic daily backup system for ipx800v4
-- PWM support in single color only
-- Suppression of the restarting of the daemon at each change on the equipment (it is now necessary when you modify an equipment to restart the daemon manually)
+- Added a system for automatic daily backups of the IPX800V4
+- PWM support for single-color only
+- Removal of the daemon restart upon every change to devices (you must now manually restart the daemon when you modify a device)
 
-# 04/24/2018
+# 24/04/2018
 
--	Support for THL 9 to 14 probes
+-	Support for THL 9–14 sensors
 
-# 03/19/2018
+# 19/03/2018
 
--   Number correction for enOcean Analog sensors
+-   Correcting the numbers for enOcean analog sensors
 
-# 03/05/2018
+# 05/03/2018
 
-- 	Adding the X-dimmer (don't forget to configure the check plugin G for x-dimmer requests)
+- 	Add the X-dimmer (don't forget to check the "G" box for X-dimmer requests in the plugin settings)
 
-#  02/18/2018
+#  18/02/2018
 
--	Addition of option on requests to the ipx800 (possibility of selecting the type of request to reduce the load)
+-	Added an option for requests to the IPX800 (ability to select the request type to reduce the load)
 
--   Improved enOcean support
+-   Improvements to enOcean support
 
--   Correction of bugs on the recovery of information from
-    extensions
+-   Bug fixes related to retrieving information from
+extensions
 
--   Addition of VR extension
+-   Adding the VR extension
 
--   Optimization of synchronization with the ipx800
+-   Optimizing synchronization with the IPX800
 
 -   Support for THL modules
 
--   Addition of a template engine for order generation
+-   Added a template engine for generating commands

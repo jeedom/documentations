@@ -1,117 +1,117 @@
-# IPX800v4 Plugin
+# IPX800v4-Plugin
 
-Mit diesem Plugin können Sie eine IPX 800 v4 verwalten
+Mit diesem Plugin lässt sich ein IPX 800 v4 verwalten
 
-# Plugin Konfiguration
+# Einrichtung des Plugins
 
-Nach dem Herunterladen des Plugins müssen Sie es nur aktivieren und die für Sie geltenden Kontrollkästchen für Anforderungen an IPX800v4 aktivieren (Beispiel: Überprüfen Sie X-Dimmer, wenn Sie einen X-Dimmer haben). Sie können auch die Häufigkeit der Anforderungen auswählen, um die Belastung von ipx800v4 zu verringern
-
-> **Wichtig**
->
-> Nach jeder Änderung der Häufigkeit oder der Anforderungen müssen Sie den Dämon neu starten, damit er berücksichtigt wird
+Nachdem Sie das Plugin heruntergeladen haben, müssen Sie es lediglich aktivieren und die für Sie zutreffenden Kontrollkästchen für die Abfragen an die IPX800v4 aktivieren (Beispiel: Aktivieren Sie „X-Dimmer“, wenn Sie einen X-Dimmer besitzen). Sie können auch die Häufigkeit der Abfragen festlegen, um die Belastung Ihrer IPX800v4 zu verringern.
 
 > **Wichtig**
 >
-> Um die Belastung zu verringern, wird empfohlen, ALLE Typanforderungen zu deaktivieren und nur die APIs zu überprüfen, die Sie betreffen (Details finden Sie in der API-Dokumentation für IPX800v4)
+> Nach jeder Änderung der Frequenz oder der Anforderungen muss der Daemon neu gestartet werden, damit die Änderungen übernommen werden.
 
-> **Notiz**
+> **Wichtig**
 >
-> Auf dieser Seite sehen Sie den Status des Dämons, der den IPX800 überwacht
+> Um die Auslastung zu verringern, wird empfohlen, die Anfragen vom Typ „ALL“ zu deaktivieren und nur die für Sie relevanten APIs zu aktivieren (Einzelheiten finden Sie in der API-Dokumentation zum IPX800v4).
 
-# Gerätekonfiguration
+> **Hinweis**
+>
+> Auf dieser Seite können Sie den Status des Daemons einsehen, der den IPX800v4 überwacht
 
-Auf die Konfiguration von IPX800-Geräten kann über das Menü zugegriffen werden
-Plugin dann Hausautomationsprotokoll :
+# Konfiguration der Geräte
 
-Hier finden Sie die gesamte Konfiguration Ihrer Geräte :
+Die Konfiguration der IPX800v4-Geräte ist über das Menü zugänglich
+Plugins und Hausautomationsprotokolle:
 
--   **Name des Geräts IPX800** : Name Ihres IPX800-Geräts,
--   **Übergeordnetes Objekt** : Gibt das übergeordnete Objekt an, zu dem das Gerät gehört,
--   **Aktivieren** : macht Ihre Ausrüstung aktiv,
--   **Sichtbar** : macht Ihre Ausrüstung auf dem Armaturenbrett sichtbar,
--   **Kategorie** : Gerätekategorien (es kann zu mehreren Kategorien gehören),
--   **IP** : Die IPX800 IP,
--   **API-Schlüssel** : API-Schlüssel des IPX800 (standardmäßig ist der API-Schlüssel apikey)
+Hier finden Sie alle Einstellungen für Ihre Geräte:
 
-Das Standard-Plugin erstellt nichts, es liegt an Ihnen, dies zu tun
-Abhängig von Ihrer Konfiguration werden Sie jedoch als Leitfaden dienen.
+-   **Name des IPX800-Geräts**: Name Ihres IPX800v4-Geräts,
+-   **Übergeordnetes Objekt**: Gibt das übergeordnete Objekt an, zu dem das Gerät gehört,
+-   **Aktivieren**: Damit können Sie Ihre Geräte aktivieren,
+-   **Sichtbar**: Macht Ihre Geräte auf dem Dashboard sichtbar,
+-   **Kategorie**: Die Kategorien des Geräts (es kann mehreren Kategorien angehören),
+-   **IP**: Die IP-Adresse des IPX800v4,
+-   **API-Schlüssel**: API-Schlüssel des IPX800v4 (standardmäßig lautet der API-Schlüssel „apikey“)
 
-# Commande
+Das Standard-Plugin erstellt nichts; das müssen Sie selbst tun, und zwar in
+Je nach Ihrer Konfiguration, aber Sie werden durch den Vorgang geführt.
 
-## Action
+# Bestellung
 
-Sie haben die Arten von Aktionen :
+## Aktion
 
-- Ein : Mit dieser Option können Sie einen Ausgang (oder virtuellen Eingang) auf 1 setzen oder einem analogen Eingang (oder Zähler) einen Wert zuweisen)
-- Aus : Ermöglicht das Setzen eines Ausgangs (oder eines virtuellen Eingangs) auf 0)
-- Umschalten : Ermöglicht das Umkehren des Status einer Ausgabe (oder einer virtuellen Eingabe))
+Es gibt folgende Aktionsarten:
+
+- Ein: Dient dazu, einen Ausgang (oder virtuellen Eingang) auf 1 zu setzen oder einem analogen Eingang (oder Zähler) einen Wert zuzuweisen
+- Aus: Setzt einen Ausgang (oder virtuellen Eingang) auf 0.
+- Umschalter: Dient dazu, den Zustand eines Ausgangs (oder eines virtuellen Eingangs) umzuschalten
 - ...
 
-Sie haben die Arten von Aktuatoren :
+Es gibt folgende Arten von Aktoren:
 
 - Relais
-- Virtuelle Ausgabe
+- Virtueller Ausgang
 - Virtueller Eingang
 - Virtueller Analogeingang
-- Compteur
-- Pilotdraht
+- Zähler
+- Steuerleitung
 - ...
 
-> **Notiz**
+> **Hinweis**
 >
-> Bestimmte Arten von Aktuatoren können je nach Art der Aktion ausgeblendet werden
+> Bestimmte Arten von Aktoren können je nach Art der Aktion ausgeblendet werden
 
-Dann haben Sie abhängig von der Art der Aktion und dem Aktuator mehrere Parameter, die sein können :
+Je nach Art der Aktion und des Aktors stehen Ihnen dann verschiedene Parameter zur Verfügung, darunter:
 
 - Relaisnummer
-- virtuelle Ausgangsnummer
-- virtuelle Eintragsnummer
-- Zuweisende Analogeingangsnummer und Wert (leer lassen, wenn Sie mit dem Schieberegler auswählen möchten)
-- Zählernummer und Betrieb (ex +200 oder -100)
-- Pilotdrahtnummer und Bestellwert (0 Komfort, 1 Öko, 2 Frostfrei, 3 Aus, 4 Komfort-1, 5 Komfort-2)
+- Nummer des virtuellen Ausgangs
+- Nummer des virtuellen Eintrags
+- Nummer des Analogeingangs und zuzuweisender Wert (leer lassen, wenn Sie die Auswahl mit dem Schieberegler vornehmen möchten)
+- Zählerstand und Vorgang (z. B. +200 oder -100)
+- Nummer des Steuerdrahts sowie Wert des Befehls (0 Komfort, 1 Eco, 2 Frostschutz, 3 Aus, 4 Komfort-1, 5 Komfort-2)
 - ...
 
 ## Info
 
-Sie haben verschiedene Typen (abhängig von Ihren Erweiterungen) :
+Es gibt verschiedene Typen (je nach Ihren Erweiterungen):
 
 - Relais
 - Digitaler Eingang
 - Virtueller Eingang
-- Virtuelle Ausgabe
+- Virtueller Ausgang
 - Watchdog
 - EnOcean
-- Analogeingang
+- Analoger Eingang
 - Virtueller Analogeingang
-- Compteur
-- Rollladen : Option in Form 1-3 für Teil 3 der Erweiterung VR 1
-- THL : in der Form 1-TEMP für die Temperatur des Sensors 1, 3-HUM für die Luftfeuchtigkeit des Sensors 3 oder 2-LUM für die Helligkeit des Sensors 2
-- 0-10v Verlängerung
-- Pilotdraht
+- Zähler
+- Rollladen: Option in der Form 1-3 für Rollladen 3 der Erweiterung VR 1
+- THL: in der Form 1-TEMP für die Temperatur von Sensor 1, 3-HUM für die Luftfeuchtigkeit von Sensor 3 oder 2-LUM für die Helligkeit von Sensor 2
+- 0–10-V-Erweiterung
+- Steuerleitung
 - Dimmer
 - PWM
 - Thermostat
 - EnOcean
 - ...
 
-Für jeden Typ fragt jeedom Sie nach der Nummer der gewünschten Informationen
+Je nach Typ fragt Jeedom nach der Nummer der gewünschten Information
 
-# Informationen von IPX an Jeedom senden
+# Übertragung von Informationen vom IPX an Jeedom
 
-Um zu vermeiden, dass Informationen in Jeedom aktualisiert werden oder zu häufig abgefragt wird (was dem ipx800 schaden kann), können Sie den IPX800 bitten, die Informationen in Richtung Jeedom zu übertragen (Vorsicht, dies ist nicht für alle möglich Eingabe- / Ausgabetypen)
+Um ein erneutes Abrufen der Informationen in Jeedom oder zu häufige Abfragen (die den IPX800v4 beeinträchtigen können) zu vermeiden, kann man den IPX800v4 anweisen, die Informationen an Jeedom zu übermitteln (Achtung: Dies ist nicht für alle Ein-/Ausgangstypen möglich).
 
-Hier ist die Syntax, die bei einem IPX-Push verwendet werden soll :
+Hier ist die Syntax, die in einem IPX-Push verwendet werden muss für:
 
-- Aktualisierung aller digitalen Eingänge : ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allD&data=$D``
-- Aktualisierung aller Relais : ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allR&data=$R``
-- Aktualisierung aller virtuellen Ausgänge : ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allVO&data=$VO``
+- Aktualisierung aller digitalen Eingänge: ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allD&data=$D``
+- Aktualisierung aller Relais: ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allR&data=$R``
+- Aktualisierung aller virtuellen Ausgänge: ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allVO&data=$VO``
 
-Dann erhalten Sie eine Szene nach Typ (Eintrag, Relais ...) mit :
+Anschließend müssen Sie für jeden Typ (Eingang, Relais...) eine Szene erstellen mit:
 
-- Ereignis : ``ON EVENT`` und wählen Sie den gewünschten Typ (z. B. physikalische Ausgänge)
-- Aktion : ``ON``
-- Ergebnis : ``PUSH`` und wählen Sie den entsprechenden Push (zum Beispiel Jeedom Relais)
+- Veranstaltung: ``ON EVENT`` und den gewünschten Typ auswählen (z. B. Physikalische Ausgänge)
+- Aktion: ``ON``
+- Ergebnis: ``PUSH`` und wählen Sie den entsprechenden Push aus (z. B. Jeedom Relais)
 
-# Template
+# Vorlage
 
-Um Ihnen zu helfen, gibt es eine Vorlage, mit der Sie bestimmte Arten von Bestellungen gleichzeitig und schneller erstellen können.
+Um Ihnen dabei zu helfen, gibt es eine Vorlage, mit der Sie bestimmte Befehlstypen auf einen Schlag und schneller erstellen können.

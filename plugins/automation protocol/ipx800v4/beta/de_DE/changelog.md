@@ -1,89 +1,89 @@
-# Changelog IPX 800 v4
+# Änderungsprotokoll IPX 800 v4
 
->**Wichtig**
+>**WICHTIG**
 >
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich nur um die Aktualisierung von Dokumentation, Übersetzung oder Text handelt
+>Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
-# 
+# 20/02/2025
 
-- Ein Problem beim Senden des Stoppbefehls für Rollläden wurde behoben
-- 
+- Behebung eines Problems beim Senden des Stoppbefehls für Rollläden
+- Behebung eines Fehlers beim Sichern der IPX-Datei, wenn der Port nicht 80 ist
 
-# 26.08.2024
+# 26/08/2024
 
-- EnOcean-Rollladenunterstützung
-- Möglichkeit der Konfiguration des Kommunikationsports mit der IP (Standard 80))
-- Unterstützung für benutzerdefinierte Gerätebilder (Jeedom 4.5)
+- Unterstützung für EnOcean-Rollläden
+- Möglichkeit, den Kommunikationsport mit der IP-Adresse zu konfigurieren (Standard: 80)
+- Unterstützung benutzerdefinierter Gerätebilder (Jeedom 4.5)
 
-# 01.08.2024
+# 08/01/2024
 
-- AUFMERKSAMKEIT !!!!!! Verhaltensänderung an den Rollläden, Richtungsumkehr, das Plugin zeigt nicht mehr die %-Schließung, sondern die %-Öffnung an
-- Überprüfen des IPX-Rückgabecodes während eines Befehls und wenn ein Fehler auftritt, wird Jeedom den Befehl 150 ms später wiederholen
+- ACHTUNG!!!!!! Änderung des Verhaltens bei den Rollläden, Umkehrung der Richtung: Das Plugin zeigt nun nicht mehr den Schließgrad in Prozent an, sondern den Öffnungsgrad in Prozent.
+- Überprüfung des IPX-Rückgabecodes bei einem Befehl; im Falle eines Fehlers wiederholt Jeedom den Befehl nach 150 ms
 - Vorbereitung auf Jeedom 4.4
 
-# 07.02.2022
+# 07/02/2022
 
 - Update für Jeedom 4.2
 
-# 25.10.2021
+# 25/10/2021
 
 - Vorlage hinzufügen
-- PulseUP- und pulsDOWN-Unterstützung für das BSO-Blade-Management
+- Unterstützung von pulseUP und pulseDOWN zur Steuerung der Lamellen von BSO-Jalousien
 
-# 07/06/2020
+# 06/07/2020
 
-- Korrektur eines Fehlers beim Lesen des Werts der 0-10v-Erweiterung
+- Behebung eines Fehlers beim Auslesen des Wertes der 0-10-V-Erweiterung
 
-# 05/09/2020
+# 09/05/2020
 
-- Unterstützung für 0-10v-Erweiterung hinzugefügt
-- Optimisation
+- Unterstützung für die 0-10-V-Erweiterung hinzugefügt
+- Optimierung
 
-# 2019.12.30
+# 30/12/2019
 
-- Korrekturfehler Thermostat
-- Korrektur eines Fehlers in der Ereignis-URL für den ipx800
+- Behebung eines Fehlers beim Thermostat
+- Korrektur eines Fehlers in der Event-URL, die dem IPX800 übermittelt werden soll
 
-# 2019.09.18
+# 18/09/2019
 
-- Optimisations
+- Optimierungen
 
-# 2019.08.14
+# 14/08/2019
 
-- Fehlerbehebung bei Vorlagen
+- Fehlerbehebung bei den Vorlagen
 - Kompatibel mit PHP 7.3
 
-# 2019.06.13
+# 13/06/2019
 
-- Hinzufügen eines automatischen täglichen Backup-Systems für ipx800v4
-- PWM-Unterstützung nur in einer Farbe
-- Unterdrückung des Neustarts des Dämons bei jeder Änderung am Gerät (es ist jetzt erforderlich, wenn Sie ein Gerät ändern, um den Dämon manuell neu zu starten)
+- Einrichtung eines Systems zur täglichen automatischen Datensicherung für die ipx800v4
+- PWM-Unterstützung nur für einfarbige Anzeigen
+- Der Daemon muss nicht mehr bei jeder Änderung an den Geräten neu gestartet werden (wenn Sie nun ein Gerät ändern, müssen Sie den Daemon manuell neu starten)
 
-# 2018.04.24
+# 24/04/2018
 
--	Unterstützung für THL 9 bis 14 Sonden
+-	Halterung für die Fühler THL 9 bis 14
 
-# 2018.03.19
+# 19/03/2018
 
--   Nummernkorrektur für enOcean Analoge Sensoren
+-   Korrektur der Nummern für analoge enOcean-Sensoren
 
-# 2018.03.05
+# 05/03/2018
 
-- 	Hinzufügen des X-Dimmers (vergessen Sie nicht, das Check-Plugin G für X-Dimmer-Anforderungen zu konfigurieren)
+- 	Hinzufügen des X-Dimmers (vergessen Sie nicht, bei der Konfiguration des Plugins das Kästchen „G“ für X-Dimmer-Anfragen anzukreuzen)
 
-#  2018.02.18
+#  18/02/2018
 
--	Hinzufügen einer Option für Anforderungen an das ipx800 (Möglichkeit zur Auswahl des Anforderungstyps zur Reduzierung der Last)
+-	Hinzufügen einer Option für Anfragen an den ipx800 (Möglichkeit, die Art der Anfrage auszuwählen, um die Auslastung zu reduzieren)
 
--   Verbesserte enOcean-Unterstützung
+-   Verbesserung der enOcean-Unterstützung
 
--   Korrektur von Fehlern bei der Wiederherstellung von Informationen aus
-    extensions
+-   Behebung von Fehlern beim Abrufen von Informationen aus den
+Erweiterungen
 
--   Hinzufügung einer VR-Erweiterung
+-   Hinzufügen der VR-Erweiterung
 
 -   Optimierung der Synchronisation mit dem ipx800
 
 -   Unterstützung für THL-Module
 
--   Hinzufügen einer Template-Engine zur Auftragserstellung
+-   Hinzufügen einer Template-Engine zur Generierung von Befehlen

@@ -1,81 +1,81 @@
-# Complemento IPX800v4
+# Plugin IPX800v4
 
-Este complemento le permite administrar un IPX 800 v4
+Este complemento permite gestionar un IPX 800 v4
 
-# Configuración del plugin
+# Configuración del complemento
 
-Después de descargar el complemento, solo necesita activarlo y marcar las casillas que se aplican a usted para solicitudes a IPX800v4 (por ejemplo, marque X-Dimmer si tiene un X-dimmer). También puede elegir la frecuencia de las solicitudes para aligerar la carga en ipx800v4
-
-> **Importante**
->
-> Después de cada modificación de la frecuencia o solicitudes, debe reiniciar el daemon para que se tenga en cuenta
+Una vez descargado el complemento, solo tienes que activarlo y marcar las casillas que te correspondan para las solicitudes a los IPX800v4 (por ejemplo, marca «X-Dimmer» si tienes un X-Dimmer). También puedes elegir la frecuencia de las solicitudes para aliviar la carga de tus IPX800v4.
 
 > **Importante**
 >
-> Para aligerar la carga, se recomienda desmarcar TODAS las solicitudes de tipo y simplemente verificar las API que le conciernen (encontrará detalles en la documentación de la API para IPX800v4)
+> Después de cada cambio en la frecuencia o en las solicitudes, hay que reiniciar el demonio para que se apliquen los cambios.
+
+> **Importante**
+>
+> Para reducir la carga, se recomienda desmarcar las solicitudes de tipo ALL y marcar solo las API que te interesen (encontrarás más detalles en la documentación de la API del IPX800v4).
 
 > **Nota**
 >
-> Puede ver en esta página el estado del demonio que monitorea el IPX800
+> En esta página puedes ver el estado del demonio que supervisa el IPX800v4
 
-# Configuración del equipo
+# Configuración de los dispositivos
 
-Se puede acceder a la configuración de los dispositivos IPX800 desde el menú
-plugin luego protocolo de automatización del hogar :
+Se puede acceder a la configuración de los equipos IPX800v4 desde el menú
+complementos y protocolos de domótica:
 
-Aquí encontrarás toda la configuración de tu equipo :
+Aquí encontrarás toda la configuración de tu equipo:
 
--   **Nombre del equipo IPX800** : Nombre de vuestro equipo IPX800,
--   **Objeto padre** : indica el objeto padre al que pertenece el equipo,
--   **Activar** : activa su equipo,
--   **Visible** : hace que su equipo sea visible en el tablero,
--   **Categoría** : categorías de equipos (puede pertenecer a varias categorías),
--   **IP** : La ip del IPX800,
--   **Clave API** : Clave API del IPX800 (por defecto, la clave API es apikey)
+-   **Nombre del dispositivo IPX800**: nombre de tu dispositivo IPX800v4,
+-   **Objeto principal**: indica el objeto principal al que pertenece el equipo,
+-   **Activar**: permite poner en marcha tu equipo,
+-   **Visible**: hace que tu equipo aparezca en el panel de control,
+-   **Categoría**: las categorías del equipo (puede pertenecer a varias categorías),
+-   **IP**: La dirección IP del IPX800v4,
+-   **Clave API**: clave API del IPX800v4 (por defecto, la clave API es «apikey»)
 
-El complemento predeterminado no crea nada, dependerá de usted hacerlo
-dependiendo de tu configuración pero serás guía.
+El complemento predeterminado no crea nada, tendrás que hacerlo tú mismo en
+Depende de tu configuración, pero se te guiará en el proceso.
 
-# Commande
+# Pedido
 
-## Action
+## Acción
 
-Tienes los tipos de acción :
+Los tipos de acción son los siguientes:
 
-- Uno : le permite establecer una salida (o entrada virtual) en 1, o asignar un valor a una entrada analógica (o contador)
-- Apagado : permite establecer en 0 una salida (o entrada virtual)
-- Alternar : permite invertir el estado de una salida (o entrada virtual)
+- On: permite establecer una salida (o entrada virtual) en 1, o asignar un valor a una entrada analógica (o contador)
+- Off: permite poner a 0 una salida (o entrada virtual)
+- Conmutador: permite invertir el estado de una salida (o entrada virtual)
 - ...
 
-Tienes los tipos de actuadores :
+Existen los siguientes tipos de actuadores:
 
-- Relais
+- Relés
 - Salida virtual
 - Entrada virtual
 - Entrada analógica virtual
-- Compteur
-- Cable piloto
+- Contador
+- Cable de control
 - ...
 
 > **Nota**
 >
-> Cierto tipo de actuador puede ocultarse dependiendo del tipo de acción
+> Algunos tipos de actuadores pueden ocultarse en función del tipo de acción.
 
-Luego, dependiendo del tipo de acción y el actuador, tiene varios parámetros que pueden ser :
+A continuación, en función del tipo de acción y del actuador, hay varios parámetros que pueden ser:
 
-- número de relevo
-- número de salida virtual
-- número de entrada virtual
-- número de entrada analógica y valor para asignar (déjelo en blanco si desea elegir con el control deslizante)
-- Número de contador y operación (ex +200 o -100)
-- número de cable piloto y valor de pedido (0 confort, 1 eco, 2 sin escarcha, 3 apagado, 4 confort-1, 5 confort-2)
+- número del relé
+- número de la salida virtual
+- número de la entrada virtual
+- número de la entrada analógica y valor que se va a asignar (déjalo en blanco si quieres seleccionarlo con el cursor)
+- número del contador y operación (p. ej., +200 o -100)
+- número del cable de control y valor del comando (0 confort, 1 ahorro, 2 protección contra heladas, 3 parada, 4 confort-1, 5 confort-2)
 - ...
 
-## Info
+## Información
 
-Tienes diferentes tipos (dependiendo de tus extensiones) :
+Hay diferentes tipos (dependiendo de tus extensiones):
 
-- Relais
+- Relés
 - Entrada digital
 - Entrada virtual
 - Salida virtual
@@ -83,35 +83,35 @@ Tienes diferentes tipos (dependiendo de tus extensiones) :
 - EnOcean
 - Entrada analógica
 - Entrada analógica virtual
-- Compteur
-- Persiana enrollable : opción en el formulario 1-3 para la parte 3 de la extensión VR 1
-- THL : en forma 1-TEMP para la temperatura del sensor 1, 3-HUM para la humedad del sensor 3 o 2-LUM para el brillo del sensor 2
-- Extensión 0-10v
-- Cable piloto
-- Dimmer
+- Contador
+- Persiana enrollable: opción en la forma 1-3 para la persiana 3 de la ampliación VR 1
+- THL: en el formato 1-TEMP para la temperatura del sensor 1, 3-HUM para la humedad del sensor 3 o 2-LUM para la luminosidad del sensor 2
+- Ampliación 0-10 V
+- Cable de control
+- Regulador de intensidad
 - PWM
-- Thermostat
+- Termostato
 - EnOcean
 - ...
 
-Para cada tipo, jeedom le preguntará el número de la información deseada
+Para cada tipo, Jeedom te pedirá el número de la información que desees
 
-# Enviar información de IPX a Jeedom
+# Envío de información desde el IPX a Jeedom
 
-Para evitar que la información se actualice en Jeedom o los interrogatorios demasiado frecuentes (que pueden dañar el ipx800) es posible pedirle al IPX800 que empuje la información hacia Jeedom (atención, no es posible para todos tipos de entrada / salida)
+Para evitar tener que actualizar la información en Jeedom o realizar consultas demasiado frecuentes (lo que puede afectar al funcionamiento del IPX800v4), es posible configurar el IPX800v4 para que envíe la información a Jeedom (atención: esto no es posible para todos los tipos de entrada/salida).
 
-Aquí está la sintaxis para usar en una inserción IPX a :
+Esta es la sintaxis que hay que utilizar en un push IPX para:
 
-- Actualización de todas las entradas digitales : ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allD&data=$D``
-- Actualización de todos los relés : ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allR&data=$R``
-- Actualización de todas las salidas virtuales : ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allVO&data=$VO``
+- Actualización de todas las entradas digitales: ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allD&data=$D``
+- Actualización de todos los relés: ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allR&data=$R``
+- Actualización de todas las salidas virtuales: ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allVO&data=$VO``
 
-Entonces te hará una escena por tipo (entrada, retransmisión ...) con :
+A continuación, debes crear una escena por tipo (entrada, relé...) con:
 
-- Evento : ``ON EVENT`` y elija el tipo deseado (por ejemplo, salidas físicas)
-- Acción : ``ON``
-- Resultado : ``PUSH`` y elija el empuje correspondiente (por ejemplo, Jeedom Relais)
+- Evento: ``ON EVENT`` y selecciona el tipo deseado (por ejemplo, «Salidas físicas»)
+- Acción: ``ON``
+- Resultado: ``PUSH`` y seleccionar la notificación correspondiente (por ejemplo, «Jeedom Relais»)
 
-# Template
+# Plantilla
 
-Para ayudarlo, hay una plantilla que le permite crear ciertos tipos de pedidos a la vez y más rápido.
+Para ayudarte, hay una plantilla que te permite crear ciertos tipos de comandos de una sola vez y más rápidamente.

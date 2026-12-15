@@ -1,117 +1,117 @@
-# IPX800v4 plugin
+# IPX800v4 Plugin
 
 This plugin allows you to manage an IPX 800 v4
 
-# Plugin configuration
+# Plugin Configuration
 
-After downloading the plugin, you just need to activate it and check the boxes that apply to you for requests to IPX800v4 (example check X-Dimmer if you have an X-dimmer). You can also choose the frequency of requests to lighten the load on ipx800v4
-
-> **Important**
->
-> After each modification of the frequency or requests you have to restart the daemon so that it is taken into account
+After downloading the plugin, simply activate it and check the boxes that apply to you for requests to the IPX800v4 (for example, check “X-Dimmer” if you have an X-Dimmer). You can also choose the frequency of requests to reduce the load on your IPX800v4 devices.
 
 > **Important**
 >
-> To lighten the load, it is recommended to uncheck ALL type requests and just check the APIs that concern you (you will find details in the API documentation for IPX800v4)
+> After each change to the frequency or requests, you must restart the daemon for the changes to take effect
 
-> **NOTE**
+> **Important**
 >
-> You can see on this page the status of the daemon monitoring the IPX800
+> To reduce the load, we recommend unchecking ALL-type requests and checking only the APIs that apply to you (you’ll find details in the IPX800v4 API documentation).
 
-# Equipment configuration
+> **Note**
+>
+> On this page, you can view the status of the daemon that monitors the IPX800v4
 
-The configuration of IPX800 devices is accessible from the menu
-plugin then home automation protocol :
+# Device Setup
 
-Here you find all the configuration of your equipment :
+You can access the IPX800v4 device settings from the menu
+plugins and home automation protocols:
 
--   **Name of the equipment IPX800** : IPX800 Equipment Name,
--   **Parent object** : indicates the parent object to which the equipment belongs,
--   **Activate** : makes your equipment active,
--   **Visible** : makes your equipment visible on the dashboard,
--   **Category** : equipment categories (it can belong to several categories),
--   **IP** : IPX800 Ip,
--   **API key** : API key of the IPX800 (by default the API key is apikey)
+Here you'll find all the settings for your equipment:
 
-The default plugin does not create anything, it will be up to you to do so by
-depending on your configuration but you will be guide.
+-   **IPX800 Device Name**: the name of your IPX800v4 device,
+-   **Parent object**: specifies the parent object to which the device belongs,
+-   **Activate**: turns your device active,
+-   **Visible**: makes your equipment visible on the dashboard,
+-   **Category**: the device's categories (it may belong to multiple categories),
+-   **IP**: The IP address of the IPX800v4,
+-   **API Key**: IPX800v4 API key (by default, the API key is apikey)
 
-# Commande
+The default plugin doesn't create anything; it's up to you to do so in
+depending on your setup, but you'll be guided through the process.
+
+# Command
 
 ## Action
 
-You have the types of action :
+Here are the types of actions:
 
-- We : allows you to set an output (or virtual input) to 1, or to assign a value to an analog input (or counter)
-- Off : allows to set to 0 an output (or virtual input)
-- Toggle : allows to reverse the state of an output (or virtual input)
+- On: sets an output (or virtual input) to 1, or assigns a value to an analog input (or counter)
+- Off: Sets an output (or virtual input) to 0
+- Toggle: reverses the state of an output (or virtual input)
 - ...
 
-You have the types of actuators :
+There are several types of actuators:
 
-- Relais
-- Virtual output
+- Relays
+- Virtual outing
 - Virtual entrance
 - Virtual analog input
-- Compteur
-- Pilot wire
+- Meter
+- Control wire
 - ...
 
-> **NOTE**
+> **Note**
 >
-> Certain type of actuator can be hidden depending on the type of action
+> Certain types of actuators may be hidden depending on the type of action
 
-Then depending on the type of action and the actuator you have several parameters which can be :
+Then, depending on the type of action and the actuator, there are several parameters that can be:
 
 - relay number
 - virtual output number
 - virtual entry number
-- analog input number and value to assign (leave blank if you want to choose with the slider)
-- counter number and operation (ex +200 or -100)
-- pilot wire number and order value (0 comfort, 1 eco, 2 frost-free, 3 off, 4 comfort-1, 5 comfort-2)
+- analog input number and value to assign (leave blank if you want to select it using the slider)
+- meter reading and transaction (e.g., +200 or -100)
+- pilot wire number and command value (0: Comfort, 1: Eco, 2: Frost Protection, 3: Off, 4: Comfort-1, 5: Comfort-2)
 - ...
 
 ## Info
 
-You have different types (depending on your extensions) :
+There are different types (depending on your extensions):
 
-- Relais
+- Relays
 - Digital input
 - Virtual entrance
-- Virtual output
+- Virtual outing
 - Watchdog
 - EnOcean
 - Analog input
 - Virtual analog input
-- Compteur
-- Roller shutter : option in form 1-3 for part 3 of extension VR 1
-- THL : in the form 1-TEMP for the temperature of the sensor 1, 3-HUM for the humidity of the sensor 3 or 2-LUM for the brightness of the sensor 2
-- 0-10v extension
-- Pilot wire
+- Meter
+- Roller Shutter: Option 1-3 for Shutter 3 of the VR 1 extension
+- THL: in the format 1-TEMP for sensor 1 temperature, 3-HUM for sensor 3 humidity, or 2-LUM for sensor 2 light level
+- 0-10V Extension
+- Control wire
 - Dimmer
 - PWM
 - Thermostat
 - EnOcean
 - ...
 
-For each type jeedom will ask you the number of the desired information
+For each type, Jeedom will ask you for the number of the desired piece of information
 
-# Push information from IPX to Jeedom
+# Pushing information from IPX to Jeedom
 
-To avoid making information refresh in Jeedom or too frequent interrogations (which can harm the ipx800) it is possible to ask the IPX800 to push the information towards Jeedom (attention it is not possible for all input / output types)
+To avoid having to refresh information in Jeedom or sending queries too frequently (which can put a strain on the IPX800v4), you can configure the IPX800v4 to push information to Jeedom (note that this is not possible for all types of inputs/outputs)
 
-Here is the syntax to use in an IPX push to :
+Here is the syntax to use in an IPX push for:
 
-- Update of all digital inputs : ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allD&data=$D``
-- Update of all relays : ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allR&data=$R``
-- Update of all virtual outputs : ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allVO&data=$VO``
+- Update all digital inputs: ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allD&data=$D``
+- Update all relays: ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allR&data=$R``
+- Update all virtual outputs: ``/core/api/jeeApi.php?type=ipx800v4&apikey=XXX&typeData=allVO&data=$VO``
 
-Then it will make you a scene by type (entry, relay ...) with :
+Next, you need to create a scene for each type (input, relay, etc.) using:
 
-- Event : ``ON EVENT`` and choose the desired type (for example Physical outputs)
-- Action : ``ON``
-- Result : ``PUSH`` and choose the corresponding push (for example Jeedom Relais)
+- Event: ``ON EVENT`` and select the desired type (for example, Physical Outputs)
+- Action: ``ON``
+- Result: ``PUSH`` and select the corresponding push notification (for example, Jeedom Relay)
 
 # Template
 
-To help you there is a template that allows you to create certain types of orders at once and faster.
+To help you, there's a template that lets you create certain types of commands all at once and more quickly.
