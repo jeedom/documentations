@@ -4,6 +4,22 @@
 >
 >If there is no information about the update, it means that the update only involves documentation, translations, or text.
 
+# 17/12/2026
+
+*The following changes apply only to ONVIF types:*
+
+- Fixes and improvements to the ponvif library.
+- Improvements to connection management (`getOnvifClient`).
+- Save the service URL reported by discovery rather than making an assumption `/onvif/device_service`.
+
+# 12/12/2026
+
+*The following changes apply only to ONVIF types:*
+
+- Fixes and improvements to the ponvif library.
+- Adding a button (`Analyse`) that allows you to retrieve the camera's configuration.
+- Adding a button (`Importer`) that allows you to retrieve presets and the home position (gotohome), and automatically create the associated commands.
+
 # 03/08/2026
 
 - Minor fixes and improvements

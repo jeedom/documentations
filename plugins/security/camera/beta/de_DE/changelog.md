@@ -4,6 +4,22 @@
 >
 >Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
+# 17/12/2026
+
+*Die folgenden Änderungen betreffen ausschließlich Geräte vom Typ ONVIF:*
+
+- Korrekturen und Verbesserungen an der ponvif-Bibliothek.
+- Verbesserung der Verbindungsverwaltung (`getOnvifClient`).
+- Speichern der durch die Erkennung gemeldeten Dienst-URL, anstatt davon auszugehen `/onvif/device_service`.
+
+# 12/12/2026
+
+*Die folgenden Änderungen betreffen ausschließlich Geräte vom Typ ONVIF:*
+
+- Korrekturen und Verbesserungen an der ponvif-Bibliothek.
+- Hinzufügen einer Schaltfläche (`Analyse`), mit der die Konfiguration der Kamera abgerufen werden kann.
+- Hinzufügen einer Schaltfläche (`Importer`), mit der sich Voreinstellungen (Presets) und die Ausgangsposition (Gotohome) abrufen sowie die entsprechenden Befehle automatisch erstellen lassen.
+
 # 03/08/2026
 
 - Korrekturen und kleinere Verbesserungen
