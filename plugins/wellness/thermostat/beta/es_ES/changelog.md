@@ -11,6 +11,7 @@
 - Posibilidad de duplicar un termostato; los contadores de aprendizaje de la copia se ponen a cero (se conservan los coeficientes)
 - Nueva pestaña **Presencia**: cambio a un modo de ausencia cuando ningún detector indica presencia durante un tiempo configurable, y vuelta al modo anterior (o a un modo seleccionado) cuando se vuelve a detectar presencia
 - La supervisión de las aberturas se desactiva cuando se eliminan todas las aberturas
+- Fallo del sensor: en cuanto el sensor envía una temperatura válida, se reinicia el cálculo (en lugar de esperar al siguiente ciclo) y desaparece el estado «Fallo del sensor»
 
 # 11/12/2026
 

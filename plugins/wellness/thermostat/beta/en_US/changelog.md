@@ -11,6 +11,7 @@
 - Option to duplicate a thermostat; the copy learning counters are reset (the coefficients are retained)
 - New **Presence** tab: Switches to an "away" mode when no sensors have detected a presence for a configurable period of time, then returns to the previous mode (or a selected mode) when a presence is detected again
 - Opening monitoring is disabled when all openings are removed
+- Sensor failure: as soon as the sensor reports a valid temperature, the calculation is restarted (instead of waiting for the next cycle) and the “Sensor failure” status disappears
 
 # 11/12/2026
 

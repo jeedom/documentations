@@ -11,6 +11,7 @@
 - Möglichkeit, einen Thermostat zu duplizieren; die Lernzähler der Kopie werden zurückgesetzt (die Koeffizienten bleiben erhalten)
 - Neuer Reiter **Anwesenheit**: Umschaltung in den Abwesenheitsmodus, wenn über einen einstellbaren Zeitraum hinweg kein Sensor mehr eine Anwesenheit meldet, und anschließende Rückkehr in den vorherigen Modus (oder in einen ausgewählten Modus), sobald wieder eine Anwesenheit erkannt wird
 - Die Überwachung der Öffnungen wird deaktiviert, wenn alle Öffnungen gelöscht sind
+- Fühlerausfall: Sobald der Fühler eine gültige Temperatur meldet, wird die Berechnung neu gestartet (anstatt auf den nächsten Zyklus zu warten) und der Status „Fühlerausfall“ verschwindet
 
 # 11/12/2026
 

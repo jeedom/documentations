@@ -11,6 +11,7 @@
 - Possibilité de dupliquer un thermostat ; les compteurs d'apprentissage de la copie sont remis à zéro (les coefficients sont conservés)
 - Nouvel onglet **Présence** : passage dans un mode d'absence quand plus aucun détecteur n'indique de présence depuis un délai réglable, puis retour au mode précédent (ou à un mode choisi) quand une présence est de nouveau détectée
 - La surveillance des ouvertures est désactivée quand toutes les ouvertures sont supprimées
+- Défaillance sonde : dès que la sonde renvoie une température valide, le calcul est relancé (au lieu d'attendre le cycle suivant) et le statut « Défaillance sonde » disparaît
 
 # 11/12/2026
 
