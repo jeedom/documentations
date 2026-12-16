@@ -6,6 +6,11 @@
 >
 >As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
+# 16/12/2026
+
+- Fixed the issue where the connection to Unifi Protect would drop every ~4 hours: the session is now renewed every time it expires, not just the first time ([#16](https://github.com/jeedom/plugin-unifiprotect/issues/16))
+- If an error occurs while retrieving information, the HTTP code is displayed in the log, and a new session is opened the next time the page is refreshed
+
 # 24/08/2026
 
 - Adding new cameras

@@ -6,6 +6,11 @@
 >
 >Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte
 
+# 16/12/2026
+
+- Correction de la perte de connexion à Unifi Protect toutes les ~4 h : la session est de nouveau renouvelée à chaque expiration, et pas seulement la première fois ([#16](https://github.com/jeedom/plugin-unifiprotect/issues/16))
+- En cas d'erreur de récupération des informations, le code HTTP est affiché dans le log et une nouvelle session est ouverte au prochain rafraîchissement
+
 # 24/08/2026
 
 - Ajout de nouvelles cameras

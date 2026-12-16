@@ -6,6 +6,11 @@
 >
 >Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
+# 16/12/2026
+
+- Solución al problema de la pérdida de conexión con Unifi Protect cada ~4 h: la sesión se renueva de nuevo cada vez que caduca, y no solo la primera vez ([#16](https://github.com/jeedom/plugin-unifiprotect/issues/16))
+- Si se produce un error al recuperar la información, el código HTTP se muestra en el registro y se abre una nueva sesión en la siguiente actualización.
+
 # 24/08/2026
 
 - Incorporación de nuevas cámaras

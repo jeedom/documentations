@@ -6,6 +6,11 @@
 >
 >Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
+# 16/12/2026
+
+- Behebung des Verbindungsabbruchs bei Unifi Protect alle ~4 Stunden: Die Sitzung wird nun bei jedem Ablauf erneuert und nicht nur beim ersten Mal ([#16](https://github.com/jeedom/plugin-unifiprotect/issues/16))
+- Sollte beim Abrufen der Informationen ein Fehler auftreten, wird der HTTP-Code im Protokoll angezeigt und bei der nächsten Aktualisierung wird eine neue Sitzung eröffnet.
+
 # 24/08/2026
 
 - Hinzufügen neuer Kameras
