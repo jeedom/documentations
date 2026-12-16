@@ -4,6 +4,10 @@
 >
 >Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
+# 16/12/2026
+
+- Se ha eliminado el comando «Modo nocturno» de los grupos: Ajax no admite el modo nocturno por grupos (se aplica a toda la central), por lo que este comando fallaba sistemáticamente. Utiliza el comando «Modo nocturno» del hub. Recuerda actualizar los escenarios que lo utilizaban ([#58](https://github.com/jeedom/plugin-ajaxSystem/issues/58))
+
 # 10/12/2026
 
 - Compatibilidad con la autenticación de dos factores (2FA) de las cuentas de Ajax al iniciar sesión

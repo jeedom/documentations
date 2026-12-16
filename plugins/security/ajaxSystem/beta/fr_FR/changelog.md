@@ -4,6 +4,10 @@
 >
 >Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte
 
+# 16/12/2026
+
+- Suppression de la commande « Mode nuit » des groupes : Ajax ne gère pas de mode nuit par groupe (il s'applique à toute la centrale), cette commande échouait systématiquement. Utilisez la commande « Mode nuit » du hub. Pensez à mettre à jour vos scénarios qui l'utilisaient ([#58](https://github.com/jeedom/plugin-ajaxSystem/issues/58))
+
 # 10/12/2026
 
 - Prise en charge de la double authentification (2FA) des comptes Ajax lors de la connexion

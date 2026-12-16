@@ -4,6 +4,10 @@
 >
 >Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
+# 16/12/2026
+
+- Entfernung des Befehls „Nachtmodus“ aus den Gruppen: Ajax unterstützt keinen Nachtmodus auf Gruppenebene (er gilt für die gesamte Zentrale), daher schlug dieser Befehl systematisch fehl. Verwenden Sie stattdessen den Befehl „Nachtmodus“ des Hubs. Denken Sie daran, Ihre Szenarien zu aktualisieren, in denen dieser Befehl verwendet wurde ([#58](https://github.com/jeedom/plugin-ajaxSystem/issues/58))
+
 # 10/12/2026
 
 - Unterstützung der Zwei-Faktor-Authentifizierung (2FA) für Ajax-Konten bei der Anmeldung

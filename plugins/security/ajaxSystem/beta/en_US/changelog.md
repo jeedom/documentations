@@ -4,6 +4,10 @@
 >
 >As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
+# 16/12/2026
+
+- Removal of the "Night Mode" command from groups: Ajax does not support night mode on a per-group basis (it applies to the entire control panel), so this command would consistently fail. Use the "Night Mode" command on the hub instead. Be sure to update any scenarios that used it ([#58](https://github.com/jeedom/plugin-ajaxSystem/issues/58))
+
 # 10/12/2026
 
 - Support for two-factor authentication (2FA) for Ajax accounts during login
