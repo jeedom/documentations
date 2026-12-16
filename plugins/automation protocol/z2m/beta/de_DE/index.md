@@ -49,6 +49,25 @@ In den Einstellungen des Plugins können Sie:
 - Sie können den Listening-Port der Zigbee2MQTT-Schnittstelle ändern (es wird jedoch nicht empfohlen, daran etwas zu ändern, es sei denn, Sie wissen genau, was Sie tun).
 - Bei den EZSP-Steuerungen von Elelabs ist ein Firmware-Update möglich
 
+### EZSP oder Ember (Controller von Silicon Labs)
+
+Die Chip-Controller von Silicon Labs (darunter die der Atlas-, Luna- und Smart-Boxen) können mit zwei Arten von Controllern verwendet werden:
+
+- **Ember**: der aktuelle Treiber für Zigbee2MQTT. Er erfordert die Firmware **EmberZNet 7.4 oder höher** auf dem Controller.
+- **EZSP**: Der alte Treiber, der **von Zigbee2MQTT als veraltet eingestuft wurde** und für den keine Fehlerbehebungen mehr bereitgestellt werden. Er wird weiterhin für Controller benötigt, deren Firmware älter als Version 7.4 ist.
+
+>**WICHTIG**
+>
+> Nicht alle Boxen und Schlüssel verfügen bereits über eine Ember-kompatible Firmware. Wechseln Sie nur dann zu Ember, wenn die Firmware Ihres Controllers die Version 7.4 oder höher hat: Bei einer älteren Firmware kann der Daemon nicht gestartet werden. Bleiben Sie in diesem Fall bei EZSP.
+
+So wechseln Sie von EZSP zu Ember:
+
+1. Aktualisieren Sie bei Bedarf die Firmware des Controllers (über die Schaltfläche **Firmware aktualisieren** in der Plugin-Konfiguration oder über das Tool des Herstellers) auf eine Version von EmberZNet 7.4 oder höher.
+2. Wählen Sie in den Plugin-Einstellungen den Controller-Typ **Ember** aus und speichern Sie anschließend die Einstellungen.
+3. Starten Sie den Daemon neu und überprüfen Sie in den Protokollen, ob Zigbee2MQTT ordnungsgemäß startet.
+
+Sollten beim Start Probleme auftreten, wechseln Sie zurück zum Typ EZSP und starten Sie den Daemon neu.
+
 >**WICHTIG**
 >
 > Das Plugin verfügt über zwei Modi: den lokalen Modus, bei dem sich alles auf Ihrem Jeedom befindet – dies ist der empfohlene Modus. Für fortgeschrittene Nutzer ist es möglich, den Remote-Modus zu verwenden; in diesem Fall verwaltet Jeedom Zigbee2MQTT nicht, sondern Sie müssen es selbst installieren (in der Regel auf einem Docker auf Jeedom oder auf einem anderen Rechner). Achtung: Im Remote-Modus müssen der MQTT-Manager und Zigbee2MQTT mit demselben MQTT-Broker (Mosquitto) verbunden sein.

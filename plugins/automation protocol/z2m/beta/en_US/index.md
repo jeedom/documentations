@@ -49,6 +49,25 @@ In the plugin settings, you can:
 - You can change the listening port for the Zigbee2MQTT interface (it is not recommended to change this unless you know exactly what you're doing)
 - It is possible to update the firmware on Elelabs EZSP controllers
 
+### EZSP or Ember (Silicon Labs controllers)
+
+Silicon Labs smart controllers (including those in the Atlas, Luna, and Smart boxes) can be used with two types of controllers:
+
+- **Ember**: the current Zigbee2MQTT driver. It requires **EmberZNet 7.4 or later** firmware on the controller.
+- **EZSP**: the old driver, **deprecated by Zigbee2MQTT** and no longer receiving updates. It is still required for controllers with firmware versions earlier than 7.4.
+
+>**IMPORTANT**
+>
+> Not all boxes and keys have Ember-compatible firmware yet. Only switch to Ember if your controller's firmware is version 7.4 or higher: with older firmware, the daemon will not be able to start. In that case, stay with EZSP.
+
+To switch from EZSP to Ember:
+
+1. If necessary, update the controller's firmware (using the **Update Firmware** button in the plugin settings, or the manufacturer's tool) to EmberZNet version 7.4 or later.
+2. In the plugin settings, select the **Ember** controller type, then save.
+3. Restart the daemon and check the logs to verify that Zigbee2MQTT starts up correctly.
+
+If you encounter a problem during startup, switch back to the EZSP type and restart the daemon.
+
 >**IMPORTANT**
 >
 > There are two modes for the plugin: local, where everything runs on your Jeedom—this is the recommended mode. For advanced users, it’s possible to use remote mode; in this case, Jeedom does not manage Zigbee2MQTT, so you’ll need to install it yourself (typically on a Docker container running on Jeedom or on another machine). Please note that in remote mode, both the MQTT Manager and Zigbee2MQTT must be connected to the same MQTT broker (Mosquitto).

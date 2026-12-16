@@ -4,6 +4,8 @@
 >
 >Si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
+- Configuración: el tipo **Ember** ahora se indica para cualquier controlador con firmware EmberZNet 7.4 o superior, y un mensaje explica cuándo es preferible utilizar Ember en lugar del controlador EZSP (descontinuado por Zigbee2MQTT). EZSP sigue siendo el tipo predeterminado de los dispositivos ([#84](https://github.com/jeedom/plugin-z2m/issues/84))
+- Documentación: se ha añadido una sección titulada «EZSP o Ember» con el procedimiento para pasar a Ember
 - El comando **Actualizar** ya no solicita a Zigbee2MQTT los valores que no se pueden leer bajo demanda (lo que evita los errores «No converter available»).
 - Corrección de **Detener la inclusión**, que volvía a abrir la red Zigbee durante 180 s en lugar de cerrarla (Zigbee2MQTT 2.x)
 - Se ha corregido un problema con el botón de actualización del firmware, que no se veía en el modo Ember.

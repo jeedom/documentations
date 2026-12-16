@@ -4,6 +4,8 @@
 >
 >Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
+- Konfiguration: Der Typ **Ember** wird nun für alle Controller mit einer EmberZNet-Firmware der Version 7.4 oder höher angezeigt, und eine Meldung erklärt, wann Ember dem EZSP-Treiber (von Zigbee2MQTT als veraltet eingestuft) vorzuziehen ist. EZSP bleibt der Standardtyp für die Boxen ([#84](https://github.com/jeedom/plugin-z2m/issues/84))
+- Dokumentation: Hinzufügen eines Abschnitts „EZSP oder Ember“ mit der Anleitung zum Umstieg auf Ember
 - Der Befehl **Aktualisieren** fragt bei Zigbee2MQTT keine Werte mehr ab, die nicht auf Abruf gelesen werden können (vermeidet Fehler wie „No converter available“).
 - Korrektur von **Einbindung beenden**, wodurch das Zigbee-Netzwerk 180 Sekunden lang wieder geöffnet wurde, anstatt es zu schließen (Zigbee2MQTT 2.x)
 - Behebung eines Problems mit der Schaltfläche zum Aktualisieren der Firmware, die im Ember-Modus nicht sichtbar war

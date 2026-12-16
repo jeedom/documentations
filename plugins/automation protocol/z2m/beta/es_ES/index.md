@@ -49,6 +49,25 @@ En la configuración del complemento puedes:
 - Puedes cambiar el puerto de escucha de la interfaz de Zigbee2MQTT (no se recomienda modificarlo a menos que sepas muy bien lo que estás haciendo).
 - Los controladores EZSP de Elelabs pueden actualizar el firmware
 
+### EZSP o Ember (controladores de Silicon Labs)
+
+Los controladores con chip de Silicon Labs (incluidos los de los dispositivos Atlas, Luna y Smart) pueden utilizarse con dos tipos de controlador:
+
+- **Ember**: el controlador actual de Zigbee2MQTT. Requiere el firmware **EmberZNet 7.4 o superior** en el controlador.
+- **EZSP**: el controlador antiguo, **obsoleto según Zigbee2MQTT** y para el que ya no se publican correcciones. Sigue siendo necesario para los controladores cuyo firmware sea anterior a la versión 7.4.
+
+>**IMPORTANTE**
+>
+> No todos los dispositivos y llaves disponen todavía de un firmware compatible con Ember. Cambia a Ember solo si el firmware de tu controlador es la versión 7.4 o superior: con un firmware más antiguo, el demonio no podrá iniciarse. En ese caso, sigue utilizando EZSP.
+
+Para pasar de EZSP a Ember:
+
+1. Si es necesario, actualiza el firmware del controlador (botón **Actualizar el firmware** en la configuración del complemento, o mediante la herramienta del fabricante) a una versión de EmberZNet 7.4 o superior.
+2. En la configuración del complemento, selecciona el tipo de controlador **Ember** y, a continuación, guarda los cambios.
+3. Reinicia el demonio y comprueba en los registros que Zigbee2MQTT se inicia correctamente.
+
+Si surge algún problema al iniciar el sistema, vuelve al tipo EZSP y reinicia el demonio.
+
 >**IMPORTANTE**
 >
 > El complemento dispone de dos modos: el modo local, en el que todo se gestiona desde tu Jeedom; este es el modo recomendado. Para usuarios avanzados, existe la posibilidad de utilizar el modo remoto; en este caso, Jeedom no gestiona Zigbee2MQTT, por lo que deberás instalarlo tú mismo (normalmente en un Docker en Jeedom o en otro equipo). Atención: en el modo remoto, es necesario que MQTT Manager y Zigbee2MQTT estén conectados al mismo broker MQTT (Mosquitto).
