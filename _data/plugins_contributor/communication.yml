@@ -409,7 +409,7 @@
     stable:
       fr_FR: "https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable"
     beta:
-      fr_FR: "https://jeedomconnect-team.github.io/jc-doc/docs/changelog/beta"
+      fr_FR: "https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable"
   description:
     fr_FR: "Plugin permettant la connexion avec l'application mobile Jeedom Connect (disponible sur le play store pour les appareils Android et l'Apple store pour les appareils IOS)."
 - id: jeemate
