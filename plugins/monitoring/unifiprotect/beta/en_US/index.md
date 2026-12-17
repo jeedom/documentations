@@ -1,54 +1,34 @@
-# Unifi Protect Plugin
+# UniFi Protect Plugin
 
-## Description
+Jeedom connects directly to the UniFi Protect console via its [Official integration API](https://developer.ui.com/protect). The plugin detects the NVR, cameras, and doorbells. It receives camera events via WebSocket and updates the status of the devices via HTTPS.
 
-Plugin for connecting Jeedom to Unifi Protect
+## Update from the previous version
 
->**IMPORTANT**
->
->There is no official API for Unifi Protect, so the plugin may stop working overnight following an Unifi Protect update. Under no circumstances will Jeedom be held liable and/or have any obligation to fix this issue.
+The username and password stored in the plugin are deleted upon update. Prepare an API key and check the scenarios that use the removed commands before running the device discovery. Existing devices are migrated only through this manually initiated discovery: the daily automatic synchronization creates new devices but does not modify those from the previous version.
 
-## Compatibility
+During discovery, Jeedom reuses existing devices and retains the identifiers of compatible commands. The following commands are no longer available in the official API verified with Protect 7.4.119 and have been removed from the profiles.
 
-You can find [here](https://compatibility.jeedom.com/index.php?v=d&p=home&plugin=unifiprotect) List of modules compatible with the plugin
+- **Cameras** — recording status, playback, and changing the recording mode, details of the most recent event, and the last communication with Protect.
+- **Doorbells** — last communication with Protect.
+- **NVR** — uptime, last communication, SSH status, error code, and metrics for the processor, memory, and storage.
 
-## Plugin Configuration
+Per-user notification settings are no longer available.
 
-After installing the plugin, simply activate it. There are a few settings you'll need to enter in the plugin's configuration:
+## Setup
 
-- **Unifi Protect Controller**: You need to enter the path to your Unifi controller (usually just the IP address)
-- **Unifi Protect User**: Enter a local username here (the user can be "Limited Admin" with "View only" permissions on Unifi Protect)
-- **Unifi Protect password**: Enter the user's password here
-- **Refresh rate**: Frequency of requests for information sent to the controller (the lower the rate, the more resources it will consume; please be careful if you are using UDM-Pro)
-- **Do not retrieve events**: Do not retrieve events from the cameras (this uses fewer resources, but you will not receive notifications for motion, person, or vehicle detection, etc.)
-- **Search for Unifi Protect devices**: Start synchronization with Unifi Protect
+1. On the UniFi console, open **Protect → Integrations** or **Settings → Control Plane → Integrations**, depending on the version. Create an API key with access to Protect and copy it.
+2. In the plugin settings, enter the console's local IP address or hostname, the HTTPS port (443 by default), and the API key.
+3. Save, click **Search for UniFi Protect devices**, then restart the plugin daemon. Any subsequent changes to the address or API key are reflected by the daemon without requiring a restart.
+4. If necessary, adjust the **refresh rate** for statuses (3 seconds by default). The event stream is independent of this interval.
 
->**IMPORTANT**
->
->If you have the Camera plugin installed, the Unifi Protect plugin will automatically create the cameras in the Camera plugin
+## Available Information
 
-## Feedback
+- **NVR** — API accessibility and Protect version.
+- **Cameras and doorbells** — connection status. The model and MAC address are displayed when provided by the console.
+- **Camera Plugin** — if this plugin is installed, cameras are created automatically and JPEG snapshots are accessible from Jeedom.
 
-### Controller
+## Live Events
 
-- Status
-- Uptime
-- Last seen
-- SSH Active (SSH connection to the controller is possible)
-- Error code
-- CPU Usage
-- CPU Temperature (if available)
-- Memory usage
-- Using tmpfs
-- Disk Usage
+The daemon receives new events, their dates, the last movement, and the last alarm. During intelligent zone detection, the **Event** command returns the first type detected, for example `person` or `vehicle`. The doorbell command is visible by default on supported doorbell models.
 
-### Camera
-
-- Connected
-- Status
-- Last seen
-- Recording (Is the camera currently recording?)
-- Latest Event
-- Latest event date
-- Latest event score (if the event is a smart event)
-- Recording mode: *Always*, *Never*, *Scheduled*, *Detections*, *Adaptive*, and the option to change the settings.
+The WebSocket connection is local. After an interruption, the daemon automatically reconnects. Events that occurred during the interruption are not retrieved. A manual refresh updates only the statuses.

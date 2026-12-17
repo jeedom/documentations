@@ -6,6 +6,15 @@
 >
 >Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
+# 17/12/2026
+
+- Für die Verbindung zu UniFi Protect wird nun ein API-Schlüssel verwendet. Geben Sie diesen ein, bevor Sie die Suche nach Geräten erneut starten.
+- Bewegungen, Klingelzeichen und Erkennungen werden in Echtzeit empfangen. Nach einer Unterbrechung wird die Verbindung automatisch wiederhergestellt, ohne dass Daten nachgeladen werden müssen.
+- Die Option „Live-Ereignisse deaktivieren“ wurde entfernt: Die Ereignisse werden über das offizielle Protect-Abonnement übertragen und sind weiterhin aktiv.
+- Eine intelligente Bereichserkennung zeigt den erkannten Typ an (`person`, `vehicle`…) selbst wenn Protect die Meldung erst nach Beginn des Ereignisses übermittelt.
+- Die Vorlagen, die verfügbaren Illustrationen und die Kennungen der kompatiblen Befehle bleiben erhalten.
+- Bestehende Geräte werden nur dann migriert, wenn Sie die Gerätesuche selbst starten – niemals durch die tägliche automatische Synchronisierung. Überprüfen Sie Ihre Szenarien, bevor Sie den Vorgang starten. Die Befehle für Modus und Aufzeichnungsstatus, Punktestand, letzte Kommunikation und NVR-Telemetrie sind nicht mehr verfügbar.
+
 # 16/12/2026
 
 - Behebung des Verbindungsabbruchs bei Unifi Protect alle ~4 Stunden: Die Sitzung wird nun bei jedem Ablauf erneuert und nicht nur beim ersten Mal ([#16](https://github.com/jeedom/plugin-unifiprotect/issues/16))

@@ -1,54 +1,34 @@
-# Plugin Unifi Protect
+# Plugin UniFi Protect
 
-## Description
+Jeedom se connecte directement à la console UniFi Protect via son [API d’intégration officielle](https://developer.ui.com/protect). Le plugin découvre le NVR, les caméras et les carillons. Il reçoit les événements des caméras par WebSocket et actualise l’état des équipements par HTTPS.
 
-Plugin permettant de connecter Jeedom à Unifi Protect
+## Mise à jour depuis l’ancienne version
 
->**IMPORTANT**
->
->Il n'y a aucune API officiel pour Unifi protect le plugin peut donc cesser de fonctionner du jour au lendemain suite à une mise à jour d'Unifi protect. En aucun cas Jeedom ne pourra etre tenu responsable et/ou aura le devoir de corriger
+L’utilisateur et le mot de passe enregistrés dans le plugin sont supprimés à la mise à jour. Préparez une clé API et vérifiez les scénarios qui utilisent les commandes retirées avant de lancer la recherche des équipements. Les équipements existants ne sont migrés que par cette recherche lancée manuellement : la synchronisation automatique quotidienne crée les nouveaux équipements mais ne modifie pas ceux de l’ancienne version.
 
-## Compatibilité
+Lors de la découverte, Jeedom réutilise les équipements existants et conserve les identifiants des commandes compatibles. Les commandes suivantes ne sont plus disponibles dans l’API officielle vérifiée avec Protect 7.4.119 et sont retirées des profils.
 
-Vous pouvez trouver [ici](https://compatibility.jeedom.com/index.php?v=d&p=home&plugin=unifiprotect) la liste des modules compatible avec le plugin
+- **Caméras** — état d’enregistrement, lecture et changement du mode d’enregistrement, score du dernier événement et dernière communication avec Protect.
+- **Carillons** — dernière communication avec Protect.
+- **NVR** — durée de fonctionnement, dernière communication, état SSH, code erreur et mesures du processeur, de la mémoire et du stockage.
 
-## Configuration du plugin
+Le réglage des notifications par utilisateur n’est plus disponible.
 
-Après installation du plugin, il vous suffit de l'activer. Quelques paramètres sont à renseigner dans la configuration du plugin :
+## Configuration
 
-- **Controleur Unifi protect** : Il faut mettre le chemin vers votre controleur Unifi (juste l'ip dans la pluspart des cas)
-- **Utilisateur Unifi protect** : Indiquer ici un nom d'utilisateur local (l'utilisateur peut etre "Limeted Admin" avec "View only" sur Unifi Protect)
-- **Mot de passe Unifi protect** : Mettre ici le mot de passe de l'utilisateur
-- **Fréquence de rafraîchissement** : Fréquence des demandes d'information au controleur (plus c'est bas plus ca consommera des ressources sur celui-ci, attention pour ceux étant sur UDM-Pro)
-- **Ne pas récuperer les évenements** : Ne pas recuperer les évenements des cameras (permet de consommer moins de ressources mais vous perdez la remontée des detection de mouvement/personne/voiture/...)
-- **Rechercher les équipements Unifi protect** : Lance la synchronisation avec Unifi Protect
+1. Sur la console UniFi, ouvrez **Protect → Intégrations** ou **Paramètres → Control Plane → Intégrations** selon la version. Créez une clé API ayant accès à Protect et copiez-la.
+2. Dans la configuration du plugin, saisissez l’adresse IP locale ou le nom d’hôte de la console, le port HTTPS (443 par défaut) et la clé API.
+3. Enregistrez, cliquez sur **Rechercher les équipements UniFi Protect**, puis redémarrez le démon du plugin. Une modification ultérieure de l’adresse ou de la clé API est prise en compte par le démon sans redémarrage.
+4. Si nécessaire, ajustez la **fréquence de rafraîchissement** des états (3 secondes par défaut). Le flux d’événements est indépendant de cet intervalle.
 
->**IMPORTANT**
->
->Si vous avez le plugin camera d'installé le plugin Unifi Protect va automatiquement créer les caméras dans le plugin caméra
+## Informations disponibles
 
-## Remontée d'information
+- **NVR** — accessibilité de l’API et version de Protect.
+- **Caméras et carillons** — état de connexion. Le modèle et l’adresse MAC sont affichés lorsqu’ils sont fournis par la console.
+- **Plugin Caméra** — si ce plugin est installé, les caméras sont créées automatiquement et les instantanés JPEG sont accessibles depuis Jeedom.
 
-### Controleur
+## Événements en direct
 
-- Etat
-- Uptime
-- Vu la derniere fois
-- SSH Actif (connexion SSH possible sur le controleur)
-- Erreur code
-- Utilisation CPU
-- Température CPU (Si possible)
-- Utilisation mémoire
-- Utilisation tmpfs
-- Utilisation disque
+Le démon reçoit les nouveaux événements, leur date, le dernier mouvement et la dernière sonnerie. Lors d’une détection intelligente de zone, la commande **Événement** reprend le premier type détecté, par exemple `person` ou `vehicle`. La commande de sonnerie est visible par défaut sur les modèles de sonnette reconnus.
 
-### Camera
-
-- Connectée
-- Etat
-- Vu la derniere fois
-- Enregistrement (la camera est elle en train d'enregistrer)
-- Derniere évènement
-- Derniere date évènement
-- Derniere score évènement (si l'évènement est un smart event)
-- Mode d'enregistrement: *Toujours*, *Jamais*, *Planification*, *Détections*, *Adaptatif* et possibilité de modifier la configuration.
+La connexion WebSocket est locale. Après une interruption, le démon se reconnecte automatiquement. Les événements survenus pendant la coupure ne sont pas récupérés. Un rafraîchissement manuel actualise uniquement les états.

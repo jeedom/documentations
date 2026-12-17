@@ -6,6 +6,15 @@
 >
 >Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte
 
+# 17/12/2026
+
+- La connexion à UniFi Protect utilise désormais une clé API. Renseignez-la avant de relancer la recherche des équipements.
+- Les mouvements, sonneries et détections sont reçus en direct. Après une coupure, la connexion reprend automatiquement sans rattrapage.
+- L’option « Désactiver les événements en direct » est supprimée : les événements passent par l’abonnement officiel de Protect et sont toujours actifs.
+- Une détection intelligente de zone indique le type détecté (`person`, `vehicle`…) même lorsque Protect ne le transmet qu’après le début de l’événement.
+- Les modèles, les illustrations disponibles et les identifiants des commandes compatibles sont conservés.
+- Les équipements existants ne sont migrés que lorsque vous lancez vous-même la recherche des équipements, jamais par la synchronisation automatique quotidienne. Vérifiez vos scénarios avant de la lancer. Les commandes de mode et d’état d’enregistrement, de score, de dernière communication et de télémétrie NVR ne sont plus disponibles.
+
 # 16/12/2026
 
 - Correction de la perte de connexion à Unifi Protect toutes les ~4 h : la session est de nouveau renouvelée à chaque expiration, et pas seulement la première fois ([#16](https://github.com/jeedom/plugin-unifiprotect/issues/16))

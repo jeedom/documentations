@@ -1,54 +1,34 @@
-# Complemento Unifi Protect
+# Complemento UniFi Protect
 
-## Descripción
+Jeedom se conecta directamente a la consola UniFi Protect a través de su [API de integración oficial](https://developer.ui.com/protect). El complemento detecta el NVR, las cámaras y los timbres. Recibe los eventos de las cámaras a través de WebSocket y actualiza el estado de los dispositivos mediante HTTPS.
 
-Complemento que permite conectar Jeedom a Unifi Protect
+## Actualización desde la versión anterior
 
->**IMPORTANTE**
->
->No existe ninguna API oficial para Unifi Protect, por lo que el complemento podría dejar de funcionar de la noche a la mañana tras una actualización de Unifi Protect. En ningún caso Jeedom podrá ser considerado responsable ni tendrá la obligación de corregirlo.
+El usuario y la contraseña registrados en el complemento se eliminan al actualizar. Prepara una clave API y comprueba los escenarios que utilizan los comandos eliminados antes de iniciar la búsqueda de dispositivos. Los dispositivos existentes solo se migran mediante esta búsqueda iniciada manualmente: la sincronización automática diaria crea los nuevos dispositivos, pero no modifica los de la versión anterior.
 
-## Compatibilidad
+Durante el proceso de detección, Jeedom reutiliza los dispositivos existentes y conserva los identificadores de los comandos compatibles. Los siguientes comandos ya no están disponibles en la API oficial verificada con Protect 7.4.119 y se han eliminado de los perfiles.
 
-Puedes encontrar [aquí](https://compatibility.jeedom.com/index.php?v=d&p=home&plugin=unifiprotect) la lista de módulos compatibles con el complemento
+- **Cámaras**: estado de grabación, reproducción y cambio del modo de grabación, registro del último evento y última comunicación con Protect.
+- **Timbres** — última comunicación con Protect.
+- **NVR**: tiempo de funcionamiento, última comunicación, estado de SSH, código de error y métricas del procesador, la memoria y el almacenamiento.
 
-## Configuración del complemento
+La configuración de notificaciones por usuario ya no está disponible.
 
-Una vez instalado el complemento, solo tienes que activarlo. Hay que introducir algunos parámetros en la configuración del complemento:
+## Configuración
 
-- **Controlador Unifi Protect**: Hay que indicar la ruta de acceso a tu controlador Unifi (en la mayoría de los casos, basta con la dirección IP).
-- **Usuario de Unifi Protect**: Indica aquí un nombre de usuario local (el usuario puede ser «Limited Admin» con «View only» en Unifi Protect)
-- **Contraseña de Unifi Protect**: Introduce aquí la contraseña del usuario
-- **Frecuencia de actualización**: Frecuencia de las solicitudes de información al controlador (cuanto más baja sea, más recursos consumirá este; tenedlo en cuenta si utilizáis UDM-Pro)
-- **No recuperar eventos**: No recuperar los eventos de las cámaras (esto permite consumir menos recursos, pero se pierde la notificación de detecciones de movimiento, personas, coches, etc.)
-- **Buscar dispositivos Unifi Protect**: Inicia la sincronización con Unifi Protect
+1. En la consola UniFi, abre **Protect → Integraciones** o **Configuración → Control Plane → Integraciones**, según la versión. Crea una clave API con acceso a Protect y cópiala.
+2. En la configuración del complemento, introduce la dirección IP local o el nombre de host de la consola, el puerto HTTPS (443 por defecto) y la clave API.
+3. Guarda los cambios, haz clic en **Buscar dispositivos UniFi Protect** y, a continuación, reinicia el demonio del complemento. El demonio tendrá en cuenta cualquier cambio posterior en la dirección o la clave API sin necesidad de reiniciarlo.
+4. Si es necesario, ajusta la **frecuencia de actualización** de los estados (3 segundos por defecto). El flujo de eventos es independiente de este intervalo.
 
->**IMPORTANTE**
->
->Si tienes instalado el complemento «Cámara», el complemento «Unifi Protect» creará automáticamente las cámaras en el complemento «Cámara».
+## Información disponible
 
-## Transmisión de información
+- **NVR** — Accesibilidad de la API y versión de Protect.
+- **Cámaras y timbres** — estado de conexión. El modelo y la dirección MAC se muestran cuando la consola los facilita.
+- **Complemento de cámara**: si se instala este complemento, las cámaras se crean automáticamente y se puede acceder a las instantáneas en formato JPEG desde Jeedom.
 
-### Controlador
+## Eventos en directo
 
-- Estado
-- Tiempo de actividad
-- Visto por última vez
-- SSH activo (se puede establecer una conexión SSH con el controlador)
-- Código de error
-- Uso de la CPU
-- Temperatura de la CPU (si es posible)
-- Uso de la memoria
-- Uso de tmpfs
-- Uso del disco
+El demonio recibe los nuevos eventos, su fecha, el último movimiento y el último pitido. En caso de detección inteligente de zona, el comando **Evento** recoge el primer tipo detectado, por ejemplo `person` o `vehicle`. El control del timbre aparece de forma predeterminada en los modelos de timbre compatibles.
 
-### Cámara
-
-- Conectada
-- Estado
-- Visto por última vez
-- Grabación (¿está grabando la cámara?)
-- Último evento
-- Última fecha del evento
-- Última puntuación del evento (si el evento es un «smart event»)
-- Modos de grabación: *Siempre*, *Nunca*, *Programado*, *Detecciones*, *Adaptativo* y posibilidad de modificar la configuración.
+La conexión WebSocket es local. Tras una interrupción, el demonio se vuelve a conectar automáticamente. Los eventos que se hayan producido durante la interrupción no se recuperan. Una actualización manual solo actualiza los estados.

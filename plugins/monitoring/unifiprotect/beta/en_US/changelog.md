@@ -6,6 +6,15 @@
 >
 >As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
+# 17/12/2026
+
+- The connection to UniFi Protect now uses an API key. Enter it before restarting the device search.
+- Motion, doorbells, and sensor alerts are received in real time. After an outage, the connection resumes automatically without any delay.
+- The “Disable Live Events” option has been removed: events are now routed through the official Protect subscription and remain active.
+- Smart zone detection indicates the type detected (`person`, `vehicle`…) even when Protect does not transmit it until after the event has begun.
+- The models, available illustrations, and part numbers for compatible commands are retained.
+- Existing devices are migrated only when you manually initiate a device scan; they are never migrated via the daily automatic synchronization. Check your scenarios before initiating the scan. Commands for recording mode and status, score, last communication, and NVR telemetry are no longer available.
+
 # 16/12/2026
 
 - Fixed the issue where the connection to Unifi Protect would drop every ~4 hours: the session is now renewed every time it expires, not just the first time ([#16](https://github.com/jeedom/plugin-unifiprotect/issues/16))
