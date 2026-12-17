@@ -6,6 +6,8 @@
 
 # 17/12/2026
 
+- 37 UniFi Protect-Kameramodelle (G3 bis G6, AI-Serie) wurden mit Bild und Profil hinzugefügt, und die Namen der Profile „G3 Dome“ und „G4 Doorbell“ wurden korrigiert.
+
 *Die folgenden Änderungen betreffen ausschließlich Geräte vom Typ ONVIF:*
 
 - Korrekturen und Verbesserungen an der ponvif-Bibliothek.
