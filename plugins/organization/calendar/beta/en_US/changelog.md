@@ -4,6 +4,11 @@
 >
 >If there is no information about the update, it means that the update only involves documentation, translations, or text.
 
+# 18/12/2026
+
+- The Debug log details the start and end actions of each event and their transmission to the Core.
+- Errors intercepted while processing an event appear in the Agenda log.
+
 # 11/12/2026
 
 - Performance improvement: The calculation of occurrences is limited to the requested range

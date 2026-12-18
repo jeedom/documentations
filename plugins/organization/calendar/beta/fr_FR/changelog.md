@@ -4,6 +4,11 @@
 >
 >S'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte.
 
+# 18/12/2026
+
+- Le log Debug détaille les actions de début et de fin de chaque évènement et leur transmission au Core.
+- Les erreurs interceptées pendant le traitement d'un évènement apparaissent dans le log Agenda.
+
 # 11/12/2026
 
 - Amélioration des performances : le calcul des occurrences est limité à la plage demandée

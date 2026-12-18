@@ -4,6 +4,11 @@
 >
 >Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
+# 18/12/2026
+
+- Das Debug-Protokoll enthält detaillierte Angaben zu den Start- und Endaktionen jedes Ereignisses sowie zu deren Übertragung an den Core.
+- Fehler, die während der Verarbeitung eines Ereignisses abgefangen werden, werden im Agenda-Protokoll angezeigt.
+
 # 11/12/2026
 
 - Leistungsverbesserung: Die Berechnung der Vorkommen wird auf den angeforderten Bereich beschränkt

@@ -4,6 +4,11 @@
 >
 >Si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
+# 18/12/2026
+
+- El registro de depuración detalla las acciones de inicio y fin de cada evento y su transmisión al Core.
+- Los errores detectados durante el procesamiento de un evento aparecen en el registro de Agenda.
+
 # 11/12/2026
 
 - Mejora del rendimiento: el recuento de ocurrencias se limita al intervalo solicitado
