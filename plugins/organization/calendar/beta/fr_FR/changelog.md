@@ -6,6 +6,7 @@
 
 # 18/12/2026
 
+- Correction des dates de l'onglet Programmation qui apparaissaient vides (jj/mm/aaaa --:--) à la modification d'un évènement sur mobile ou tablette.
 - Le log Debug détaille les actions de début et de fin de chaque évènement et leur transmission au Core.
 - Les erreurs interceptées pendant le traitement d'un évènement apparaissent dans le log Agenda.
 

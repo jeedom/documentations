@@ -6,6 +6,7 @@
 
 # 18/12/2026
 
+- Fixed an issue where dates on the "Schedule" tab appeared blank (dd/mm/yyyy --:--) when editing an event on a mobile device or tablet.
 - The Debug log details the start and end actions of each event and their transmission to the Core.
 - Errors intercepted while processing an event appear in the Agenda log.
 

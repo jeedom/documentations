@@ -6,6 +6,7 @@
 
 # 18/12/2026
 
+- Se han corregido las fechas de la pestaña «Programación», que aparecían vacías (dd/mm/aaaa --:--) al modificar un evento desde un móvil o una tableta.
 - El registro de depuración detalla las acciones de inicio y fin de cada evento y su transmisión al Core.
 - Los errores detectados durante el procesamiento de un evento aparecen en el registro de Agenda.
 
