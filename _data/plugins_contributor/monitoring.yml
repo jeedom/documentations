@@ -724,12 +724,15 @@
   doc:
     stable:
       fr_FR: "https://yostone.github.io/Pac_Hayward/"
-    beta: false
+    beta:
+      fr_FR: "https://yostone.github.io/Pac_Hayward/"
   changelog:
-    stable: false
-    beta: false
+    stable:
+      fr_FR: "https://yostone.github.io/Pac_Hayward/changelog.html"
+    beta:
+      fr_FR: "https://yostone.github.io/Pac_Hayward/changelog.html"
   description:
-    fr_FR: "Plugin pour piloter votre pompe à chaleur de piscine"
+    fr_FR: "Pilotez localement votre pompe à chaleur de piscine Hayward Majestic compatible Smart Temp 2 : températures, marche/arrêt, modes et consigne de chauffage, sans service cloud. Version bêta."
 - id: piHole
   name: "piHole V6"
   market_id: 3420
