@@ -4,6 +4,10 @@
 >
 >Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
+# 19/12/2026
+
+- Behebung des Fehlers `content-hash` bei der Neuinstallation der Script-Abhängigkeiten. Falls Ihre HTML-Befehle nicht mehr funktionieren, starten Sie die Abhängigkeiten des Plugins nach dem Update neu, auch wenn deren Status „OK“ lautet.
+
 # 11/12/2026
 
 - Verwendung von `python3` für Python-Skripte ohne Shebang (korrigiert `python: not found` unter Debian 13)

@@ -4,6 +4,10 @@
 >
 >As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
+# 19/12/2026
+
+- Error correction `content-hash` when reinstalling Script dependencies. If your HTML commands no longer work, re-run the plugin's dependencies after the update, even if their status is OK.
+
 # 11/12/2026
 
 - Using `python3` for Python scripts without a shebang (corrected) `python: not found` on Debian 13)

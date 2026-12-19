@@ -4,6 +4,10 @@
 >
 >Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
+# 19/12/2026
+
+- Corrección del error `content-hash` al reinstalar las dependencias de Script. Si tus comandos HTML dejan de funcionar, vuelve a ejecutar las dependencias del complemento tras la actualización, aunque su estado sea «OK».
+
 # 11/12/2026
 
 - Uso de `python3` para scripts de Python sin shebang (corregido `python: not found` en Debian 13)
