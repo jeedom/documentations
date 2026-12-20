@@ -58,7 +58,7 @@
       fr_FR: "https://github.com/PhilippeJ-code/Djeesign/blob/master/docs/fr_FR/changelog.md"
     beta: false
   description:
-    fr_FR: "Ce plugin permet de définir l'aspect visuel ( menu tuiles et graphes ) des designs.Vous voulez en changer, un clic suffit"
+    fr_FR: "Ce plugin permet de définir l'aspect visuel (menu, tuiles et graphes) des designs. Vous voulez en changer, un clic suffit."
 - id: emulStore
   name: "Emulateur de Store"
   market_id: 4332
