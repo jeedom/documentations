@@ -1,11 +1,11 @@
 # Änderungsprotokoll Enphase Envoy
 
->**WICHTIG**
->
->Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
-
+- Korrektur der Energieverbrauchsdaten des aktuellen Tages und der letzten sieben Tage, wenn das Gateway inkonsistente Summenwerte zurückgibt, insbesondere bei der Firmware-Version D8.3.
+- Korrektur des Nettoverbrauchs über sieben Tage sowie der Berechnung der Ein- und Ausgänge zwischen zwei Erfassungszeitpunkten.
+- Wiederherstellung der lokalen Sitzung vor der Erneuerung des Enphase-Tokens und Löschen der Authentifizierungsdaten aus den Debug-Protokollen.
+- Aktualisierung der Konfiguration und der Dokumentation für die Gateways der Version 7 und höher.
 - Unterstützung benutzerdefinierter Gerätebilder (Jeedom 4.5)
-- Unterstützung für die Verwaltung von Login-Cookies (behebt den Fehler 401, der bei einigen Nutzern auftritt)
+- Verwaltung des Anmelde-Cookies für Gateways, die dies erfordern.
 
 # 25/08/2024
 

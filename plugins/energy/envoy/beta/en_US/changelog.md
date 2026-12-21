@@ -1,11 +1,11 @@
 # Enphase Envoy Changelog
 
->**IMPORTANT**
->
->As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
-
+- Corrects energy readings for the current day and the past seven days when the gateway returns inconsistent cumulative totals, particularly with D8.3 firmware.
+- Correction of the seven-day net consumption and the calculation of imports and exports between two meter readings.
+- Restore the local session before renewing the Enphase token and remove authentication data from the debug logs.
+- Update to the configuration and documentation for gateways V7 and later.
 - Support for custom device images (Jeedom 4.5)
-- Support for session cookie management (fixes the 401 error that some users are experiencing)
+- Management of the session cookie for gateways that require it.
 
 # 25/08/2024
 

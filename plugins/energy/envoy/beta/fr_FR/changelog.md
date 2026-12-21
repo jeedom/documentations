@@ -1,11 +1,11 @@
 # Changelog Enphase Envoy
 
->**IMPORTANT**
->
->Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte
-
+- Correction des énergies du jour et des sept derniers jours lorsque la passerelle renvoie des cumuls incohérents, notamment avec les firmwares D8.3.
+- Correction de la consommation nette sur sept jours et du calcul des imports et exports entre deux collectes.
+- Rétablissement de la session locale avant de renouveler le jeton Enphase et suppression des données d'authentification des journaux de débogage.
+- Mise à jour de la configuration et de la documentation pour les passerelles V7 et suivantes.
 - Support des images d'équipement personnalisées (Jeedom 4.5)
-- Support de la gestion du cookies de connexion (corrige l'erreur 401 que certain ont)
+- Gestion du cookie de connexion pour les passerelles qui le demandent.
 
 # 25/08/2024
 

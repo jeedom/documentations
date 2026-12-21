@@ -1,11 +1,11 @@
 # Registro de cambios de Enphase Envoy
 
->**IMPORTANTE**
->
->Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
-
+- Corrección de los datos de consumo de hoy y de los últimos siete días cuando el pasarela devuelve totales acumulados incoherentes, especialmente con el firmware D8.3.
+- Corrección del consumo neto en siete días y del cálculo de las importaciones y exportaciones entre dos lecturas.
+- Restablecimiento de la sesión local antes de renovar el token de Enphase y eliminación de los datos de autenticación de los registros de depuración.
+- Actualización de la configuración y la documentación para las pasarelas V7 y posteriores.
 - Compatibilidad con imágenes personalizadas de los dispositivos (Jeedom 4.5)
-- Compatibilidad con la gestión de cookies de sesión (corrige el error 401 que algunos tienen)
+- Gestión de la cookie de sesión para las pasarelas que la solicitan.
 
 # 25/08/2024
 
