@@ -654,7 +654,7 @@
       fr_FR: "https://github.com/PhilippeJ-code/terrarium/blob/master/docs/fr_FR/changelog.md"
     beta: false
   description:
-    fr_FR: "Ce plugin permet de gérer un terrarium ( éclairage, chauffage, humidité et suivi de consommation )"
+    fr_FR: "Ce plugin permet de gérer un terrarium (éclairage, chauffage, humidité et suivi de consommation)"
 - id: thermoAlternateView
   name: "thermoAlternateView"
   market_id: 3103
