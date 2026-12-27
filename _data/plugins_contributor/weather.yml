@@ -37,10 +37,10 @@
       es_ES: "https://jealg.github.io/documentation/plugin-tendance_baro/es_ES/"
       de_DE: "https://jealg.github.io/documentation/plugin-tendance_baro/de_DE/"
     beta:
-      fr_FR: "https://jealg.github.io/documentation/plugin-tendance_baro/fr_FR/"
-      en_US: "https://jealg.github.io/documentation/plugin-tendance_baro/en_US/"
-      es_ES: "https://jealg.github.io/documentation/plugin-tendance_baro/es_ES/"
-      de_DE: "https://jealg.github.io/documentation/plugin-tendance_baro/de_DE/"
+      fr_FR: "https://jealg.github.io/documentation/plugin-tendance_baro/beta/fr_FR/doc"
+      en_US: "https://jealg.github.io/documentation/plugin-tendance_baro/beta/en_US/doc"
+      es_ES: "https://jealg.github.io/documentation/plugin-tendance_baro/beta/es_ES/doc"
+      de_DE: "https://jealg.github.io/documentation/plugin-tendance_baro/beta/de_DE/doc"
   changelog:
     stable:
       fr_FR: "https://jealg.github.io/documentation/plugin-tendance_baro/fr_FR/changelog"
