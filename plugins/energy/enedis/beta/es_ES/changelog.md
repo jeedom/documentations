@@ -4,6 +4,14 @@
 >
 >Si no hay información sobre la actualización, es porque esta se refiere únicamente a cambios en la documentación, la traducción o el texto.
 
+# 28/12/2026
+
+- Reprogramación automática de las solicitudes en caso de superarse el límite de Enedis
+
+# 11/12/2026
+
+- Uso de la sesión del Core para las consultas a Enedis a través de la nube de Jeedom
+
 # 29/10/2026
 
 - Recuperación de las lecturas a través de la nueva API de lecturas V2 de Enedis, que sustituye a la anterior, cuya retirada ya se ha anunciado
