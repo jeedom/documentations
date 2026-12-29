@@ -1,5 +1,9 @@
 # Jeedom V4.6 Changelog
 
+## 4.6.3
+
+- Only administrators can now open the widget dialog on mobile, just as on desktop.
+
 ## 4.6.2
 
 - PHP Security Vulnerability Mitigation: WARNING: The default "apache_security" configuration has been restored to include the recommended measures. If you had modified this setting, please check your configuration.

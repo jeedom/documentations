@@ -1,5 +1,9 @@
 # Änderungsprotokoll Jeedom V4.6
 
+## 4.6.3
+
+- Wie in der Desktop-Version können nun auch in der mobilen Ansicht nur Administratoren das Widget-Fenster öffnen.
+
 ## 4.6.2
 
 - Behebung einer PHP-Sicherheitslücke: ACHTUNG, die Standardkonfiguration „apache_security“ wurde unter Einbeziehung der empfohlenen Maßnahmen wiederhergestellt. Falls Sie diese geändert hatten, überprüfen Sie bitte Ihre Konfiguration.
