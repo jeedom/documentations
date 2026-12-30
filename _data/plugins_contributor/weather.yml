@@ -401,10 +401,10 @@
       es_ES: "https://jealg.github.io/documentation/plugin-temperature/es_ES/"
       de_DE: "https://jealg.github.io/documentation/plugin-temperature/de_DE/"
     beta:
-      fr_FR: "https://jealg.github.io/documentation/plugin-temperature/fr_FR/"
-      en_US: "https://jealg.github.io/documentation/plugin-temperature/en_US/"
-      es_ES: "https://jealg.github.io/documentation/plugin-temperature/es_ES/"
-      de_DE: "https://jealg.github.io/documentation/plugin-temperature/de_DE/"
+      fr_FR: "https://jealg.github.io/documentation/plugin-temperature/beta/fr_FR/doc"
+      en_US: "https://jealg.github.io/documentation/plugin-temperature/beta/en_US/doc"
+      es_ES: "https://jealg.github.io/documentation/plugin-temperature/beta/es_ES/doc"
+      de_DE: "https://jealg.github.io/documentation/plugin-temperature/beta/de_DE/doc"
   changelog:
     stable:
       fr_FR: "https://jealg.github.io/documentation/plugin-temperature/fr_FR/changelog"
@@ -412,10 +412,10 @@
       es_ES: "https://jealg.github.io/documentation/plugin-temperature/es_ES/changelog"
       de_DE: "https://jealg.github.io/documentation/plugin-temperature/de_DE/changelog"
     beta:
-      fr_FR: "https://jealg.github.io/documentation/plugin-temperaturee/beta/fr_FR/changelog"
-      en_US: "https://jealg.github.io/documentation/plugin-temperaturee/beta/en_US/changelog"
-      es_ES: "https://jealg.github.io/documentation/plugin-temperaturee/beta/es_ES/changelog"
-      de_DE: "https://jealg.github.io/documentation/plugin-temperaturee/beta/de_DE/changelog"
+      fr_FR: "https://jealg.github.io/documentation/plugin-temperature/beta/fr_FR/changelog"
+      en_US: "https://jealg.github.io/documentation/plugin-temperature/beta/en_US/changelog"
+      es_ES: "https://jealg.github.io/documentation/plugin-temperature/beta/es_ES/changelog"
+      de_DE: "https://jealg.github.io/documentation/plugin-temperature/beta/de_DE/changelog"
   description:
     fr_FR: "Plugin pour calculer le windchill et l'indice de température"
     en_US: "Plugin to calculate windchill and temperature index"
