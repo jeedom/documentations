@@ -6,6 +6,10 @@
 >
 >Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.
 
+# 30/12/2026
+
+- Se ha corregido un error 500 en PHP 8 que impedía la actualización de los elementos cuando una lámpara devolvía coordenadas de color no válidas
+
 # 11/12/2026
 
 - Corrección de un error 500 al sincronizar una lámpara sin valor de luminosidad

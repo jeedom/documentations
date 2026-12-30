@@ -6,6 +6,10 @@
 >
 >Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte
 
+# 30/12/2026
+
+- Correction d'une erreur 500 sous PHP 8 qui empêchait la mise à jour des pièces lorsqu'une lampe renvoyait des coordonnées de couleur invalides
+
 # 11/12/2026
 
 - Correction d'une erreur 500 lors de la synchronisation d'une lampe sans valeur de luminosité

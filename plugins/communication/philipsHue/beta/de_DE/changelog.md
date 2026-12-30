@@ -6,6 +6,10 @@
 >
 >Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.
 
+# 30/12/2026
+
+- Behebung eines 500-Fehlers unter PHP 8, der die Aktualisierung von Komponenten verhinderte, wenn eine Lampe ungültige Farbkoordinaten zurückgab
+
 # 11/12/2026
 
 - Behebung eines Fehlers 500 bei der Synchronisierung einer Lampe ohne Helligkeitswert

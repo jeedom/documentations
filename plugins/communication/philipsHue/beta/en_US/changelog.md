@@ -6,6 +6,10 @@
 >
 >As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.
 
+# 30/12/2026
+
+- Fixed a PHP 8 error 500 that prevented rooms from updating when a light returned invalid color coordinates
+
 # 11/12/2026
 
 - Fixed a 500 error that occurred when synchronizing a light without a brightness value
