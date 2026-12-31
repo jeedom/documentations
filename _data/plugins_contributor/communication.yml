@@ -423,7 +423,7 @@
     beta:
       fr_FR: "https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable"
   description:
-    fr_FR: "Plugin permettant la connexion avec l'application mobile Jeedom Connect (disponible sur le play store pour les appareils Android et l'Apple store pour les appareils IOS)."
+    fr_FR: "Plugin permettant la connexion avec l'application JeeConnect, pour téléphones et tablettes (Google Play et App Store) et pour ordinateurs (Windows, macOS et Linux)."
 - id: jeemate
   name: "JeeMate"
   market_id: 4113
