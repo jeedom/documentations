@@ -144,10 +144,10 @@
       es_ES: "https://jealg.github.io/documentation/plugin-horoscope/es_ES/"
       de_DE: "https://jealg.github.io/documentation/plugin-horoscope/de_DE/"
     beta:
-      fr_FR: "https://jealg.github.io/documentation/plugin-horoscope/fr_FR/"
-      en_US: "https://jealg.github.io/documentation/plugin-horoscope/en_US/"
-      es_ES: "https://jealg.github.io/documentation/plugin-horoscope/es_ES/"
-      de_DE: "https://jealg.github.io/documentation/plugin-horoscope/de_DE/"
+      fr_FR: "https://jealg.github.io/documentation/plugin-horoscope/beta/fr_FR/doc"
+      en_US: "https://jealg.github.io/documentation/plugin-horoscope/beta/en_US/doc"
+      es_ES: "https://jealg.github.io/documentation/plugin-horoscope/beta/es_ES/doc"
+      de_DE: "https://jealg.github.io/documentation/plugin-horoscope/beta/de_DE/doc"
   changelog:
     stable:
       fr_FR: "https://jealg.github.io/documentation/plugin-horoscope/fr_FR/changelog"
